@@ -38,7 +38,7 @@ def read_json(url,headers=None,body=None):
         except HTTPError as e:
             if e.code not in (429,500,502,503,504) or attempt==2: raise RuntimeError('HTTP '+str(e.code)) from None
         except (TimeoutError,OSError) as e:
-            if attempt==2: raise RuntimeError(type(e).__name__) from None
+            if attempt==2: raise RuntimeError(type(e).__name__+': '+type(getattr(e,'reason',e)).__name__) from None
         time.sleep(2**attempt)
 
 def series(code,days,name,unit):
@@ -138,6 +138,9 @@ def ingest():
             s=fetch(); h=validate(id,s); rel='snapshots/'+id+'/'+h+'.json'
             path=DATA/rel
             if not path.exists(): atomic(path,{'schema':1,'indicator':id,'sha256':h,'collected_at':NOW,**s})
+            else:
+                existing=json.loads(path.read_text(encoding='utf-8'))
+                if existing.get('sha256')!=h or validate(id,existing)!=h: raise ValueError('snapshot existente corrompido')
             history=list(dict.fromkeys([rel]+last.get('history',[])))
             manifest['indicators'][id]={'status':'ok','latest':rel,'sha256':h,'last_success':NOW,'history':history,'count':len(s['rows']),'name':s['name'],'source':s['source']}
         except Exception as e:
