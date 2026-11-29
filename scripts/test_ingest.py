@@ -1,5 +1,6 @@
 import ingest as i
 import unittest
+from test_budget import Tests as BudgetTests
 class Tests(unittest.TestCase):
     def test_hash_stable(self):
         self.assertEqual(i.digest({'a':1,'b':2}),i.digest({'b':2,'a':1}))
