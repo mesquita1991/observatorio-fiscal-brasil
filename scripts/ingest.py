@@ -73,7 +73,18 @@ def pop():
     return {'source':'IBGE / SIDRA','code':'6579','url':IBGE,'name':'População residente estimada','unit':'pessoas','classification':'estimativa oficial','scope':'Brasil; anos retornados pela fonte','rows':rows}
 
 def tesouro():
-    raw=read_json(CKAN)
+    try:
+        raw=read_json(CKAN)
+    except Exception as primary:
+        # Direct official CKAN resource, no invented catalog records.
+        resource_url='https://www.tesourotransparente.gov.br/ckan/api/3/action/resource_show?id=b6280ed3-ef7e-4569-954a-bded97c2c8a1'
+        try:
+            obj=read_json(resource_url)
+            if obj.get('success') is not True or obj['result']['id']!='b6280ed3-ef7e-4569-954a-bded97c2c8a1': raise ValueError('recurso inesperado')
+            z=obj['result']
+            return {'source':'Tesouro Nacional / CKAN','code':z['id'],'url':resource_url,'name':'Recurso oficial da DPF','unit':'recursos','classification':'metadados; não representa extração numérica da DPF','scope':'apenas recurso CSV oficial; catálogo integral indisponível','rows':[{'id':z['id'],'name':z.get('name'),'format':z.get('format'),'url':z['url'],'modified':z.get('last_modified')}]}
+        except Exception as secondary:
+            raise RuntimeError('Catálogo: '+str(primary)[:70]+'; recurso: '+str(secondary)[:70]) from None
     if raw.get('success') is not True: raise ValueError('CKAN: falha')
     obj=raw['result']
     rows=[{'id':r['id'],'name':r.get('name'),'format':r.get('format'),'url':r.get('url'),'modified':r.get('last_modified') or r.get('metadata_modified')} for r in obj['resources']]
