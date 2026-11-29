@@ -137,7 +137,10 @@ def ingest():
         try:
             s=fetch(); h=validate(id,s); rel='snapshots/'+id+'/'+h+'.json'
             path=DATA/rel
-            if not path.exists(): atomic(path,{'schema':1,'indicator':id,'sha256':h,'collected_at':NOW,**s})
+            if path.exists():
+                stored=json.loads(path.read_text())
+                if stored.get('sha256')!=h or validate(id,stored)!=h: raise ValueError('versão anterior corrompida; não sobrescrever')
+            else: atomic(path,{'schema':1,'indicator':id,'sha256':h,'collected_at':NOW,**s})
             history=list(dict.fromkeys([rel]+last.get('history',[])))
             manifest['indicators'][id]={'status':'ok','latest':rel,'sha256':h,'last_success':NOW,'history':history,'count':len(s['rows']),'name':s['name'],'source':s['source']}
         except Exception as e:
@@ -150,4 +153,8 @@ def ingest():
     return 0 if all(x['status']=='ok' for x in manifest['indicators'].values()) else 2
 
 if __name__=='__main__':
-    raise SystemExit(ingest())
+    rc=ingest()
+    # Separate annual archive; failure cannot erase core snapshots.
+    import budget
+    budget_ok=budget.run()
+    raise SystemExit(0 if rc==0 and budget_ok else 2)
