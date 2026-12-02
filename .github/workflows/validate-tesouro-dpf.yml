@@ -1,0 +1,17 @@
+name: Validar extracao DPF sem publicar
+on:
+  pull_request:
+    paths: ['scripts/tesouro_dpf.py', 'scripts/test_tesouro_dpf.py', '.github/workflows/validate-tesouro-dpf.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Testes de esquema e agregacao
+        run: python3 scripts/test_tesouro_dpf.py
+      - name: Consultar CSV oficial em modo somente leitura
+        run: python3 scripts/tesouro_dpf.py
