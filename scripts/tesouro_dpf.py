@@ -36,7 +36,8 @@ def period(s):
 def value(s):
     s=s.strip()
     # Source is in nominal BRL; no automatic scale conversion.
-    if re.fullmatch(r"[+-]?\d+,\d+",s): s=s.replace(",",".")
+    if re.fullmatch(r"[+-]?,\d+",s): s=s.replace(",","0.",1)
+    elif re.fullmatch(r"[+-]?\d+,\d+",s): s=s.replace(",",".")
     elif re.fullmatch(r"[+-]?\d{1,3}(?:\.\d{3})+,\d+",s): s=s.replace(".","").replace(",",".")
     elif re.fullmatch(r"[+-]?\d+(?:[.,]\d+)?[eE][+-]?\d{1,3}",s): s=s.replace(",",".")
     elif not re.fullmatch(r"[+-]?\d+(?:\.\d+)?",s): raise ValueError("Formato monetário inválido: "+repr(s)[:100])
