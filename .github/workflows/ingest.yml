@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['scripts/ingest.py', 'scripts/test_ingest.py', 'scripts/budget.py', 'scripts/test_budget.py', 'scripts/audit.py', '.github/workflows/ingest.yml']
+    paths: ['scripts/ingest.py', 'scripts/test_ingest.py', 'scripts/budget.py', 'scripts/test_budget.py', 'scripts/audit.py', 'scripts/cgu_open.py', 'scripts/test_cgu_open.py', '.github/workflows/ingest.yml']
 permissions:
   contents: write
 concurrency:
@@ -20,11 +20,10 @@ jobs:
       - name: Testes locais
         run: |
           python3 scripts/test_ingest.py
+          python3 scripts/test_cgu_open.py
           python3 scripts/audit.py
       - name: Coletar fontes oficiais
         id: collect
-        env:
-          PORTAL_TRANSPARENCIA_API_KEY: ${{ secrets.PORTAL_TRANSPARENCIA_API_KEY }}
         run: |
           set +e
           python3 scripts/ingest.py
