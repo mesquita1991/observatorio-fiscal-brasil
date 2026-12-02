@@ -11,7 +11,7 @@ MAX_CSV=3*1024**3
 ORG="36000"
 FIELDS={"inicial":"orcamentoinicialrs","atual":"orcamentoatualizadors","empenhado":"orcamentoempenhadors","pago":"orcamentorealizadors"}
 def norm(s):
-    return re.sub(r"[^a-z0-9]","",unicodedata.normalize("NFKD",s).encode("ascii","ignore").decode().lower())
+    return re.sub(r"[^a-z0-9]","",unicodedata.normalize("NFKD",s.replace("R$","RS").replace("r$","rs")).encode("ascii","ignore").decode().lower())
 def cents(s):
     s=s.strip()
     if not re.fullmatch(r"-?(?:\d+|\d{1,3}(?:\.\d{3})+),\d{2}",s):
@@ -68,8 +68,12 @@ def collect(year=None):
             if len(entries)!=1 or len(candidates)!=1: raise ValueError("Membros inesperados: "+repr([x.filename for x in entries])[:500])
             entry=candidates[0]
             if entry.file_size>MAX_CSV: raise ValueError("CSV excede limite")
-            with z.open(entry) as member,io.TextIOWrapper(member,encoding="latin-1",newline="") as stream:
-                result=parse(stream,year)
+            with z.open(entry) as member:
+                header=member.peek(4096).split(b"\n",1)[0]
+                try: header.decode("utf-8-sig"); encoding="utf-8-sig"
+                except UnicodeDecodeError: encoding="latin-1"
+                with io.TextIOWrapper(member,encoding=encoding,newline="") as stream:
+                    result=parse(stream,year)
     return {**result,"source":"CGU / Portal da Transparência / arquivos abertos","code":"OrcamentoDespesa","url":url,"dictionary":DICT,"unit":"R$ correntes (strings decimais exatas)","classification":"execução orçamentária do exercício, sujeita a revisão","scope":"órgão superior 36000, agregado por UO; não equivale automaticamente ao endpoint autenticado; sem liquidação","raw_sha256":digest.hexdigest(),"raw_bytes":size,"csv_member":entry.filename,"http":http,"http_last_modified":modified,"source_updated":None,"capture_started_at":started,"captured_at":dt.datetime.now(dt.timezone.utc).isoformat()}
 if __name__=="__main__":
     d=collect()
