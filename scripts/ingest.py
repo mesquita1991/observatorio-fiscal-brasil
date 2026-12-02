@@ -43,6 +43,10 @@ def read_json(url,headers=None,body=None):
 
 def series(code,days,name,unit):
     start=TODAY-dt.timedelta(days=days)
+    # Monthly SGS series label each competence by the first day of its month.
+    # Query the entire boundary month; keep daily Selic validation strict.
+    monthly=code in (13762,5760)
+    if monthly: start=start.replace(day=1)
     url=SGS+str(code)+'/dados?'+urlencode({'formato':'json','dataInicial':start.strftime('%d/%m/%Y'),'dataFinal':TODAY.strftime('%d/%m/%Y')})
     raw=read_json(url)
     if not isinstance(raw,list): raise ValueError('SGS: esquema inválido')
@@ -50,8 +54,9 @@ def series(code,days,name,unit):
     for r in raw:
         d=dt.datetime.strptime(r['data'],'%d/%m/%Y').date()
         if d>TODAY or d<start: raise ValueError('SGS: data fora da janela')
+        if monthly and d.day!=1: raise ValueError('SGS: competência mensal inválida')
         rows.append({'period':d.isoformat(),'value':number(r['valor'])})
-    return {'source':'Banco Central do Brasil','code':'SGS '+str(code),'url':url,'name':name,'unit':unit,'classification':'observado','scope':'janela móvel de '+str(days)+' dias','rows':rows}
+    return {'source':'Banco Central do Brasil','code':'SGS '+str(code),'url':url,'name':name,'unit':unit,'classification':'observado','scope':('janela móvel de '+str(days)+' dias, início alinhado ao mês civil' if monthly else 'janela móvel de '+str(days)+' dias'),'rows':rows}
 
 def imf(code,name,unit):
     url=IMF+code+'/'+'/'.join(COUNTRIES)
