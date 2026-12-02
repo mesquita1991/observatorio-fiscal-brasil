@@ -97,11 +97,29 @@ def reconcile(rows):
         results.append({"period":p,"status":"ok" if all(abs(D(x))<=D("0.005") for x in errors.values()) else "mismatch","errors_brl_billion":errors})
     return results
 
+def homologate(d):
+    rows=d["rows"]
+    first=min(r["period"] for r in rows)
+    last=max(r["period"] for r in rows)
+    checks=reconcile(rows)
+    applicable=[x for x in checks if first<=x["period"]<=last]
+    if len(applicable)<2 or any(x["status"]!="ok" for x in applicable):
+        raise ValueError("RMD não reconciliado nas competências coincidentes")
+    # A newer RMD may be available before the source CSV is updated.
+    # Missing later months are recorded, not filled or inferred.
+    return {**d,"code":"DPF-ESTOQUE-CSV","name":"Estoque da Dívida Pública Federal por carteira e tipo",
+            "scope":"recorte retornado pelo CSV oficial; agregação mensal por carteira e tipo; sem soma entre carteiras",
+            "coverage":{"first_period":first,"last_period":last,"advertised_first_period":"2006-01",
+                        "latest_reference_period":max(RMD),"source_lag_to_reference":last<max(RMD)},
+            "reference":{"url":RMD_URL,"publication_date":"2026-11-30","table":"2.1","page":10,
+                         "unit":"R$ bilhões","checks":checks},
+            "validation":"reconciliado apenas nas competências de referência coincidentes; não implica validação externa de todos os meses"}
+
 if __name__=="__main__":
-    d=collect()
+    d=homologate(collect())
     print(json.dumps({k:v for k,v in d.items() if k!="rows"},ensure_ascii=False))
     checks=reconcile(d["rows"])
     print(json.dumps({"rmd_url":RMD_URL,"publication_date":"2026-11-30","reconciliation":checks},ensure_ascii=False))
     print(json.dumps({"first":d["rows"][0],"last_period":d["rows"][-1]["period"],"groups":len(d["rows"]),"last_month_rows":[x for x in d["rows"] if x["period"]==d["rows"][-1]["period"]]},ensure_ascii=False))
 
-    if any(x["status"]!="ok" for x in checks): raise SystemExit("RMD não reconciliado; não homologar")
+
