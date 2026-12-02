@@ -77,6 +77,12 @@ def pop():
     if any(not r['period'].isdigit() or int(r['period'])>YEAR or r['value']<=0 for r in rows): raise ValueError('IBGE: período ou população inválida')
     return {'source':'IBGE / SIDRA','code':'6579','url':IBGE,'name':'População residente estimada','unit':'pessoas','classification':'estimativa oficial','scope':'Brasil; anos retornados pela fonte','rows':rows}
 
+def tesouro_numeric():
+    import tesouro_dpf
+    # A catalogue is not a numeric observation. On failure, preserve history
+    # through the existing ingest error path rather than reporting success.
+    return tesouro_dpf.homologate(tesouro_dpf.collect())
+
 def tesouro():
     try:
         raw=read_json(CKAN)
@@ -124,7 +130,7 @@ SOURCES={
  'selic':lambda:series(432,365,'Meta Selic','% a.a.'),
  'pop':pop,'imf':lambda:imf('GGXWDG_NGDP','Dívida bruta do governo geral','% PIB'),
  'imfgdp':lambda:imf('NGDPD','PIB nominal','US$ bilhões'),
- 'tesouro':tesouro,'siop':siop,'portal':portal}
+ 'tesouro':tesouro_numeric,'siop':siop,'portal':portal}
 
 def atomic(path,obj):
     path.parent.mkdir(parents=True,exist_ok=True)
