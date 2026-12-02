@@ -38,7 +38,8 @@ def value(s):
     # Source is in nominal BRL; no automatic scale conversion.
     if re.fullmatch(r"[+-]?\d+,\d+",s): s=s.replace(",",".")
     elif re.fullmatch(r"[+-]?\d{1,3}(?:\.\d{3})+,\d+",s): s=s.replace(".","").replace(",",".")
-    elif not re.fullmatch(r"[+-]?\d+(?:\.\d+)?",s): raise ValueError("Formato monetário inválido")
+    elif re.fullmatch(r"[+-]?\d+(?:[.,]\d+)?[eE][+-]?\d{1,3}",s): s=s.replace(",",".")
+    elif not re.fullmatch(r"[+-]?\d+(?:\.\d+)?",s): raise ValueError("Formato monetário inválido: "+repr(s)[:100])
     n=D(s)
     if not n.is_finite(): raise ValueError("Valor inválido")
     return n
@@ -62,7 +63,9 @@ def parse(raw):
         p="Mercado" if p=="mercado" else "BACEN"
         d="Interna" if d in ("interna","dividainterna") else "Externa"
         key=(period(month),p,d)
-        sums[key]+=value(amount); counts[key]+=1; n+=1
+        try: sums[key]+=value(amount)
+        except ValueError as e: raise ValueError(f"Linha {reader.line_num}; competência {p} {d} {key[0]}: {e}") from None
+        counts[key]+=1; n+=1
     if not n or len(sums)<2: raise ValueError("Cobertura insuficiente")
     rows=[{"period":k[0],"portfolio":k[1],"debt_type":k[2],"value_brl":format(v,"f"),"source_rows":counts[k]} for k,v in sorted(sums.items())]
     if sum(x["source_rows"] for x in rows)!=n: raise ValueError("Contagem divergente")
@@ -76,7 +79,28 @@ def collect():
     if len(raw)>MAX: raise ValueError("CSV excede limite; não publicar recorte")
     result=parse(raw)
     return {**result,"source":"Tesouro Nacional / Estoque DPF","url":URL,"dictionary":DICTIONARY,"unit":"R$ correntes","classification":"observado, sujeito a revisão","scope":"agregação por mês, carteira e tipo de dívida; sem soma entre carteiras","raw_sha256":hashlib.sha256(raw).hexdigest(),"raw_bytes":len(raw),"http":http,"capture_started_at":start,"captured_at":dt.datetime.now(dt.timezone.utc).isoformat(),"http_last_modified":modified,"release_date":None,"validation":"pilot; reconciliation against independently published RMD required"}
+
+# RMD October 2026, table 2.1, p.10, published 30/11/2026.
+# Values in R$ billions rounded to 2 decimal places; tolerance half a display unit.
+RMD_URL="https://www.tesourotransparente.gov.br/publicacoes/relatorio-mensal-da-divida-rmd/2026/10"
+RMD={"2025-12":{"Interna":"8309.03","Externa":"326.07","DPF":"8635.09"},"2026-09":{"Interna":"9037.54","Externa":"345.41","DPF":"9382.95"},"2026-10":{"Interna":"9139.10","Externa":"361.48","DPF":"9500.57"}}
+def reconcile(rows):
+    results=[]
+    for p,expected in RMD.items():
+        groups={r["debt_type"]:D(r["value_brl"])/D(10**9) for r in rows if r["period"]==p and r["portfolio"]=="Mercado"}
+        if set(groups)!={"Interna","Externa"}:
+            results.append({"period":p,"status":"missing"})
+            continue
+        groups["DPF"]=sum(groups.values())
+        errors={k:format(groups[k]-D(v),"f") for k,v in expected.items()}
+        results.append({"period":p,"status":"ok" if all(abs(D(x))<=D("0.005") for x in errors.values()) else "mismatch","errors_brl_billion":errors})
+    return results
+
 if __name__=="__main__":
     d=collect()
     print(json.dumps({k:v for k,v in d.items() if k!="rows"},ensure_ascii=False))
+    checks=reconcile(d["rows"])
+    print(json.dumps({"rmd_url":RMD_URL,"publication_date":"2026-11-30","reconciliation":checks},ensure_ascii=False))
     print(json.dumps({"first":d["rows"][0],"last_period":d["rows"][-1]["period"],"groups":len(d["rows"]),"last_month_rows":[x for x in d["rows"] if x["period"]==d["rows"][-1]["period"]]},ensure_ascii=False))
+
+    if any(x["status"]!="ok" for x in checks): raise SystemExit("RMD não reconciliado; não homologar")
