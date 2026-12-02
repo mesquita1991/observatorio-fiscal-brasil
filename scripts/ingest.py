@@ -118,13 +118,19 @@ def portal():
     else: raise ValueError('CGU: limite de 100 páginas; não publicar resultado parcial')
     return {'source':'CGU / Portal da Transparência','code':'despesas/por-orgao','url':PORTAL,'params':{'ano':YEAR,'orgaoSuperior':'36000'},'name':'Despesas por órgão — Ministério da Saúde','unit':'dados de execução','classification':'execução anual; atualizada pela fonte','scope':'órgão superior 36000; paginação concluída','rows':rows}
 
+def portal_open():
+    import cgu_open
+    # Use the official open annual archive, never require an API key.
+    # Distinct scope and code prevent comparison with the authenticated API.
+    return cgu_open.collect(YEAR)
+
 SOURCES={
  'dbgg':lambda:series(13762,3650,'Dívida bruta do governo geral','% PIB'),
  'juros':lambda:series(5760,3650,'Juros nominais acumulados em 12 meses','% PIB'),
  'selic':lambda:series(432,365,'Meta Selic','% a.a.'),
  'pop':pop,'imf':lambda:imf('GGXWDG_NGDP','Dívida bruta do governo geral','% PIB'),
  'imfgdp':lambda:imf('NGDPD','PIB nominal','US$ bilhões'),
- 'tesouro':tesouro,'siop':siop,'portal':portal}
+ 'tesouro':tesouro,'siop':siop,'portal':portal_open}
 
 def atomic(path,obj):
     path.parent.mkdir(parents=True,exist_ok=True)
