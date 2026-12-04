@@ -25,9 +25,12 @@ jobs:
           python3 scripts/test_tesouro_dpf.py
           python3 migration/test_recover_vercel.py
           npm ci --ignore-scripts
-          npm audit --omit=dev --audit-level=moderate
           npm run test:legacy
           node --check migration/browser_pages.mjs
+      - name: Audit dependencies (separate from functional verification)
+        id: audit
+        continue-on-error: true
+        run: npm audit --omit=dev --audit-level=moderate
       - name: Check scoped CI credentials without printing values
         id: auth
         env:
@@ -72,8 +75,13 @@ jobs:
             target=https://f1700b82.observatorio-fiscal-brasil-2026.pages.dev
           fi
           node migration/browser_pages.mjs "$target"
+      - name: Require reviewed dependency security before retirement
+        if: always() && steps.audit.outcome != 'success'
+        run: |
+          echo "::error::Dependency audit requires review; no retirement authorization."
+          exit 1
       - name: Fail closed if automated deployment has not been proven
-        if: steps.auth.outputs.configured != 'true'
+        if: always() && steps.auth.outputs.configured != 'true'
         run: |
           echo "::error::Cloudflare CI credentials missing; Vercel retirement not authorized by this gate."
           exit 1
