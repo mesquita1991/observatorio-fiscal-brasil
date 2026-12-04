@@ -28,4 +28,4 @@ jobs:
           npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
           npx --no-install playwright install --with-deps chromium
       - name: Real Pages UI test
-        run: node migration/browser_pages.mjs https://f1700b82.observatorio-fiscal-brasil-2026.pages.dev
+        run: node migration/browser_pages.mjs https://homologacao-legado.observatorio-fiscal-brasil-2026.pages.dev

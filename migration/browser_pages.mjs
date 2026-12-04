@@ -48,7 +48,7 @@ try{
  await page.locator("#clear-report").click();await count("#report-entries .entry",0);
  console.log("PASS: orçamento por órgão, CSV, relatório integrado e acionamento de impressão");
  await page.goto(new URL("/#historico",base).href,{waitUntil:"domcontentloaded"});
- await page.waitForURL("**/legado/monitor/#historico");
+ await page.waitForFunction(()=>location.pathname==="/legado/monitor/"&&location.hash==="#historico",null,{timeout:15000});
  await wait("#notice","Consultas encerradas");
  await page.locator("#indicator").selectOption("dbgg");await page.waitForFunction(()=>document.querySelectorAll("#table tr").length>2);
  const legacy=JSON.parse((await download("#raw")).text);assert.equal(legacy.status,"ok");assert.equal(legacy.version,sha(legacy.rows));assert.ok(legacy.rows.at(-1).period>=db.rows.at(-1).period);

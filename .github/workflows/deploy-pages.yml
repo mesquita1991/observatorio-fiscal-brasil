@@ -11,7 +11,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: fiscal-pages-production
+  group: fiscal-pages-preview
   cancel-in-progress: false
 jobs:
   deploy:
@@ -49,6 +49,6 @@ jobs:
         run: |
           sha="$(git rev-parse HEAD)"
           test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$sha"
-          npx --yes wrangler@4.171.0 pages deploy public --project-name observatorio-fiscal-brasil-2026 --branch main --commit-hash "$sha"
+          npx --yes wrangler@4.171.0 pages deploy public --project-name observatorio-fiscal-brasil-2026 --branch homologacao-legado --commit-hash "$sha"
       - name: Verificar publicação por readback
-        run: node migration/smoke_pages.mjs https://observatorio-fiscal-brasil-2026.pages.dev
+        run: node migration/smoke_pages.mjs https://homologacao-legado.observatorio-fiscal-brasil-2026.pages.dev
