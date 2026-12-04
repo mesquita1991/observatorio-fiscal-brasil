@@ -1,0 +1,31 @@
+name: Homologação interativa Pages
+on:
+  push:
+    branches: ['migration/legacy-verified-20261204']
+    paths: ['migration/browser_pages.mjs','.github/workflows/browser-pages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: fiscal-browser-homologation
+  cancel-in-progress: false
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install locked dependencies
+        run: npm ci --ignore-scripts
+      - name: Audit production dependencies
+        run: |
+          npm audit --omit=dev --json > audit.json || true
+          node -e 'const x=require("./audit.json"); if(x.error) { console.log(x.error.summary); process.exit(1); } console.log(JSON.stringify(x.vulnerabilities,null,2))'
+      - name: Install test-only browser tooling
+        run: |
+          npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
+          npx --no-install playwright install --with-deps chromium
+      - name: Real Pages UI test
+        run: node migration/browser_pages.mjs https://f1700b82.observatorio-fiscal-brasil-2026.pages.dev
