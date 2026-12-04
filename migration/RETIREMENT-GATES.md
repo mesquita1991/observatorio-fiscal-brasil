@@ -22,3 +22,10 @@
 9. Só após os gates, revisar perda de URLs antigas e solicitar confirmação no painel Vercel para excluir exclusivamente o projeto acima.
 
 Nenhuma etapa deve marcar sucesso presumido. Se alguma fonte estiver indisponível, preserve o último dado válido e declare a limitação. Não excluir backups, fontes, outros projetos ou branches.
+
+## Atualização posterior da mesma data
+- Gate 47450102228 confirmou CLOUDFLARE_ACCOUNT_ID presente e CLOUDFLARE_API_TOKEN ausente. Não foi realizado novo deploy.
+- A divergência do manifesto da prévia Windows é exclusivamente CRLF: SHA-256 LF 3fb9a6b46a630e99b4d4aec37c492af6d0c2883c2788b3239ccc9e0342172403 e CRLF 569bad315b1d4b87435e2acbb08f7c654b676253b2eaeee25ed1417dc6eed4fa, ambos recalculados a partir do blob Git. Commit 471ba8c preserva bytes de public/data e migration/original-config; não relaxar readback estrito.
+- Chromium 47450379974 concluiu os cinco grupos interativos com sucesso na prévia existente, inclusive fragmento legado, importação válida, rejeição de corrupção, comparação, dossiê e viewport móvel. A etapa não certifica o bundle corrigido ainda não publicado.
+- Experimento 47450259082 aprovou glob 14.0.7 e uuid 11.1.1, mantendo ExcelJS 4.4.0: npm audit zero, regressão, XLSX, archiver e rimraf. Blobs idênticos ao diff gerado: package.json 514a6f7c62cb6ecc73589ab37091e7e981514737; package-lock.json ba738b50712f2204546027c9cc3ae33fd9b52eb6. CI 47450435475 aprovou regressão após incorporação.
+- Commit 6a5fda8 prepara pipeline main com estágio preview, verificação de manifesto e release.json, Chromium, comparação do SHA de main antes da promoção, produção e readback. O workflow permanece na branch candidata, não ativado em main. O merge continua subordinado ao gate de preview atualizado.
