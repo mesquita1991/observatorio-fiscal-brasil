@@ -51,7 +51,8 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID || secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           npx --yes wrangler@4.171.0 pages deploy public --project-name observatorio-fiscal-brasil-2026 --branch retirement-gate --commit-hash "$(git rev-parse HEAD)"
-      - name: Validate HTTP and data readback
+      - name: Validate HTTP and data readback of newly deployed candidate
+        if: steps.auth.outputs.configured == 'true'
         env:
           CONFIGURED: ${{ steps.auth.outputs.configured }}
         run: |
@@ -65,7 +66,7 @@ jobs:
         run: |
           npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
           npx --no-install playwright install --with-deps chromium
-      - name: Real browser verification
+      - name: Real browser verification (existing preview is diagnostic only without credentials)
         env:
           CONFIGURED: ${{ steps.auth.outputs.configured }}
         run: |
