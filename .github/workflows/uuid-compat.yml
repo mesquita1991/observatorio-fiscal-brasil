@@ -1,0 +1,38 @@
+name: Verificar atualização segura UUID
+on:
+  push:
+    branches: ['migration/legacy-verified-20261204']
+    paths: ['.github/workflows/uuid-compat.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Try compatible override without publishing or modifying Git
+        run: |
+          npm pkg set overrides.exceljs.uuid=11.1.1
+          npm install --package-lock-only --ignore-scripts
+          npm ci --ignore-scripts
+          npm audit --omit=dev --audit-level=moderate
+          npm run test:legacy
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import ExcelJS from 'exceljs';
+          const wb=new ExcelJS.Workbook(), s=wb.addWorksheet('Countries');
+          s.addRow(['Country','Series',2025,2026,2027]);
+          s.addRow(['BRA','NGDPD',1234.5,1300,1400]);
+          s.getCell('B2').note='Official data fixture';
+          const raw=await wb.xlsx.writeBuffer();
+          const restored=new ExcelJS.Workbook();
+          await restored.xlsx.load(raw);
+          assert.equal(restored.getWorksheet('Countries').getCell('C2').value,1234.5);
+          assert.equal(restored.getWorksheet('Countries').getCell('B2').note,'Official data fixture');
+          console.log('PASS: XLSX roundtrip including note');
+          JS
+          git diff -- package.json package-lock.json
