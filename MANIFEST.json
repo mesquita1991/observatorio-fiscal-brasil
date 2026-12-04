@@ -1,0 +1,97 @@
+{
+  "version": "3.3.0",
+  "deployment": "dpl_7hSrBm9c2E339ieBftMbxV2YMcJL",
+  "source": "https://atlas-historico-fazenda-brasileira.vercel.app",
+  "target": "https://atlas-historico-fazenda-brasileira.pages.dev/",
+  "files": [
+    {
+      "path": "site/IPCA_Brasil_1994_2026.csv",
+      "sourceSHA1": "c7e3eb7f04470ea5209ba095541022c4ee791694"
+    },
+    {
+      "path": "site/atlas_dados.json",
+      "sourceSHA1": "4bbb8b11a9f3244aaa6459ecd2a752fe776379fb"
+    },
+    {
+      "path": "site/cronologia.csv",
+      "sourceSHA1": "70b8bd849252d75069e9c522132c894301371a3b"
+    },
+    {
+      "path": "site/index.html",
+      "sourceSHA1": "773f2945bca549c189ee1e3dc4a7648f1ebdd17d"
+    },
+    {
+      "path": "site/mneh-engine.js",
+      "sourceSHA1": "5b2e61519267e9fc63796b80dab80ad23514d6af"
+    },
+    {
+      "path": "site/mneh.html",
+      "sourceSHA1": "f1a3d87db3f724927cf0e79c3d154200a60a3f79"
+    },
+    {
+      "path": "site/mneh2-engine.js",
+      "sourceSHA1": "00ee369b718ec4cbd35d39f5d5e64a4f852e5a8c"
+    },
+    {
+      "path": "site/mneh2.html",
+      "sourceSHA1": "7e03e9063b4fa461e1fdb3273be56604c302e594"
+    },
+    {
+      "path": "site/mneh3-v3.0.0.csv",
+      "sourceSHA1": "4e9f97a34b75c284438341df9c1a7fa9b91f7804"
+    },
+    {
+      "path": "site/mneh3-v3.0.0.json",
+      "sourceSHA1": "66de4bd35e19256b240d6f99e5f33a8e766b4faf"
+    },
+    {
+      "path": "site/mneh3-v3.1.0.csv",
+      "sourceSHA1": "abe8098f39176825d41f2db024349e3474a3f88d"
+    },
+    {
+      "path": "site/mneh3-v3.1.0.json",
+      "sourceSHA1": "b99a61a12f52ee7b624d7f1a8f1821ca0ff877be"
+    },
+    {
+      "path": "site/mneh3-v3.2.0.csv",
+      "sourceSHA1": "9cf32185f867cfbf2e692263db50811150bb32b4"
+    },
+    {
+      "path": "site/mneh3-v3.2.0.json",
+      "sourceSHA1": "913b93d30e8036633acb592cf58afefaca7771b7"
+    },
+    {
+      "path": "site/mneh3-v3.3.0.csv",
+      "sourceSHA1": "ed02bdd195d50e0a1d84dc159fe03c755b3f71f5"
+    },
+    {
+      "path": "site/mneh3-v3.3.0.json",
+      "sourceSHA1": "3fde337cddb85e9ba794079d42655558a7cb179c"
+    },
+    {
+      "path": "site/mneh3.html",
+      "sourceSHA1": "8216128611f8b98d1a8e41e650d1bcc3da968423"
+    },
+    {
+      "path": "site/mneh31.html",
+      "sourceSHA1": "f31943ca6257703bccd24237e020a9f544bf53dc"
+    },
+    {
+      "path": "site/mneh32.html",
+      "sourceSHA1": "57d2f851e7c252f10092b1cd4fc3511ab1a094ac"
+    },
+    {
+      "path": "site/mneh33.html",
+      "sourceSHA1": "09be917ab36e84f607e182673109c53145c254b0"
+    },
+    {
+      "path": "site/relatorio.html",
+      "sourceSHA1": "1edcf7dbc634f49819126f3ff011180ffa8e92f6"
+    },
+    {
+      "path": "site/series_nacionais.csv",
+      "sourceSHA1": "4b814e1e5f1d7408e8ea0c76333f25b28250fc3d"
+    }
+  ],
+  "status": "public production source mirror; Cloudflare parity not attested"
+}
