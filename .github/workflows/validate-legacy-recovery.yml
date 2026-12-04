@@ -40,3 +40,4 @@ jobs:
         run: |
           npm ci --ignore-scripts
           npm run test:legacy
+          if [ -f migration/smoke_pages.mjs ]; then node --check migration/smoke_pages.mjs; fi
