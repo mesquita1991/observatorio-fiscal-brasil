@@ -1,0 +1,12 @@
+{
+  "name": "observatorio-fiscal-brasil",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "exceljs": "4.4.0"
+  },
+  "scripts": {
+    "test:legacy": "node migration/test_legacy_contract.mjs"
+  }
+}
