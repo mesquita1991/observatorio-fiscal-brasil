@@ -2,7 +2,7 @@ name: Gate de homologacao e credenciais Pages
 on:
   push:
     branches: ['migration/legacy-verified-20261204']
-    paths: ['.github/workflows/retirement-gate.yml']
+    paths: ['.github/workflows/retirement-gate.yml','package*.json','functions/**','lib/**','public/**','wrangler.toml','.gitattributes','migration/smoke_pages.mjs','migration/browser_pages.mjs','.github/workflows/deploy-pages.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -27,6 +27,7 @@ jobs:
           npm ci --ignore-scripts
           npm run test:legacy
           node --check migration/browser_pages.mjs
+          node --input-type=module -e 'import {writeFileSync,readFileSync} from "node:fs";import {createHash} from "node:crypto";import {execFileSync} from "node:child_process";writeFileSync("public/release.json",JSON.stringify({commit:execFileSync("git",["rev-parse","HEAD"],{encoding:"utf8"}).trim(),manifestSha256:createHash("sha256").update(readFileSync("public/data/manifest.json")).digest("hex")})+"\n")'
       - name: Audit dependencies (separate from functional verification)
         id: audit
         continue-on-error: true
@@ -62,6 +63,7 @@ jobs:
             target=https://f1700b82.observatorio-fiscal-brasil-2026.pages.dev
           fi
           node migration/smoke_pages.mjs "$target"
+          curl --fail --silent --show-error --retry 3 -H 'Cache-Control: no-cache' "$target/release.json" | cmp - public/release.json
       - name: Install test browser
         run: |
           npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
