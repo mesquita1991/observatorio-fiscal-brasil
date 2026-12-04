@@ -1,0 +1,4712 @@
+{
+  "version": "3.0.0",
+  "asOf": "2026-12-02",
+  "sources": {
+    "ipea": {
+      "title": "Ipeadata — PIB real anual SCN10_PIBG10",
+      "url": "https://www.ipeadata.gov.br/ExibeSerie.aspx?serid=1184389725",
+      "vintage": "10/07/2026",
+      "locator": "Tabela anual 1901–2025",
+      "state": "recuperado"
+    },
+    "villela": {
+      "title": "André Arruda Villela (2022), As Estatísticas de Receitas e Despesas do Governo do Império do Brasil",
+      "url": "https://www.scielo.br/j/ee/a/xzzDNGMnkNVWYZ7LBxrch4g/?lang=pt",
+      "locator": "Tabelas 1–4 e série alternativa",
+      "state": "recuperado"
+    },
+    "ehb": {
+      "title": "IBGE Estatísticas Históricas do Brasil (1990), tabela 12.1, reproduzida em Villela (2022)",
+      "url": "https://www.scielo.br/j/ee/a/xzzDNGMnkNVWYZ7LBxrch4g/?lang=pt",
+      "locator": "Tabelas 1–4, linha EHB; acesso indireto",
+      "state": "recuperado por fonte secundária"
+    },
+    "aeb": {
+      "title": "IBGE AEB, edição original do Atlas",
+      "url": "https://anuario.ibge.gov.br/images/aeb/2024/s7/2_pdf/s7t5102.pdf",
+      "state": "preservado"
+    },
+    "mpd": {
+      "title": "Maddison Project Database 2023, Bolt e Van Zanden",
+      "url": "https://doi.org/10.34894/INZBF2",
+      "state": "catalogado; arquivo numérico não recuperado"
+    },
+    "rtn": {
+      "title": "Tesouro Nacional — Resultado do Tesouro Nacional",
+      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/resultado-do-tesouro-nacional",
+      "state": "catalogado; arquivo numérico não recuperado"
+    },
+    "balancos": {
+      "title": "Balanços da Receita e Despeza do Império",
+      "url": "https://www.scielo.br/j/ee/a/xzzDNGMnkNVWYZ7LBxrch4g/?lang=pt",
+      "state": "acesso indireto por Villela; originais não recuperados"
+    }
+  },
+  "pib": [
+    {
+      "year": 1901,
+      "value": 14.36,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1902,
+      "value": -0.48,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1903,
+      "value": 1.94,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1904,
+      "value": 1.43,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1905,
+      "value": 3.29,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1906,
+      "value": 12.73,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1907,
+      "value": 0.81,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1908,
+      "value": -3.2,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1909,
+      "value": 10.33,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1910,
+      "value": 2.62,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1911,
+      "value": 5.84,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1912,
+      "value": 6.9,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1913,
+      "value": 2.9,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1914,
+      "value": -1.25,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1915,
+      "value": 0.32,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1916,
+      "value": 0.95,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1917,
+      "value": 9.4,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1918,
+      "value": -2.01,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1919,
+      "value": 7.89,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1920,
+      "value": 12.47,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1921,
+      "value": 1.9,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1922,
+      "value": 7.8,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1923,
+      "value": 8.6,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1924,
+      "value": 1.4,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1925,
+      "value": 0,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1926,
+      "value": 5.2,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1927,
+      "value": 10.8,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1928,
+      "value": 11.5,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1929,
+      "value": 1.1,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1930,
+      "value": -2.1,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1931,
+      "value": -3.3,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1932,
+      "value": 4.3,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1933,
+      "value": 8.9,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1934,
+      "value": 9.2,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1935,
+      "value": 3,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1936,
+      "value": 12.1,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1937,
+      "value": 4.6,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1938,
+      "value": 4.5,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1939,
+      "value": 2.5,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1940,
+      "value": -1,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1941,
+      "value": 4.9,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1942,
+      "value": -2.7,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1943,
+      "value": 8.5,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1944,
+      "value": 7.6,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1945,
+      "value": 3.2,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1946,
+      "value": 11.6,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1947,
+      "value": 2.4,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "reconstrução retrospectiva"
+    },
+    {
+      "year": 1948,
+      "value": 9.7,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1949,
+      "value": 7.7,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1950,
+      "value": 6.8,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1951,
+      "value": 4.9,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1952,
+      "value": 7.3,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1953,
+      "value": 4.7,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1954,
+      "value": 7.8,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1955,
+      "value": 8.8,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1956,
+      "value": 2.9,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1957,
+      "value": 7.7,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1958,
+      "value": 10.8,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1959,
+      "value": 9.8,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1960,
+      "value": 9.4,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1961,
+      "value": 8.6,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1962,
+      "value": 6.6,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1963,
+      "value": 0.6,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1964,
+      "value": 3.4,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1965,
+      "value": 2.4,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1966,
+      "value": 6.7,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1967,
+      "value": 4.2,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1968,
+      "value": 9.8,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1969,
+      "value": 9.5,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1970,
+      "value": 10.4,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1971,
+      "value": 11.34,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1972,
+      "value": 11.94,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1973,
+      "value": 13.97,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1974,
+      "value": 8.15,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1975,
+      "value": 5.17,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1976,
+      "value": 10.26,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1977,
+      "value": 4.93,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1978,
+      "value": 4.97,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1979,
+      "value": 6.76,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1980,
+      "value": 9.2,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1981,
+      "value": -4.25,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1982,
+      "value": 0.83,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1983,
+      "value": -2.93,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1984,
+      "value": 5.4,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1985,
+      "value": 7.85,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1986,
+      "value": 7.49,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1987,
+      "value": 3.53,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1988,
+      "value": -0.06,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1989,
+      "value": 3.16,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1990,
+      "value": -4.35,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1991,
+      "value": 1.03,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1992,
+      "value": -0.54,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1993,
+      "value": 4.92,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1994,
+      "value": 5.85,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1995,
+      "value": 4.22,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "contas nacionais; referência histórica"
+    },
+    {
+      "year": 1996,
+      "value": 2.21,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "estimativa trimestral referência 2010"
+    },
+    {
+      "year": 1997,
+      "value": 3.39,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "estimativa trimestral referência 2010"
+    },
+    {
+      "year": 1998,
+      "value": 0.34,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "estimativa trimestral referência 2010"
+    },
+    {
+      "year": 1999,
+      "value": 0.47,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "estimativa trimestral referência 2010"
+    },
+    {
+      "year": 2000,
+      "value": 4.39,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "estimativa trimestral referência 2010"
+    },
+    {
+      "year": 2001,
+      "value": 1.39,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2002,
+      "value": 3.05,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2003,
+      "value": 1.14,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2004,
+      "value": 5.76,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2005,
+      "value": 3.2,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2006,
+      "value": 3.96,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2007,
+      "value": 6.07,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2008,
+      "value": 5.09,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2009,
+      "value": -0.13,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2010,
+      "value": 7.53,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2011,
+      "value": 3.97,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2012,
+      "value": 1.92,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2013,
+      "value": 3,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2014,
+      "value": 0.5,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2015,
+      "value": -3.55,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2016,
+      "value": -3.28,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2017,
+      "value": 1.32,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2018,
+      "value": 1.78,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2019,
+      "value": 1.22,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2020,
+      "value": -3.28,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2021,
+      "value": 4.76,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2022,
+      "value": 3.02,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2023,
+      "value": 3.24,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2024,
+      "value": 3.42,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    },
+    {
+      "year": 2025,
+      "value": 2.29,
+      "unit": "% a.a.",
+      "source": "ipea",
+      "status": "referência 2010; revisão conforme fonte"
+    }
+  ],
+  "fiscal": [
+    {
+      "label": "1823",
+      "start": "1823-01-01",
+      "end": "1824-01-01",
+      "scope": "Rio de Janeiro (cidade/província)",
+      "months": 12,
+      "villela": {
+        "receita": 3183,
+        "despesa": 3876
+      },
+      "ehb": {
+        "receita": 3802,
+        "despesa": 4702
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1824",
+      "start": "1824-01-01",
+      "end": "1825-01-01",
+      "scope": "Rio de Janeiro (cidade/província)",
+      "months": 12,
+      "villela": {
+        "receita": 3711,
+        "despesa": 4612
+      },
+      "ehb": {
+        "receita": 6029,
+        "despesa": 9618
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1825",
+      "start": "1825-01-01",
+      "end": "1826-01-01",
+      "scope": "Rio de Janeiro (cidade/província)",
+      "months": 12,
+      "villela": {
+        "receita": 3733,
+        "despesa": 4126
+      },
+      "ehb": {
+        "receita": 4721,
+        "despesa": 8358
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1826",
+      "start": "1826-01-01",
+      "end": "1827-01-01",
+      "scope": "Rio de Janeiro (cidade/província)",
+      "months": 12,
+      "villela": {
+        "receita": 3981,
+        "despesa": 6329
+      },
+      "ehb": {
+        "receita": 4372,
+        "despesa": 9409
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1827",
+      "start": "1827-01-01",
+      "end": "1828-01-01",
+      "scope": "Rio de Janeiro (cidade/província)",
+      "months": 12,
+      "villela": {
+        "receita": 4277,
+        "despesa": 10300
+      },
+      "ehb": {
+        "receita": 6916,
+        "despesa": 11842
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1828.1",
+      "start": "1828-01-01",
+      "end": "1828-07-01",
+      "scope": "Rio de Janeiro (cidade/província)",
+      "months": 6,
+      "villela": {
+        "receita": 3126,
+        "despesa": 5747
+      },
+      "ehb": {
+        "receita": 7228,
+        "despesa": 10680
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1828-29",
+      "start": "1828-07-01",
+      "end": "1829-07-01",
+      "scope": "Rio de Janeiro (cidade/província)",
+      "months": 12,
+      "villela": {
+        "receita": 6241,
+        "despesa": 11694
+      },
+      "ehb": {
+        "receita": 9881,
+        "despesa": 13911
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1829-30",
+      "start": "1829-07-01",
+      "end": "1830-07-01",
+      "scope": "abrangência nacional provável; série revisada ausente",
+      "months": 12,
+      "villela": {
+        "receita": null,
+        "despesa": null
+      },
+      "ehb": {
+        "receita": 16531,
+        "despesa": 18213
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1830-31",
+      "start": "1830-07-01",
+      "end": "1831-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 12712,
+        "despesa": 13682
+      },
+      "ehb": {
+        "receita": 16779,
+        "despesa": 19778
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1831-32",
+      "start": "1831-07-01",
+      "end": "1832-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 9705,
+        "despesa": 12126
+      },
+      "ehb": {
+        "receita": 11796,
+        "despesa": 11502
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1832-33",
+      "start": "1832-07-01",
+      "end": "1833-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 11289,
+        "despesa": 11740
+      },
+      "ehb": {
+        "receita": 16132,
+        "despesa": 14263
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1833-34",
+      "start": "1833-07-01",
+      "end": "1834-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 11709,
+        "despesa": 11478
+      },
+      "ehb": {
+        "receita": 12472,
+        "despesa": 11478
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1834-35",
+      "start": "1834-07-01",
+      "end": "1835-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 13031,
+        "despesa": 12908
+      },
+      "ehb": {
+        "receita": 14820,
+        "despesa": 12908
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1835-36",
+      "start": "1835-07-01",
+      "end": "1836-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 13761,
+        "despesa": 14340
+      },
+      "ehb": {
+        "receita": 14135,
+        "despesa": 14340
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1836-37",
+      "start": "1836-07-01",
+      "end": "1837-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 13039,
+        "despesa": 13980
+      },
+      "ehb": {
+        "receita": 14477,
+        "despesa": 13980
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1837-38",
+      "start": "1837-07-01",
+      "end": "1838-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 12134,
+        "despesa": 18920
+      },
+      "ehb": {
+        "receita": 12672,
+        "despesa": 18920
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1838-39",
+      "start": "1838-07-01",
+      "end": "1839-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 15548,
+        "despesa": 18131
+      },
+      "ehb": {
+        "receita": 14971,
+        "despesa": 18131
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1839-40",
+      "start": "1839-07-01",
+      "end": "1840-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 17567,
+        "despesa": 24969
+      },
+      "ehb": {
+        "receita": 15948,
+        "despesa": 24969
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1840-41",
+      "start": "1840-07-01",
+      "end": "1841-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 19255,
+        "despesa": 22772
+      },
+      "ehb": {
+        "receita": 16311,
+        "despesa": 22772
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1841-42",
+      "start": "1841-07-01",
+      "end": "1842-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 18415,
+        "despesa": 21879
+      },
+      "ehb": {
+        "receita": 16319,
+        "despesa": 27483
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1842-43",
+      "start": "1842-07-01",
+      "end": "1843-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 16472,
+        "despesa": 22238
+      },
+      "ehb": {
+        "receita": 18712,
+        "despesa": 29165
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1843-44",
+      "start": "1843-07-01",
+      "end": "1844-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 21114,
+        "despesa": 25947
+      },
+      "ehb": {
+        "receita": 21351,
+        "despesa": 25947
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1844-45",
+      "start": "1844-07-01",
+      "end": "1845-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 24539,
+        "despesa": 25635
+      },
+      "ehb": {
+        "receita": 24805,
+        "despesa": 25635
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1845-46",
+      "start": "1845-07-01",
+      "end": "1846-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 26015,
+        "despesa": 24464
+      },
+      "ehb": {
+        "receita": 26199,
+        "despesa": 24464
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1846-47",
+      "start": "1846-07-01",
+      "end": "1847-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 27305,
+        "despesa": 25222
+      },
+      "ehb": {
+        "receita": 27628,
+        "despesa": 26680
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1847-48",
+      "start": "1847-07-01",
+      "end": "1848-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 24576,
+        "despesa": 25373
+      },
+      "ehb": {
+        "receita": 24732,
+        "despesa": 26211
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1848-49",
+      "start": "1848-07-01",
+      "end": "1849-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 25998,
+        "despesa": 28289
+      },
+      "ehb": {
+        "receita": 26163,
+        "despesa": 28289
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1849-50",
+      "start": "1849-07-01",
+      "end": "1850-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 27919,
+        "despesa": 28950
+      },
+      "ehb": {
+        "receita": 28200,
+        "despesa": 28950
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1850-51",
+      "start": "1850-07-01",
+      "end": "1851-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 32372,
+        "despesa": 33225
+      },
+      "ehb": {
+        "receita": 32697,
+        "despesa": 33225
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1851-52",
+      "start": "1851-07-01",
+      "end": "1852-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 37314,
+        "despesa": 42755
+      },
+      "ehb": {
+        "receita": 37713,
+        "despesa": 42755
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1852-53",
+      "start": "1852-07-01",
+      "end": "1853-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 37518,
+        "despesa": 31654
+      },
+      "ehb": {
+        "receita": 38103,
+        "despesa": 31654
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1853-54",
+      "start": "1853-07-01",
+      "end": "1854-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 33798,
+        "despesa": 36235
+      },
+      "ehb": {
+        "receita": 34516,
+        "despesa": 36234
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1854-55",
+      "start": "1854-07-01",
+      "end": "1855-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 35616,
+        "despesa": 38740
+      },
+      "ehb": {
+        "receita": 35985,
+        "despesa": 38740
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1855-56",
+      "start": "1855-07-01",
+      "end": "1856-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 38052,
+        "despesa": 40243
+      },
+      "ehb": {
+        "receita": 38634,
+        "despesa": 40243
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1856-57",
+      "start": "1856-07-01",
+      "end": "1857-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 48614,
+        "despesa": 40374
+      },
+      "ehb": {
+        "receita": 49156,
+        "despesa": 40374
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1857-58",
+      "start": "1857-07-01",
+      "end": "1858-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 48828,
+        "despesa": 51756
+      },
+      "ehb": {
+        "receita": 49747,
+        "despesa": 51756
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1858-59",
+      "start": "1858-07-01",
+      "end": "1859-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 46176,
+        "despesa": 52719
+      },
+      "ehb": {
+        "receita": 46920,
+        "despesa": 52719
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1859-60",
+      "start": "1859-07-01",
+      "end": "1860-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 43179,
+        "despesa": 52606
+      },
+      "ehb": {
+        "receita": 43807,
+        "despesa": 52606
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1860-61",
+      "start": "1860-07-01",
+      "end": "1861-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 49174,
+        "despesa": 52358
+      },
+      "ehb": {
+        "receita": 50052,
+        "despesa": 52358
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1861-62",
+      "start": "1861-07-01",
+      "end": "1862-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 51381,
+        "despesa": 53050
+      },
+      "ehb": {
+        "receita": 52489,
+        "despesa": 53050
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1862-63",
+      "start": "1862-07-01",
+      "end": "1863-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 47043,
+        "despesa": 57000
+      },
+      "ehb": {
+        "receita": 48342,
+        "despesa": 57000
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1863-64",
+      "start": "1863-07-01",
+      "end": "1864-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 51722,
+        "despesa": 56494
+      },
+      "ehb": {
+        "receita": 54801,
+        "despesa": 56494
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1864-65",
+      "start": "1864-07-01",
+      "end": "1865-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 55733,
+        "despesa": 83346
+      },
+      "ehb": {
+        "receita": 56996,
+        "despesa": 83346
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1865-66",
+      "start": "1865-07-01",
+      "end": "1866-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 56054,
+        "despesa": 121856
+      },
+      "ehb": {
+        "receita": 58523,
+        "despesa": 121856
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1866-67",
+      "start": "1866-07-01",
+      "end": "1867-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 62444,
+        "despesa": 120890
+      },
+      "ehb": {
+        "receita": 64777,
+        "despesa": 120890
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1867-68",
+      "start": "1867-07-01",
+      "end": "1868-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 68662,
+        "despesa": 165985
+      },
+      "ehb": {
+        "receita": 71201,
+        "despesa": 165985
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1868-69",
+      "start": "1868-07-01",
+      "end": "1869-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 83724,
+        "despesa": 150895
+      },
+      "ehb": {
+        "receita": 87543,
+        "despesa": 150895
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1869-70",
+      "start": "1869-07-01",
+      "end": "1870-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 92914,
+        "despesa": 141594
+      },
+      "ehb": {
+        "receita": 94847,
+        "despesa": 141594
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1870-71",
+      "start": "1870-07-01",
+      "end": "1871-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 91751,
+        "despesa": 100074
+      },
+      "ehb": {
+        "receita": 95885,
+        "despesa": 100074
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1871-72",
+      "start": "1871-07-01",
+      "end": "1872-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 99925,
+        "despesa": 101581
+      },
+      "ehb": {
+        "receita": 102337,
+        "despesa": 101581
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1872-73",
+      "start": "1872-07-01",
+      "end": "1873-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 107122,
+        "despesa": 121875
+      },
+      "ehb": {
+        "receita": 110713,
+        "despesa": 121874
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1873-74",
+      "start": "1873-07-01",
+      "end": "1874-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 100851,
+        "despesa": 121481
+      },
+      "ehb": {
+        "receita": 102652,
+        "despesa": 121481
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1874-75",
+      "start": "1874-07-01",
+      "end": "1875-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 103300,
+        "despesa": 125855
+      },
+      "ehb": {
+        "receita": 104707,
+        "despesa": 125855
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1875-76",
+      "start": "1875-07-01",
+      "end": "1876-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 99124,
+        "despesa": 126780
+      },
+      "ehb": {
+        "receita": 100718,
+        "despesa": 126780
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1876-77",
+      "start": "1876-07-01",
+      "end": "1877-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 98121,
+        "despesa": 135801
+      },
+      "ehb": {
+        "receita": 98970,
+        "despesa": 135801
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1877-78",
+      "start": "1877-07-01",
+      "end": "1878-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 102681,
+        "despesa": 151492
+      },
+      "ehb": {
+        "receita": 109221,
+        "despesa": 151492
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1878-79",
+      "start": "1878-07-01",
+      "end": "1879-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 110474,
+        "despesa": 181469
+      },
+      "ehb": {
+        "receita": 111802,
+        "despesa": 181469
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1879-80",
+      "start": "1879-07-01",
+      "end": "1880-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 118700,
+        "despesa": 150134
+      },
+      "ehb": {
+        "receita": 120393,
+        "despesa": 150134
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1880-81",
+      "start": "1880-07-01",
+      "end": "1881-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 126367,
+        "despesa": 138583
+      },
+      "ehb": {
+        "receita": 128364,
+        "despesa": 138583
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1881-82",
+      "start": "1881-07-01",
+      "end": "1882-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 128459,
+        "despesa": 139471
+      },
+      "ehb": {
+        "receita": 130456,
+        "despesa": 139471
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1882-83",
+      "start": "1882-07-01",
+      "end": "1883-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 129698,
+        "despesa": 157089
+      },
+      "ehb": {
+        "receita": 129698,
+        "despesa": 152958
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1883-84",
+      "start": "1883-07-01",
+      "end": "1884-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 129745,
+        "despesa": 154257
+      },
+      "ehb": {
+        "receita": 132593,
+        "despesa": 154257
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1884-85",
+      "start": "1884-07-01",
+      "end": "1885-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 120173,
+        "despesa": 158496
+      },
+      "ehb": {
+        "receita": 121974,
+        "despesa": 158496
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1885-86",
+      "start": "1885-07-01",
+      "end": "1886-07-01",
+      "scope": "Governo central imperial",
+      "months": 12,
+      "villela": {
+        "receita": 124869,
+        "despesa": 153623
+      },
+      "ehb": {
+        "receita": 126883,
+        "despesa": 153623
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1886-87",
+      "start": "1886-07-01",
+      "end": "1888-01-01",
+      "scope": "Governo central imperial",
+      "months": 18,
+      "villela": {
+        "receita": 214666,
+        "despesa": 227045
+      },
+      "ehb": {
+        "receita": 218763,
+        "despesa": 227045
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1888",
+      "start": "1888-01-01",
+      "end": "1889-01-01",
+      "scope": "Governo central imperial; 1889 transição de regime",
+      "months": 12,
+      "villela": {
+        "receita": 148493,
+        "despesa": 147451
+      },
+      "ehb": {
+        "receita": 150726,
+        "despesa": 147451
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    },
+    {
+      "label": "1889",
+      "start": "1889-01-01",
+      "end": "1890-01-01",
+      "scope": "Governo central imperial; 1889 transição de regime",
+      "months": 12,
+      "villela": {
+        "receita": 148102,
+        "despesa": 186186
+      },
+      "ehb": {
+        "receita": 160840,
+        "despesa": 186165
+      },
+      "unit": "contos de réis",
+      "source": [
+        "villela",
+        "ehb"
+      ]
+    }
+  ],
+  "reconciliation": [
+    {
+      "year": 2001,
+      "ipea": 1.39,
+      "aeb": 1.4,
+      "deltaPP": -0.010000000000000009,
+      "classification": "diferença de edição/precisão; não substituir"
+    },
+    {
+      "year": 2002,
+      "ipea": 3.05,
+      "aeb": 3.1,
+      "deltaPP": -0.050000000000000266,
+      "classification": "diferença de edição/precisão; não substituir"
+    },
+    {
+      "year": 2003,
+      "ipea": 1.14,
+      "aeb": 1.1,
+      "deltaPP": 0.039999999999999813,
+      "classification": "diferença de edição/precisão; não substituir"
+    },
+    {
+      "year": 2004,
+      "ipea": 5.76,
+      "aeb": 5.8,
+      "deltaPP": -0.040000000000000036,
+      "classification": "diferença de edição/precisão; não substituir"
+    },
+    {
+      "year": 2005,
+      "ipea": 3.2,
+      "aeb": 3.2,
+      "deltaPP": 0,
+      "classification": "diferença de edição/precisão; não substituir"
+    },
+    {
+      "year": 2006,
+      "ipea": 3.96,
+      "aeb": 4,
+      "deltaPP": -0.040000000000000036,
+      "classification": "diferença de edição/precisão; não substituir"
+    },
+    {
+      "year": 2007,
+      "ipea": 6.07,
+      "aeb": 6.1,
+      "deltaPP": -0.02999999999999936,
+      "classification": "diferença de edição/precisão; não substituir"
+    },
+    {
+      "year": 2008,
+      "ipea": 5.09,
+      "aeb": 5.1,
+      "deltaPP": -0.009999999999999787,
+      "classification": "diferença de edição/precisão; não substituir"
+    },
+    {
+      "year": 2009,
+      "ipea": -0.13,
+      "aeb": -0.1,
+      "deltaPP": -0.03,
+      "classification": "diferença de edição/precisão; não substituir"
+    },
+    {
+      "year": 2010,
+      "ipea": 7.53,
+      "aeb": 7.5,
+      "deltaPP": 0.03000000000000025,
+      "classification": "diferença de edição/precisão; não substituir"
+    },
+    {
+      "year": 2011,
+      "ipea": 3.97,
+      "aeb": 4,
+      "deltaPP": -0.029999999999999805,
+      "classification": "diferença de edição/precisão; não substituir"
+    },
+    {
+      "year": 2012,
+      "ipea": 1.92,
+      "aeb": 1.9,
+      "deltaPP": 0.020000000000000018,
+      "classification": "diferença de edição/precisão; não substituir"
+    },
+    {
+      "year": 2013,
+      "ipea": 3,
+      "aeb": 3,
+      "deltaPP": 0,
+      "classification": "diferença de edição/precisão; não substituir"
+    },
+    {
+      "year": 2014,
+      "ipea": 0.5,
+      "aeb": 0.5,
+      "deltaPP": 0,
+      "classification": "diferença de edição/precisão; não substituir"
+    },
+    {
+      "year": 2015,
+      "ipea": -3.55,
+      "aeb": -3.5,
+      "deltaPP": -0.04999999999999982,
+      "classification": "diferença de edição/precisão; não substituir"
+    },
+    {
+      "year": 2016,
+      "ipea": -3.28,
+      "aeb": -3.3,
+      "deltaPP": 0.020000000000000018,
+      "classification": "diferença de edição/precisão; não substituir"
+    },
+    {
+      "year": 2017,
+      "ipea": 1.32,
+      "aeb": 1.3,
+      "deltaPP": 0.020000000000000018,
+      "classification": "diferença de edição/precisão; não substituir"
+    },
+    {
+      "year": 2018,
+      "ipea": 1.78,
+      "aeb": 1.8,
+      "deltaPP": -0.020000000000000018,
+      "classification": "diferença de edição/precisão; não substituir"
+    },
+    {
+      "year": 2019,
+      "ipea": 1.22,
+      "aeb": 1.2,
+      "deltaPP": 0.020000000000000018,
+      "classification": "diferença de edição/precisão; não substituir"
+    },
+    {
+      "year": 2020,
+      "ipea": -3.28,
+      "aeb": -3.3,
+      "deltaPP": 0.020000000000000018,
+      "classification": "diferença de edição/precisão; não substituir"
+    },
+    {
+      "year": 2021,
+      "ipea": 4.76,
+      "aeb": 4.8,
+      "deltaPP": -0.040000000000000036,
+      "classification": "diferença de edição/precisão; não substituir"
+    },
+    {
+      "year": 2022,
+      "ipea": 3.02,
+      "aeb": 3,
+      "deltaPP": 0.020000000000000018,
+      "classification": "diferença de edição/precisão; não substituir"
+    },
+    {
+      "year": 2023,
+      "ipea": 3.24,
+      "aeb": 3.2,
+      "deltaPP": 0.040000000000000036,
+      "classification": "diferença de edição/precisão; não substituir"
+    },
+    {
+      "year": 2024,
+      "ipea": 3.42,
+      "aeb": 3.4,
+      "deltaPP": 0.020000000000000018,
+      "classification": "diferença de edição/precisão; não substituir"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "FZ-001",
+      "name": "D. Diogo de Meneses, conde da Louzã",
+      "period": "06/03/1821–1822",
+      "exact": false,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-002",
+      "name": "Martim Francisco Ribeiro de Andrada",
+      "period": "07/09/1822–17/07/1823",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-003",
+      "name": "Manuel Jacinto Nogueira da Gama",
+      "period": "17/07/1823–10/11/1823",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-004",
+      "name": "Sebastião Luís Tinoco da Silva",
+      "period": "10/11/1823–13/11/1823",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-005",
+      "name": "Mariano José Pereira da Fonseca",
+      "period": "13/11/1823–21/11/1825",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-006",
+      "name": "Felisberto Caldeira Brant",
+      "period": "21/11/1825–20/01/1826",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-007",
+      "name": "Antônio Luís Pereira da Cunha",
+      "period": "20/01/1826–21/01/1826",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-008",
+      "name": "Manuel Jacinto Nogueira da Gama",
+      "period": "21/01/1826–16/01/1827",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-009",
+      "name": "João Severiano Maciel da Costa",
+      "period": "16/01/1827–20/11/1827",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-010",
+      "name": "Miguel Calmon du Pin e Almeida",
+      "period": "20/11/1827–15/06/1828",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-011",
+      "name": "José Clemente Pereira",
+      "period": "16/06/1828–18/06/1828",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-012",
+      "name": "José Bernardino Batista Pereira de Almeida",
+      "period": "18/06/1828–25/09/1828",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-013",
+      "name": "Miguel Calmon du Pin e Almeida",
+      "period": "25/09/1828–04/12/1829",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-014",
+      "name": "Felisberto Caldeira Brant",
+      "period": "04/12/1829–02/10/1830",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-015",
+      "name": "José Antônio Lisboa",
+      "period": "02/10/1830–03/11/1830",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-016",
+      "name": "Antônio F. de P. Holanda Cavalcanti de Albuquerque",
+      "period": "03/11/1830–05/04/1831",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-017",
+      "name": "Manuel Jacinto Nogueira da Gama",
+      "period": "05/04/1831–07/04/1831",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-018",
+      "name": "José Inácio Borges",
+      "period": "07/04/1831–16/07/1831",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-019",
+      "name": "Bernardo Pereira de Vasconcelos",
+      "period": "16/07/1831–10/05/1832",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-020",
+      "name": "Joaquim José Rodrigues Torres",
+      "period": "10/05/1832–03/08/1832",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-021",
+      "name": "Antônio F. de P. Holanda Cavalcanti de Albuquerque",
+      "period": "03/08/1832–13/09/1832",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-022",
+      "name": "Nicolau Pereira de Campos Vergueiro",
+      "period": "13/09/1832–14/12/1832",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-023",
+      "name": "Cândido José de Araújo Viana",
+      "period": "14/12/1832–02/06/1834",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-024",
+      "name": "Antônio Pinto Chichorro da Gama",
+      "period": "02/06/1834–07/10/1834",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-025",
+      "name": "Manuel do Nascimento Castro e Silva",
+      "period": "07/10/1834–16/05/1837",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [
+        "1835-36"
+      ],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": -4.20754305646392
+    },
+    {
+      "id": "FZ-026",
+      "name": "Manuel Alves Branco",
+      "period": "16/05/1837–19/09/1837",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-027",
+      "name": "Miguel Calmon du Pin e Almeida",
+      "period": "19/09/1837–16/04/1839",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-028",
+      "name": "Cândido Batista de Oliveira",
+      "period": "16/04/1839–01/09/1839",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-029",
+      "name": "Manuel Alves Branco",
+      "period": "01/09/1839–18/05/1840",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-030",
+      "name": "José Antônio da Silva Maia",
+      "period": "18/05/1840–24/07/1840",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-031",
+      "name": "Martim Francisco Ribeiro de Andrada",
+      "period": "24/07/1840–23/03/1841",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-032",
+      "name": "Miguel Calmon du Pin e Almeida",
+      "period": "23/03/1841–20/01/1843",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [
+        "1841-42"
+      ],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": -18.81075210426283
+    },
+    {
+      "id": "FZ-033",
+      "name": "Joaquim Francisco Viana",
+      "period": "20/01/1843–02/02/1844",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-034",
+      "name": "Manuel Alves Branco",
+      "period": "02/02/1844–02/05/1846",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [
+        "1844-45"
+      ],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": -4.466359672358287
+    },
+    {
+      "id": "FZ-035",
+      "name": "Antônio F. de P. Holanda Cavalcanti",
+      "period": "02/05/1846–17/05/1847",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-036",
+      "name": "José Joaquim Fernandes Torres",
+      "period": "17/05/1847–22/05/1847",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-037",
+      "name": "Manuel Alves Branco",
+      "period": "22/05/1847–20/10/1847",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-038",
+      "name": "Saturnino de Sousa e Oliveira Coutinho",
+      "period": "20/10/1847–18/11/1847",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-039",
+      "name": "Manuel Alves Branco",
+      "period": "18/11/1847–08/03/1848",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-040",
+      "name": "Antônio Paulino Limpo de Abreu",
+      "period": "08/03/1848–14/05/1848",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-041",
+      "name": "Dias de Carvalho",
+      "period": "14/05/1848–31/05/1848",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-042",
+      "name": "Francisco de Paula Sousa e Melo",
+      "period": "31/05/1848–18/08/1848",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-043",
+      "name": "Bernardo de Sousa Franco",
+      "period": "18/08/1848–29/09/1848",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-044",
+      "name": "Pedro de Araújo Lima",
+      "period": "29/09/1848–06/10/1848",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-045",
+      "name": "José Joaquim Fernandes Torres",
+      "period": "06/10/1848–06/12/1850",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [
+        "1849-50"
+      ],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": -3.692825674272001
+    },
+    {
+      "id": "FZ-046",
+      "name": "Paulino José Soares de Sousa",
+      "period": "06/12/1850–13/01/1851",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-047",
+      "name": "José Joaquim Fernandes Torres",
+      "period": "13/01/1851–12/02/1853",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [
+        "1851-52"
+      ],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": -14.581658358792946
+    },
+    {
+      "id": "FZ-048",
+      "name": "Manuel Felizardo de Sousa e Melo",
+      "period": "12/02/1853–06/09/1853",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-049",
+      "name": "Honório Hermeto Carneiro Leão",
+      "period": "06/09/1853–12/01/1855",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-050",
+      "name": "Antônio Paulino Limpo de Abreu",
+      "period": "12/01/1855–27/01/1855",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-051",
+      "name": "Honório Hermeto Carneiro Leão",
+      "period": "27/01/1855–23/08/1856",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [
+        "1855-56"
+      ],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": -5.757910228108903
+    },
+    {
+      "id": "FZ-052",
+      "name": "João Maurício Wanderley",
+      "period": "23/08/1856–04/05/1857",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-053",
+      "name": "Bernardo de Sousa Franco",
+      "period": "04/05/1857–12/12/1858",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [
+        "1857-58"
+      ],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": -5.996559351191939
+    },
+    {
+      "id": "FZ-054",
+      "name": "Francisco de Sales Torres Homem",
+      "period": "12/12/1858–10/08/1859",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-055",
+      "name": "Ângelo Moniz da Silva Ferraz",
+      "period": "10/08/1859–02/03/1861",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-056",
+      "name": "José Maria da Silva Paranhos",
+      "period": "02/03/1861–24/05/1862",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-057",
+      "name": "Dias de Carvalho",
+      "period": "24/05/1862–30/05/1862",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-058",
+      "name": "Antônio F. de P. Holanda Cavalcanti",
+      "period": "30/05/1862–08/04/1863",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-059",
+      "name": "Miguel Calmon du Pin e Almeida",
+      "period": "08/04/1863–15/01/1864",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-060",
+      "name": "Dias de Carvalho",
+      "period": "15/01/1864–31/08/1864",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-061",
+      "name": "Carlos Carneiro de Campos",
+      "period": "31/08/1864–12/05/1865",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-062",
+      "name": "Dias de Carvalho",
+      "period": "12/05/1865–04/03/1866",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-063",
+      "name": "Francisco de Paula da Silveira Lobo",
+      "period": "04/03/1866–07/03/1866",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-064",
+      "name": "João da Silva Carrão",
+      "period": "07/03/1866–03/08/1866",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-065",
+      "name": "Zacarias de Góis e Vasconcelos",
+      "period": "03/08/1866–16/07/1868",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [
+        "1867-68"
+      ],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": -141.74215723398677
+    },
+    {
+      "id": "FZ-066",
+      "name": "José Joaquim Fernandes Torres",
+      "period": "16/07/1868–29/09/1870",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [
+        "1869-70"
+      ],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": -52.39253503239555
+    },
+    {
+      "id": "FZ-067",
+      "name": "Francisco de Sales Torres Homem",
+      "period": "29/09/1870–07/03/1871",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-068",
+      "name": "José Maria da Silva Paranhos",
+      "period": "07/03/1871–25/06/1875",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [
+        "1871-72",
+        "1872-73",
+        "1873-74"
+      ],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": -12.029633190212342
+    },
+    {
+      "id": "FZ-069",
+      "name": "João Maurício Wanderley",
+      "period": "25/06/1875–05/02/1878",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [
+        "1875-76",
+        "1876-77"
+      ],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": -33.124287054171205
+    },
+    {
+      "id": "FZ-070",
+      "name": "João Lins Vieira Cansanção de Sinimbu",
+      "period": "05/02/1878–13/02/1878",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-071",
+      "name": "Gaspar da Silveira Martins",
+      "period": "13/02/1878–08/02/1879",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-072",
+      "name": "Afonso Celso de Assis Figueiredo",
+      "period": "08/02/1879–28/03/1880",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-073",
+      "name": "José Antônio Saraiva",
+      "period": "28/03/1880–21/01/1882",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [
+        "1880-81"
+      ],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": -9.667080804323914
+    },
+    {
+      "id": "FZ-074",
+      "name": "Martinho Álvares da Silva Campos",
+      "period": "21/01/1882–03/07/1882",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-075",
+      "name": "João Lustosa da Cunha Paranaguá",
+      "period": "03/07/1882–24/05/1883",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-076",
+      "name": "Lafayette Rodrigues Pereira",
+      "period": "24/05/1883–06/06/1884",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-077",
+      "name": "Manuel Pinto de Sousa Dantas",
+      "period": "06/06/1884–06/05/1885",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-078",
+      "name": "José Antônio Saraiva",
+      "period": "06/05/1885–20/08/1885",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-079",
+      "name": "Francisco Belisário Soares de Sousa",
+      "period": "20/08/1885–10/03/1888",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-080",
+      "name": "João Alfredo Correia de Oliveira",
+      "period": "10/03/1888–07/06/1889",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-081",
+      "name": "Afonso Celso de Assis Figueiredo",
+      "period": "07/06/1889–20/07/1889",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-082",
+      "name": "Cândido Luís Maria de Oliveira",
+      "period": "20/07/1889–28/07/1889",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-083",
+      "name": "Afonso Celso de Assis Figueiredo",
+      "period": "28/07/1889–15/11/1889",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-084",
+      "name": "Rui Barbosa",
+      "period": "15/11/1889–21/01/1891",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-085",
+      "name": "Tristão de Alencar Araripe",
+      "period": "22/01/1891–04/07/1891",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-086",
+      "name": "Henrique Pereira de Lucena",
+      "period": "04/07/1891–23/11/1891",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-087",
+      "name": "Antão Gonçalves de Faria",
+      "period": "23/11/1891–26/11/1891",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-088",
+      "name": "Rodrigues Alves",
+      "period": "26/11/1891–31/08/1892",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-089",
+      "name": "Antão Gonçalves de Faria",
+      "period": "31/12/1891–10/01/1892",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-090",
+      "name": "Serzedelo Correia",
+      "period": "31/08/1892–30/04/1893",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-091",
+      "name": "Felisbelo Firmo de Oliveira Freire",
+      "period": "30/04/1893–18/08/1894",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-092",
+      "name": "Alexandre Cassiano do Nascimento",
+      "period": "18/08/1894–15/11/1894",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-093",
+      "name": "Rodrigues Alves",
+      "period": "15/11/1894–20/11/1896",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-094",
+      "name": "Bernardino de Campos",
+      "period": "20/11/1896–15/11/1898",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-095",
+      "name": "Joaquim Murtinho",
+      "period": "15/11/1898–02/09/1902",
+      "exact": true,
+      "pibYears": [
+        1901
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": 14.360000000000003,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-096",
+      "name": "Sabino Barroso",
+      "period": "02/09/1902–15/11/1902",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-097",
+      "name": "Leopoldo de Bulhões",
+      "period": "15/11/1902–15/11/1906",
+      "exact": true,
+      "pibYears": [
+        1903,
+        1904,
+        1905
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": 2.216995331485876,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-098",
+      "name": "David Morethson Campista",
+      "period": "15/11/1906–14/06/1909",
+      "exact": true,
+      "pibYears": [
+        1907,
+        1908
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": -1.2153453212494143,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-099",
+      "name": "Leopoldo de Bulhões",
+      "period": "14/06/1909–15/11/1910",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-100",
+      "name": "Francisco Antônio de Sales",
+      "period": "15/11/1910–09/05/1913",
+      "exact": true,
+      "pibYears": [
+        1911,
+        1912
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": 6.368679600717051,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-101",
+      "name": "Rivadávia Correia",
+      "period": "09/05/1913–15/11/1914",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-102",
+      "name": "Sabino Barroso",
+      "period": "15/11/1914–31/05/1915",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-103",
+      "name": "Pandiá Calógeras",
+      "period": "1915–06/09/1917",
+      "exact": false,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-104",
+      "name": "Augusto Tavares de Lira",
+      "period": "29/05/1916–30/06/1916",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-105",
+      "name": "Antônio Carlos Ribeiro de Andrada",
+      "period": "06/09/1917–01/11/1918",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-106",
+      "name": "Augusto Tavares de Lira",
+      "period": "01/11/1918–15/11/1918",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-107",
+      "name": "Amaro Cavalcanti",
+      "period": "15/11/1918–17/01/1919",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-108",
+      "name": "João Ribeiro de Oliveira e Sousa",
+      "period": "17/01/1919–27/07/1919",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-109",
+      "name": "Homero Batista",
+      "period": "27/07/1919–15/11/1922",
+      "exact": true,
+      "pibYears": [
+        1920,
+        1921
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": 7.054626242867244,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-110",
+      "name": "Rafael de Abreu Sampaio Vidal",
+      "period": "15/11/1922–02/01/1925",
+      "exact": true,
+      "pibYears": [
+        1923,
+        1924
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": 4.93826756717494,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-111",
+      "name": "Aníbal Freire da Fonseca",
+      "period": "02/01/1925–15/11/1926",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-112",
+      "name": "Getúlio Vargas",
+      "period": "15/11/1926–17/12/1927",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-113",
+      "name": "Francisco Chaves de Oliveira Botelho",
+      "period": "17/12/1927–24/10/1930",
+      "exact": true,
+      "pibYears": [
+        1928,
+        1929
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": 6.17273661350168,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-114",
+      "name": "Agenor Lafayette de Roure",
+      "period": "25/10/1930–04/11/1930",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-115",
+      "name": "José Maria Whitaker",
+      "period": "04/11/1930–16/11/1931",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-116",
+      "name": "Osvaldo Aranha",
+      "period": "16/11/1931–24/07/1934",
+      "exact": true,
+      "pibYears": [
+        1932,
+        1933
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": 6.575184728903942,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-117",
+      "name": "Artur de Sousa Costa",
+      "period": "24/07/1934–29/10/1945",
+      "exact": true,
+      "pibYears": [
+        1935,
+        1936,
+        1937,
+        1938,
+        1939,
+        1940,
+        1941,
+        1942,
+        1943,
+        1944
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": 4.317704292319824,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-118",
+      "name": "Orlando Bandeira Vilela",
+      "period": "14/06/1937–09/08/1937",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-119",
+      "name": "Romero Estelita Cavalcanti Pessoa",
+      "period": "25/01/1939–18/03/1941",
+      "exact": true,
+      "pibYears": [
+        1940
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": -1,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-120",
+      "name": "Paulo de Lira Tavares",
+      "period": "23/06/1944–11/08/1944",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-121",
+      "name": "José Pires do Rio",
+      "period": "29/10/1945–01/02/1946",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-122",
+      "name": "Gastão Vidigal",
+      "period": "01/02/1946–15/10/1946",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-123",
+      "name": "Onaldo Brancante Machado",
+      "period": "15/10/1946–21/10/1946",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-124",
+      "name": "Pedro Luís Correia e Castro",
+      "period": "21/10/1946–10/06/1949",
+      "exact": true,
+      "pibYears": [
+        1947,
+        1948
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": 5.9871690347468425,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-125",
+      "name": "Oscar Santa Maria Pereira",
+      "period": "17/01/1947–24/01/1947",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-126",
+      "name": "José Vieira Machado",
+      "period": "15/09/1947–21/11/1947",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-127",
+      "name": "Ovídio de Abreu",
+      "period": "27/09/1948–05/11/1948",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-128",
+      "name": "Manuel Guilherme da Silveira Filho",
+      "period": "10/06/1949–31/01/1951",
+      "exact": true,
+      "pibYears": [
+        1950
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": 6.800000000000001,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-129",
+      "name": "Horácio Lafer",
+      "period": "01/02/1951–15/06/1953",
+      "exact": true,
+      "pibYears": [
+        1952
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": 7.3,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-130",
+      "name": "Alberto Andrade de Queirós",
+      "period": "27/08/1952–01/10/1952",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-131",
+      "name": "Osvaldo Aranha",
+      "period": "16/06/1953–24/08/1954",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-132",
+      "name": "Eugênio Gudin",
+      "period": "25/08/1954–12/04/1955",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-133",
+      "name": "Otávio Gouveia de Bulhões",
+      "period": "20/09/1954–08/11/1954",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-134",
+      "name": "José Maria Whitaker",
+      "period": "13/04/1955–10/10/1955",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-135",
+      "name": "Mário Leopoldo Pereira da Câmara",
+      "period": "11/10/1955–31/01/1956",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-136",
+      "name": "José Maria Alkmin",
+      "period": "01/02/1956–24/06/1958",
+      "exact": true,
+      "pibYears": [
+        1957
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": 7.7,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-137",
+      "name": "Sebastião Paes de Almeida",
+      "period": "19/09/1956–26/10/1956",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-138",
+      "name": "João de Oliveira Castro Viana Jr.",
+      "period": "15/08/1957–09/10/1957",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-139",
+      "name": "Lucas Lopes",
+      "period": "25/06/1958–03/06/1959",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-140",
+      "name": "Sebastião Paes de Almeida",
+      "period": "1958–31/01/1961",
+      "exact": false,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-141",
+      "name": "Maurício Chagas Bicalho",
+      "period": "19/09/1959–15/06/1960",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-142",
+      "name": "Antônio Carlos Barcellos",
+      "period": "19/09/1960–29/11/1960",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-143",
+      "name": "Clemente Mariani",
+      "period": "01/02/1961–07/09/1961",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-144",
+      "name": "Hamilton Prisco Paraíso",
+      "period": "08/05/1961–18/08/1961",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-145",
+      "name": "Walther Moreira Salles",
+      "period": "08/09/1961–1962",
+      "exact": false,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-146",
+      "name": "Tancredo Neves",
+      "period": "23/03/1962–09/05/1962",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-147",
+      "name": "Henrique D. Ribeiro Barbosa",
+      "period": "22/06/1962–03/08/1962",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-148",
+      "name": "Francisco Brochado da Rocha",
+      "period": "13/07/1962–29/07/1962",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-149",
+      "name": "Miguel Calmon du Pin e Almeida Sobrinho",
+      "period": "1962–22/01/1963",
+      "exact": false,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-150",
+      "name": "San Tiago Dantas",
+      "period": "23/01/1963–20/06/1963",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-151",
+      "name": "Antônio Balbino",
+      "period": "11/03/1963–26/03/1963",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-152",
+      "name": "Carvalho Pinto",
+      "period": "21/06/1963–19/12/1963",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-153",
+      "name": "Hélio Bicudo",
+      "period": "19/09/1963–04/10/1963",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-154",
+      "name": "Ney Neves Galvão",
+      "period": "20/12/1963–03/04/1964",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-155",
+      "name": "Waldyr Ramos Borges",
+      "period": "16/03/1964–20/03/1964",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-156",
+      "name": "Otávio Gouveia de Bulhões",
+      "period": "04/04/1964–16/03/1967",
+      "exact": true,
+      "pibYears": [
+        1965,
+        1966
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": 4.52789101479088,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-157",
+      "name": "Roberto Campos",
+      "period": "04/09/1964–15/09/1964",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-158",
+      "name": "Eduardo Lopes Rodrigues",
+      "period": "23/09/1965–04/12/1966",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-159",
+      "name": "Delfim Netto",
+      "period": "17/03/1967–15/03/1974",
+      "exact": true,
+      "pibYears": [
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": 11.148114574835684,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-160",
+      "name": "Fernando Ribeiro do Val",
+      "period": "24/04/1967–06/04/1969",
+      "exact": true,
+      "pibYears": [
+        1968
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": 9.8,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-161",
+      "name": "José Flávio Pécora",
+      "period": "períodos em 1969–1974",
+      "exact": false,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-162",
+      "name": "Mário Henrique Simonsen",
+      "period": "16/03/1974–15/03/1979",
+      "exact": true,
+      "pibYears": [
+        1975,
+        1976,
+        1977,
+        1978
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": 6.308669557517136,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-163",
+      "name": "Karlos Rischbieter",
+      "period": "16/03/1979–17/01/1980",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-164",
+      "name": "Márcio Fortes",
+      "period": "1979–1980",
+      "exact": false,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-165",
+      "name": "Ernane Galvêas",
+      "period": "18/01/1980–14/03/1985",
+      "exact": true,
+      "pibYears": [
+        1981,
+        1982,
+        1983,
+        1984
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": -0.30725653933744923,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-166",
+      "name": "Eduardo Pereira de Carvalho",
+      "period": "1980–1981",
+      "exact": false,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-167",
+      "name": "Carlos Viacava",
+      "period": "1981–1983",
+      "exact": false,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-168",
+      "name": "Francisco Dornelles",
+      "period": "15/03/1985–26/08/1985",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-169",
+      "name": "Dilson Funaro",
+      "period": "26/08/1985–29/04/1987",
+      "exact": true,
+      "pibYears": [
+        1986
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": 7.490000000000001,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-170",
+      "name": "Luiz Carlos Bresser-Pereira",
+      "period": "29/04/1987–21/12/1987",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-171",
+      "name": "Maílson da Nóbrega",
+      "period": "1987/1988–15/03/1990",
+      "exact": false,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-172",
+      "name": "Zélia Cardoso de Mello",
+      "period": "15/03/1990–10/05/1991",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-173",
+      "name": "Marcílio Marques Moreira",
+      "period": "10/05/1991–02/10/1992",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-174",
+      "name": "Gustavo Krause",
+      "period": "02/10/1992–1992/93",
+      "exact": false,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-175",
+      "name": "Paulo Roberto Haddad",
+      "period": "1992/93–01/03/1993",
+      "exact": false,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-176",
+      "name": "Eliseu Resende",
+      "period": "01/03/1993–maio/1993",
+      "exact": false,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-177",
+      "name": "Fernando Henrique Cardoso",
+      "period": "maio/1993–março/1994",
+      "exact": false,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-178",
+      "name": "Rubens Ricupero",
+      "period": "março/1994–setembro/1994",
+      "exact": false,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-179",
+      "name": "Ciro Gomes",
+      "period": "setembro/1994–01/01/1995",
+      "exact": false,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-180",
+      "name": "Pedro Sampaio Malan",
+      "period": "01/01/1995–01/01/2003",
+      "exact": true,
+      "pibYears": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002
+      ],
+      "pibGeo": 2.421690217880518,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-181",
+      "name": "Antonio Palocci Filho",
+      "period": "01/01/2003–27/03/2006",
+      "exact": true,
+      "pibYears": [
+        2003,
+        2004,
+        2005
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [
+        2003,
+        2004,
+        2005
+      ],
+      "pibGeo": 3.349416639792788,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-182",
+      "name": "Guido Mantega",
+      "period": "27/03/2006–03/01/2007",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-183",
+      "name": "Bernard Appy",
+      "period": "03/01/2007–14/01/2007",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-184",
+      "name": "Guido Mantega",
+      "period": "14/01/2007–01/01/2015",
+      "exact": true,
+      "pibYears": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "pibGeo": 3.0961398744860973,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-185",
+      "name": "Joaquim Vieira Ferreira Levy",
+      "period": "01/01/2015–18/12/2015",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-186",
+      "name": "Nelson Henrique Barbosa Filho",
+      "period": "18/12/2015–12/05/2016",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-187",
+      "name": "Henrique de Campos Meirelles",
+      "period": "12/05/2016–10/04/2018",
+      "exact": true,
+      "pibYears": [
+        2017
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [
+        2017
+      ],
+      "pibGeo": 1.32,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-188",
+      "name": "Eduardo Refinetti Guardia",
+      "period": "10/04/2018–01/01/2019",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-189",
+      "name": "Paulo Roberto Nunes Guedes",
+      "period": "01/01/2019–01/01/2023",
+      "exact": true,
+      "pibYears": [
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "pibGeo": 1.385282129189815,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-190",
+      "name": "Fernando Haddad",
+      "period": "01/01/2023–19/03/2026",
+      "exact": true,
+      "pibYears": [
+        2023,
+        2024,
+        2025
+      ],
+      "fiscalPeriods": [],
+      "ipcaYears": [
+        2023,
+        2024,
+        2025
+      ],
+      "pibGeo": 2.9821376959050414,
+      "fiscalBalanceRevenue": null
+    },
+    {
+      "id": "FZ-191",
+      "name": "Dario Carnevalli Durigan",
+      "period": "20/03/2026–em exercício",
+      "exact": true,
+      "pibYears": [],
+      "fiscalPeriods": [],
+      "ipcaYears": [],
+      "pibGeo": null,
+      "fiscalBalanceRevenue": null
+    }
+  ],
+  "coverage": {
+    "total": 191,
+    "exact": 175,
+    "covered": 38,
+    "pib": 26,
+    "fiscal": 12,
+    "previous": 6
+  },
+  "notes": [
+    "Transcrição numérica das tabelas publicadas, não cópia de arquivo primário.",
+    "EHB via Villela; não constitui verificação direta do anuário.",
+    "Períodos fiscais julho–junho, 1828.1 semestre, 1886–87 três semestres. Atribuição conservadora apenas períodos completos com escopo nacional e duração 12 meses; 1889 excluído da atribuição pela transição.",
+    "Não imputar valores ausentes. Não confundir coincidência temporal e causalidade."
+  ]
+}

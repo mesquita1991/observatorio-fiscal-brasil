@@ -1,0 +1,4200 @@
+{
+  "version": "3.3.0",
+  "previous": "mneh3-v3.2.0.json",
+  "asOf": "2026-12-02",
+  "coverage": {
+    "total": 191,
+    "previous": 77,
+    "current": 77,
+    "newProvisional": 0,
+    "withMonthlyFiscal": 5,
+    "withAnnualFiscal": 10,
+    "withHistoricalPrices": 6
+  },
+  "sources": {
+    "fgv65": {
+      "title": "Conjuntura Econômica, jun. 1965, p. 50, quadro I",
+      "url": "https://periodicos.fgv.br/rce/article/download/67176/64778/141566#page=2",
+      "status": "texto de publicação contemporânea recuperado; fac-símile indisponível",
+      "origin": "Banco do Brasil e SUMOC"
+    },
+    "fgv67": {
+      "title": "Conjuntura Econômica, set. 1967, quadro I",
+      "url": "https://periodicos.fgv.br/rce/article/download/67682/65296/142416#page=2",
+      "status": "texto de publicação contemporânea recuperado; fac-símile indisponível",
+      "origin": "Banco Central"
+    },
+    "federal1914": {
+      "title": "Execução Orçamentária do Governo Federal Brasileiro, tabela 10",
+      "url": "https://uenf.br/posgraduacao/sociologia-politica/wp-content/uploads/sites/9/2013/03/TESE-TAIS-UENF.pdf#page=82",
+      "status": "transcrição secundária de AEB 1939/40; sem fac-símile"
+    },
+    "federal1930": {
+      "title": "Coutinho e Szmrecsányi, As finanças públicas no Estado Novo, tabela 1",
+      "url": "https://www.scielo.br/j/rep/a/SHGk7H8sRvVtGtC6Vtf7gfq/?lang=pt",
+      "status": "tabela HTML acadêmica conferida; fonte indireta"
+    },
+    "federal1966": {
+      "title": "IPARDES, Participação do setor público, tabela 2.2(c)",
+      "url": "https://www.ipardes.pr.gov.br/sites/ipardes/arquivos_restritos/files/documento/2020-04/RP_particip_setor_publico_08_1980_v1.pdf#page=47",
+      "status": "texto de publicação institucional; fac-símile indisponível"
+    },
+    "federal1973": {
+      "title": "A retomada da inflação no Brasil: 1974–1986, tabela 12a",
+      "url": "https://new.scielo.br/j/rep/a/q8vWJJtRYCHQDfrW3LVcggC/?lang=pt",
+      "status": "tabela HTML acadêmica; fonte Conjuntura Econômica; orçamento federal, não caixa consolidado"
+    },
+    "onody": {
+      "title": "O Brasil pré-Cruzado, tabela 1, p.10; reprodução de Oliver Onody por Rossetti e Lopes",
+      "url": "https://repositorio.ufc.br/bitstream/riufc/70765/1/1992_tcc_evacolares.pdf#page=12",
+      "status": "texto secundário; cabeçalho de base inconsistente e taxas impressas por vezes divergentes; valores provisórios"
+    },
+    "bn": {
+      "title": "BN, Balanço da Receita e Despeza do Império (1859–1891)",
+      "url": "https://memoria.bn.gov.br/docreader/DocReader.aspx?bib=066974",
+      "status": "catálogo localizado; aquisição não realizada"
+    },
+    "crl": {
+      "title": "CRL, Brazilian Government Documents — relatórios ministeriais",
+      "url": "https://digitalcollections.crl.edu/collection/Brazilian%20Government%20Documents",
+      "status": "coleção localizada; volumes da Fazenda não adquiridos"
+    },
+    "ipea": {
+      "title": "Retrospecto das finanças da União: Tesouro: Brasil: 1970–1981",
+      "url": "https://repositorio.ipea.gov.br/entities/book/1d6fd840-cc59-45b0-8190-eeeb8a3caa04",
+      "status": "PDF identificado (13,62 MB); download bloqueado"
+    },
+    "camara": {
+      "title": "Arquivo Histórico da Câmara, dossiê 17001 (1826)",
+      "url": "https://arquivohistorico.camara.leg.br/index.php/br-dfcd-cd1-2-ppl-4pa-1826-17001",
+      "status": "inventário disponível; originais não adquiridos"
+    }
+  },
+  "cash": [
+    {
+      "year": 1964,
+      "month": 1,
+      "revenueYTD": 56.5,
+      "expenseYTD": 137,
+      "deficitYTD": 80.5,
+      "revenue": 56.5,
+      "expense": 137,
+      "deficitReportedDifference": 80.5,
+      "deficitComputed": 80.5,
+      "residual": 0,
+      "unit": "bilhões Cr$",
+      "source": "fgv65",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1964,
+      "month": 2,
+      "revenueYTD": 144.8,
+      "expenseYTD": 277.5,
+      "deficitYTD": 132.7,
+      "revenue": 88.3,
+      "expense": 140.5,
+      "deficitReportedDifference": 52.2,
+      "deficitComputed": 52.2,
+      "residual": 0,
+      "unit": "bilhões Cr$",
+      "source": "fgv65",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1964,
+      "month": 3,
+      "revenueYTD": 228.3,
+      "expenseYTD": 427.8,
+      "deficitYTD": 199.5,
+      "revenue": 83.5,
+      "expense": 150.3,
+      "deficitReportedDifference": 66.8,
+      "deficitComputed": 66.8,
+      "residual": 0,
+      "unit": "bilhões Cr$",
+      "source": "fgv65",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1964,
+      "month": 4,
+      "revenueYTD": 324.3,
+      "expenseYTD": 556.7,
+      "deficitYTD": 232.4,
+      "revenue": 96,
+      "expense": 128.9,
+      "deficitReportedDifference": 32.9,
+      "deficitComputed": 32.9,
+      "residual": 0,
+      "unit": "bilhões Cr$",
+      "source": "fgv65",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1964,
+      "month": 5,
+      "revenueYTD": 422.6,
+      "expenseYTD": 731.6,
+      "deficitYTD": 309,
+      "revenue": 98.3,
+      "expense": 174.9,
+      "deficitReportedDifference": 76.6,
+      "deficitComputed": 76.6,
+      "residual": 0,
+      "unit": "bilhões Cr$",
+      "source": "fgv65",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1964,
+      "month": 6,
+      "revenueYTD": 594.5,
+      "expenseYTD": 965.3,
+      "deficitYTD": 370.8,
+      "revenue": 171.9,
+      "expense": 233.7,
+      "deficitReportedDifference": 61.8,
+      "deficitComputed": 61.8,
+      "residual": 0,
+      "unit": "bilhões Cr$",
+      "source": "fgv65",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1964,
+      "month": 7,
+      "revenueYTD": 727.9,
+      "expenseYTD": 1139.3,
+      "deficitYTD": 411.4,
+      "revenue": 133.4,
+      "expense": 174,
+      "deficitReportedDifference": 40.6,
+      "deficitComputed": 40.6,
+      "residual": 0,
+      "unit": "bilhões Cr$",
+      "source": "fgv65",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1964,
+      "month": 8,
+      "revenueYTD": 873.7,
+      "expenseYTD": 1400.4,
+      "deficitYTD": 526.7,
+      "revenue": 145.8,
+      "expense": 261.1,
+      "deficitReportedDifference": 115.3,
+      "deficitComputed": 115.3,
+      "residual": 0,
+      "unit": "bilhões Cr$",
+      "source": "fgv65",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1964,
+      "month": 9,
+      "revenueYTD": 1057.3,
+      "expenseYTD": 1670.8,
+      "deficitYTD": 613.5,
+      "revenue": 183.6,
+      "expense": 270.4,
+      "deficitReportedDifference": 86.8,
+      "deficitComputed": 86.8,
+      "residual": 0,
+      "unit": "bilhões Cr$",
+      "source": "fgv65",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1964,
+      "month": 10,
+      "revenueYTD": 1299.7,
+      "expenseYTD": 1938.2,
+      "deficitYTD": 638.5,
+      "revenue": 242.4,
+      "expense": 267.4,
+      "deficitReportedDifference": 25,
+      "deficitComputed": 25,
+      "residual": 0,
+      "unit": "bilhões Cr$",
+      "source": "fgv65",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1964,
+      "month": 11,
+      "revenueYTD": 1519.3,
+      "expenseYTD": 2198,
+      "deficitYTD": 678.7,
+      "revenue": 219.6,
+      "expense": 259.8,
+      "deficitReportedDifference": 40.2,
+      "deficitComputed": 40.2,
+      "residual": 0,
+      "unit": "bilhões Cr$",
+      "source": "fgv65",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1964,
+      "month": 12,
+      "revenueYTD": 1913.9,
+      "expenseYTD": 2613.6,
+      "deficitYTD": 699.7,
+      "revenue": 394.6,
+      "expense": 415.6,
+      "deficitReportedDifference": 21,
+      "deficitComputed": 21,
+      "residual": 0,
+      "unit": "bilhões Cr$",
+      "source": "fgv65",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1965,
+      "month": 1,
+      "revenueYTD": 127.2,
+      "expenseYTD": 117.6,
+      "deficitYTD": -9.6,
+      "revenue": 127.2,
+      "expense": 117.6,
+      "deficitReportedDifference": -9.6,
+      "deficitComputed": -9.6,
+      "residual": 0,
+      "unit": "bilhões Cr$",
+      "source": "fgv65",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1965,
+      "month": 2,
+      "revenueYTD": 341.1,
+      "expenseYTD": 404.2,
+      "deficitYTD": 63.1,
+      "revenue": 213.9,
+      "expense": 286.6,
+      "deficitReportedDifference": 72.7,
+      "deficitComputed": 72.7,
+      "residual": 0,
+      "unit": "bilhões Cr$",
+      "source": "fgv65",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1965,
+      "month": 3,
+      "revenueYTD": 567.2,
+      "expenseYTD": 759.2,
+      "deficitYTD": 168,
+      "revenue": 226.1,
+      "expense": 355,
+      "deficitReportedDifference": 104.9,
+      "deficitComputed": 128.9,
+      "residual": 24,
+      "unit": "bilhões Cr$",
+      "source": "fgv65",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1965,
+      "month": 4,
+      "revenueYTD": 768.6,
+      "expenseYTD": 1016,
+      "deficitYTD": 247.4,
+      "revenue": 201.4,
+      "expense": 256.8,
+      "deficitReportedDifference": 79.4,
+      "deficitComputed": 55.4,
+      "residual": 0,
+      "unit": "bilhões Cr$",
+      "source": "fgv65",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1966,
+      "month": 1,
+      "revenueYTD": 209.4,
+      "expenseYTD": 260.6,
+      "deficitYTD": 51.2,
+      "revenue": 209.4,
+      "expense": 260.6,
+      "deficitReportedDifference": 51.2,
+      "deficitComputed": 51.2,
+      "residual": 0,
+      "unit": "milhões NCr$ (unidade da publicação)",
+      "source": "fgv67",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1966,
+      "month": 2,
+      "revenueYTD": 471.4,
+      "expenseYTD": 597.9,
+      "deficitYTD": 126.5,
+      "revenue": 262,
+      "expense": 337.3,
+      "deficitReportedDifference": 75.3,
+      "deficitComputed": 75.3,
+      "residual": 0,
+      "unit": "milhões NCr$ (unidade da publicação)",
+      "source": "fgv67",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1966,
+      "month": 3,
+      "revenueYTD": 901.9,
+      "expenseYTD": 905,
+      "deficitYTD": 3.1,
+      "revenue": 430.5,
+      "expense": 307.1,
+      "deficitReportedDifference": -123.4,
+      "deficitComputed": -123.4,
+      "residual": 0,
+      "unit": "milhões NCr$ (unidade da publicação)",
+      "source": "fgv67",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1966,
+      "month": 4,
+      "revenueYTD": 1265.1,
+      "expenseYTD": 1334,
+      "deficitYTD": 68.9,
+      "revenue": 363.2,
+      "expense": 429,
+      "deficitReportedDifference": 65.8,
+      "deficitComputed": 65.8,
+      "residual": 0,
+      "unit": "milhões NCr$ (unidade da publicação)",
+      "source": "fgv67",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1966,
+      "month": 5,
+      "revenueYTD": 1721.5,
+      "expenseYTD": 1925.7,
+      "deficitYTD": 203.9,
+      "revenue": 456.4,
+      "expense": 591.7,
+      "deficitReportedDifference": 135,
+      "deficitComputed": 135.3,
+      "residual": 0.3,
+      "unit": "milhões NCr$ (unidade da publicação)",
+      "source": "fgv67",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1966,
+      "month": 6,
+      "revenueYTD": 2326.7,
+      "expenseYTD": 2453.7,
+      "deficitYTD": 127,
+      "revenue": 605.2,
+      "expense": 528,
+      "deficitReportedDifference": -76.9,
+      "deficitComputed": -77.2,
+      "residual": 0,
+      "unit": "milhões NCr$ (unidade da publicação)",
+      "source": "fgv67",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1966,
+      "month": 7,
+      "revenueYTD": 2768,
+      "expenseYTD": 2965.5,
+      "deficitYTD": 197.5,
+      "revenue": 441.3,
+      "expense": 511.8,
+      "deficitReportedDifference": 70.5,
+      "deficitComputed": 70.5,
+      "residual": 0,
+      "unit": "milhões NCr$ (unidade da publicação)",
+      "source": "fgv67",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1966,
+      "month": 8,
+      "revenueYTD": 3327.4,
+      "expenseYTD": 3662.5,
+      "deficitYTD": 335.1,
+      "revenue": 559.4,
+      "expense": 697,
+      "deficitReportedDifference": 137.6,
+      "deficitComputed": 137.6,
+      "residual": 0,
+      "unit": "milhões NCr$ (unidade da publicação)",
+      "source": "fgv67",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1966,
+      "month": 9,
+      "revenueYTD": 3961.9,
+      "expenseYTD": 4299.6,
+      "deficitYTD": 337.7,
+      "revenue": 634.5,
+      "expense": 637.1,
+      "deficitReportedDifference": 2.6,
+      "deficitComputed": 2.6,
+      "residual": 0,
+      "unit": "milhões NCr$ (unidade da publicação)",
+      "source": "fgv67",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1966,
+      "month": 10,
+      "revenueYTD": 4361.5,
+      "expenseYTD": 4853.5,
+      "deficitYTD": 492,
+      "revenue": 399.6,
+      "expense": 553.9,
+      "deficitReportedDifference": 154.3,
+      "deficitComputed": 154.3,
+      "residual": 0,
+      "unit": "milhões NCr$ (unidade da publicação)",
+      "source": "fgv67",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1966,
+      "month": 11,
+      "revenueYTD": 4959.1,
+      "expenseYTD": 5460.9,
+      "deficitYTD": 501.8,
+      "revenue": 597.6,
+      "expense": 607.4,
+      "deficitReportedDifference": 9.8,
+      "deficitComputed": 9.8,
+      "residual": 0,
+      "unit": "milhões NCr$ (unidade da publicação)",
+      "source": "fgv67",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1966,
+      "month": 12,
+      "revenueYTD": 5728,
+      "expenseYTD": 6314.6,
+      "deficitYTD": 586.6,
+      "revenue": 768.9,
+      "expense": 853.7,
+      "deficitReportedDifference": 84.8,
+      "deficitComputed": 84.8,
+      "residual": 0,
+      "unit": "milhões NCr$ (unidade da publicação)",
+      "source": "fgv67",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1967,
+      "month": 1,
+      "revenueYTD": 514.6,
+      "expenseYTD": 529.8,
+      "deficitYTD": 15.2,
+      "revenue": 514.6,
+      "expense": 529.8,
+      "deficitReportedDifference": 15.2,
+      "deficitComputed": 15.2,
+      "residual": 0,
+      "unit": "milhões NCr$ (unidade da publicação)",
+      "source": "fgv67",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1967,
+      "month": 2,
+      "revenueYTD": 873.6,
+      "expenseYTD": 1138.8,
+      "deficitYTD": 265.2,
+      "revenue": 359,
+      "expense": 609,
+      "deficitReportedDifference": 250,
+      "deficitComputed": 250,
+      "residual": 0,
+      "unit": "milhões NCr$ (unidade da publicação)",
+      "source": "fgv67",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1967,
+      "month": 3,
+      "revenueYTD": 1348.9,
+      "expenseYTD": 1984.6,
+      "deficitYTD": 635.7,
+      "revenue": 475.3,
+      "expense": 845.8,
+      "deficitReportedDifference": 370.5,
+      "deficitComputed": 370.5,
+      "residual": 0,
+      "unit": "milhões NCr$ (unidade da publicação)",
+      "source": "fgv67",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1967,
+      "month": 4,
+      "revenueYTD": 1765.4,
+      "expenseYTD": 2636.8,
+      "deficitYTD": 871.4,
+      "revenue": 416.5,
+      "expense": 652.2,
+      "deficitReportedDifference": 235.7,
+      "deficitComputed": 235.7,
+      "residual": 0,
+      "unit": "milhões NCr$ (unidade da publicação)",
+      "source": "fgv67",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1967,
+      "month": 5,
+      "revenueYTD": 2205.1,
+      "expenseYTD": 3348.4,
+      "deficitYTD": 1143.3,
+      "revenue": 439.7,
+      "expense": 711.6,
+      "deficitReportedDifference": 271.9,
+      "deficitComputed": 271.9,
+      "residual": 0,
+      "unit": "milhões NCr$ (unidade da publicação)",
+      "source": "fgv67",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1967,
+      "month": 6,
+      "revenueYTD": 2751.2,
+      "expenseYTD": 3864.8,
+      "deficitYTD": 1113.6,
+      "revenue": 546.1,
+      "expense": 516.4,
+      "deficitReportedDifference": -29.7,
+      "deficitComputed": -29.7,
+      "residual": 0,
+      "unit": "milhões NCr$ (unidade da publicação)",
+      "source": "fgv67",
+      "status": "provisório — sem conferência visual"
+    }
+  ],
+  "annual": [
+    {
+      "year": 1914,
+      "revenue": 423,
+      "expense": 766,
+      "balancePublished": -343,
+      "balanceComputed": -343,
+      "residual": 0,
+      "balanceRevenuePct": -81.08747044917257,
+      "source": "federal1914",
+      "unit": "milhares de contos de réis",
+      "scope": "execução federal",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1915,
+      "revenue": 404,
+      "expense": 688,
+      "balancePublished": -284,
+      "balanceComputed": -284,
+      "residual": 0,
+      "balanceRevenuePct": -70.29702970297029,
+      "source": "federal1914",
+      "unit": "milhares de contos de réis",
+      "scope": "execução federal",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1916,
+      "revenue": 478,
+      "expense": 686,
+      "balancePublished": -208,
+      "balanceComputed": -208,
+      "residual": 0,
+      "balanceRevenuePct": -43.51464435146443,
+      "source": "federal1914",
+      "unit": "milhares de contos de réis",
+      "scope": "execução federal",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1917,
+      "revenue": 537,
+      "expense": 736,
+      "balancePublished": -199,
+      "balanceComputed": -199,
+      "residual": 0,
+      "balanceRevenuePct": -37.05772811918063,
+      "source": "federal1914",
+      "unit": "milhares de contos de réis",
+      "scope": "execução federal",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1918,
+      "revenue": 619,
+      "expense": 738,
+      "balancePublished": -119,
+      "balanceComputed": -119,
+      "residual": 0,
+      "balanceRevenuePct": -19.224555735056544,
+      "source": "federal1914",
+      "unit": "milhares de contos de réis",
+      "scope": "execução federal",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1930,
+      "revenue": 1939829,
+      "expense": 2902361,
+      "balancePublished": -962532,
+      "balanceComputed": -962532,
+      "residual": 0,
+      "balanceRevenuePct": -49.619425217377405,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1931,
+      "revenue": 2273236,
+      "expense": 2654501,
+      "balancePublished": -381265,
+      "balanceComputed": -381265,
+      "residual": 0,
+      "balanceRevenuePct": -16.771905776610964,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1932,
+      "revenue": 2236004,
+      "expense": 3652195,
+      "balancePublished": -1416192,
+      "balanceComputed": -1416191,
+      "residual": 1,
+      "balanceRevenuePct": -63.3357990415044,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1933,
+      "revenue": 2709877,
+      "expense": 3118400,
+      "balancePublished": -408523,
+      "balanceComputed": -408523,
+      "residual": 0,
+      "balanceRevenuePct": -15.075333677506396,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1934,
+      "revenue": 3091448,
+      "expense": 3742562,
+      "balancePublished": -651114,
+      "balanceComputed": -651114,
+      "residual": 0,
+      "balanceRevenuePct": -21.061780757754942,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1935,
+      "revenue": 3188165,
+      "expense": 3362999,
+      "balancePublished": -174834,
+      "balanceComputed": -174834,
+      "residual": 0,
+      "balanceRevenuePct": -5.483844154866514,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1936,
+      "revenue": 3603065,
+      "expense": 3716683,
+      "balancePublished": -113619,
+      "balanceComputed": -113618,
+      "residual": 1,
+      "balanceRevenuePct": -3.153370810684792,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1937,
+      "revenue": 3644712,
+      "expense": 4862062,
+      "balancePublished": -717351,
+      "balanceComputed": -1217350,
+      "residual": -499999,
+      "balanceRevenuePct": -33.40044426006774,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1938,
+      "revenue": 3958947,
+      "expense": 4832076,
+      "balancePublished": -873129,
+      "balanceComputed": -873129,
+      "residual": 0,
+      "balanceRevenuePct": -22.054576633635158,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1939,
+      "revenue": 3795034,
+      "expense": 4334641,
+      "balancePublished": -539607,
+      "balanceComputed": -539607,
+      "residual": 0,
+      "balanceRevenuePct": -14.218765892479487,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1940,
+      "revenue": 3782999,
+      "expense": 4338928,
+      "balancePublished": 555929,
+      "balanceComputed": -555929,
+      "residual": -1111858,
+      "balanceRevenuePct": -14.69545722851103,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1941,
+      "revenue": 3440097,
+      "expense": 4115336,
+      "balancePublished": -675239,
+      "balanceComputed": -675239,
+      "residual": 0,
+      "balanceRevenuePct": -19.62848721998246,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1942,
+      "revenue": 3201595,
+      "expense": 4204838,
+      "balancePublished": -1003243,
+      "balanceComputed": -1003243,
+      "residual": 0,
+      "balanceRevenuePct": -31.335724849645256,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1943,
+      "revenue": 3414458,
+      "expense": 3728989,
+      "balancePublished": -314531,
+      "balanceComputed": -314531,
+      "residual": 0,
+      "balanceRevenuePct": -9.211740194197732,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1944,
+      "revenue": 3830577,
+      "expense": 3874499,
+      "balancePublished": -43923,
+      "balanceComputed": -43922,
+      "residual": 1,
+      "balanceRevenuePct": -1.1466157709399916,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1945,
+      "revenue": 4005455,
+      "expense": 4456958,
+      "balancePublished": -451503,
+      "balanceComputed": -451503,
+      "residual": 0,
+      "balanceRevenuePct": -11.272202533794538,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1946,
+      "revenue": 4569343,
+      "expense": 5609220,
+      "balancePublished": -1039877,
+      "balanceComputed": -1039877,
+      "residual": 0,
+      "balanceRevenuePct": -22.75769186073359,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1947,
+      "revenue": 5017554,
+      "expense": 4850861,
+      "balancePublished": 166693,
+      "balanceComputed": 166693,
+      "residual": 0,
+      "balanceRevenuePct": 3.3221964327638527,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1948,
+      "revenue": 5176054,
+      "expense": 5174939,
+      "balancePublished": 1115,
+      "balanceComputed": 1115,
+      "residual": 0,
+      "balanceRevenuePct": 0.02154150632895252,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1949,
+      "revenue": 5333891,
+      "expense": 6170501,
+      "balancePublished": -836610,
+      "balanceComputed": -836610,
+      "residual": 0,
+      "balanceRevenuePct": -15.68479745836576,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1950,
+      "revenue": 5186824,
+      "expense": 6337310,
+      "balancePublished": -1150486,
+      "balanceComputed": -1150486,
+      "residual": 0,
+      "balanceRevenuePct": -22.18093384313792,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1951,
+      "revenue": 6558585,
+      "expense": 5884584,
+      "balancePublished": 530530,
+      "balanceComputed": 674001,
+      "residual": 143471,
+      "balanceRevenuePct": 10.276622167738925,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1952,
+      "revenue": 6494743,
+      "expense": 6013257,
+      "balancePublished": 481486,
+      "balanceComputed": 481486,
+      "residual": 0,
+      "balanceRevenuePct": 7.413472711699293,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1953,
+      "revenue": 6600860,
+      "expense": 7111773,
+      "balancePublished": -510912,
+      "balanceComputed": -510913,
+      "residual": -1,
+      "balanceRevenuePct": -7.740097502446651,
+      "source": "federal1930",
+      "unit": "contos de réis e Cr$ mil constantes de 1939",
+      "scope": "balanço da União",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1966,
+      "revenue": 6007,
+      "expense": 6139,
+      "balancePublished": -132,
+      "balanceComputed": -132,
+      "residual": 0,
+      "balanceRevenuePct": -2.19743632428833,
+      "source": "federal1966",
+      "unit": "Cr$ milhões correntes (unidade da publicação)",
+      "scope": "administração centralizada",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1967,
+      "revenue": 7384,
+      "expense": 8137,
+      "balancePublished": -789,
+      "balanceComputed": -753,
+      "residual": 36,
+      "balanceRevenuePct": -10.197724810400867,
+      "source": "federal1966",
+      "unit": "Cr$ milhões correntes (unidade da publicação)",
+      "scope": "administração centralizada",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1968,
+      "revenue": 11786,
+      "expense": 11543,
+      "balancePublished": 243,
+      "balanceComputed": 243,
+      "residual": 0,
+      "balanceRevenuePct": 2.0617681995587986,
+      "source": "federal1966",
+      "unit": "Cr$ milhões correntes (unidade da publicação)",
+      "scope": "administração centralizada",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1969,
+      "revenue": 19684,
+      "expense": 18652,
+      "balancePublished": 1032,
+      "balanceComputed": 1032,
+      "residual": 0,
+      "balanceRevenuePct": 5.2428368217841905,
+      "source": "federal1966",
+      "unit": "Cr$ milhões correntes (unidade da publicação)",
+      "scope": "administração centralizada",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1970,
+      "revenue": 29820,
+      "expense": 28116,
+      "balancePublished": 1704,
+      "balanceComputed": 1704,
+      "residual": 0,
+      "balanceRevenuePct": 5.714285714285714,
+      "source": "federal1966",
+      "unit": "Cr$ milhões correntes (unidade da publicação)",
+      "scope": "administração centralizada",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1971,
+      "revenue": 27052,
+      "expense": 26143,
+      "balancePublished": 909,
+      "balanceComputed": 909,
+      "residual": 0,
+      "balanceRevenuePct": 3.3601951796539997,
+      "source": "federal1966",
+      "unit": "Cr$ milhões correntes (unidade da publicação)",
+      "scope": "administração centralizada",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1972,
+      "revenue": 39420,
+      "expense": 38198,
+      "balancePublished": 1222,
+      "balanceComputed": 1222,
+      "residual": 0,
+      "balanceRevenuePct": 3.099949264332826,
+      "source": "federal1966",
+      "unit": "Cr$ milhões correntes (unidade da publicação)",
+      "scope": "administração centralizada",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1973,
+      "revenue": 52726,
+      "expense": 50767,
+      "balancePublished": 1959,
+      "balanceComputed": 1959,
+      "residual": 0,
+      "balanceRevenuePct": 3.7154345104881843,
+      "source": "federal1966",
+      "unit": "Cr$ milhões correntes (unidade da publicação)",
+      "scope": "administração centralizada",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1974,
+      "revenue": 75663,
+      "expense": 71750,
+      "balancePublished": 3913,
+      "balanceComputed": 3913,
+      "residual": 0,
+      "balanceRevenuePct": 5.171616245721158,
+      "source": "federal1966",
+      "unit": "Cr$ milhões correntes (unidade da publicação)",
+      "scope": "administração centralizada",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1975,
+      "revenue": 100591,
+      "expense": 103839,
+      "balancePublished": -3248,
+      "balanceComputed": -3248,
+      "residual": 0,
+      "balanceRevenuePct": -3.2289170999393586,
+      "source": "federal1966",
+      "unit": "Cr$ milhões correntes (unidade da publicação)",
+      "scope": "administração centralizada",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1976,
+      "revenue": 172372,
+      "expense": 168181,
+      "balancePublished": 4191,
+      "balanceComputed": 4191,
+      "residual": 0,
+      "balanceRevenuePct": 2.4313693639338174,
+      "source": "federal1966",
+      "unit": "Cr$ milhões correntes (unidade da publicação)",
+      "scope": "administração centralizada",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1977,
+      "revenue": 252605,
+      "expense": 247467,
+      "balancePublished": 5138,
+      "balanceComputed": 5138,
+      "residual": 0,
+      "balanceRevenuePct": 2.0340056610122526,
+      "source": "federal1966",
+      "unit": "Cr$ milhões correntes (unidade da publicação)",
+      "scope": "administração centralizada",
+      "status": "provisório — sem conferência visual"
+    },
+    {
+      "year": 1973,
+      "revenue": 52.9,
+      "expense": 52.6,
+      "balancePublished": 0.3,
+      "balanceComputed": 0.3,
+      "residual": 0,
+      "balanceRevenuePct": 0.5671077504725844,
+      "source": "federal1973",
+      "unit": "Cr$ bilhões correntes",
+      "scope": "orçamento federal; não caixa consolidado",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1974,
+      "revenue": 76.8,
+      "expense": 72.9,
+      "balancePublished": 3.9,
+      "balanceComputed": 3.9,
+      "residual": 0,
+      "balanceRevenuePct": 5.078124999999989,
+      "source": "federal1973",
+      "unit": "Cr$ bilhões correntes",
+      "scope": "orçamento federal; não caixa consolidado",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1975,
+      "revenue": 95.4,
+      "expense": 95.4,
+      "balancePublished": 0,
+      "balanceComputed": 0,
+      "residual": 0,
+      "balanceRevenuePct": 0,
+      "source": "federal1973",
+      "unit": "Cr$ bilhões correntes",
+      "scope": "orçamento federal; não caixa consolidado",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1976,
+      "revenue": 166.2,
+      "expense": 165.8,
+      "balancePublished": 0.4,
+      "balanceComputed": 0.4,
+      "residual": 0,
+      "balanceRevenuePct": 0.2406738868832595,
+      "source": "federal1973",
+      "unit": "Cr$ bilhões correntes",
+      "scope": "orçamento federal; não caixa consolidado",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1977,
+      "revenue": 242.9,
+      "expense": 241.8,
+      "balancePublished": 1.1,
+      "balanceComputed": 1.1,
+      "residual": 0,
+      "balanceRevenuePct": 0.45286125977768393,
+      "source": "federal1973",
+      "unit": "Cr$ bilhões correntes",
+      "scope": "orçamento federal; não caixa consolidado",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1978,
+      "revenue": 349.2,
+      "expense": 344.3,
+      "balancePublished": 4.9,
+      "balanceComputed": 4.9,
+      "residual": 0,
+      "balanceRevenuePct": 1.403207331042376,
+      "source": "federal1973",
+      "unit": "Cr$ bilhões correntes",
+      "scope": "orçamento federal; não caixa consolidado",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1979,
+      "revenue": 509.8,
+      "expense": 507.8,
+      "balancePublished": 2,
+      "balanceComputed": 2,
+      "residual": 0,
+      "balanceRevenuePct": 0.3923107100823852,
+      "source": "federal1973",
+      "unit": "Cr$ bilhões correntes",
+      "scope": "orçamento federal; não caixa consolidado",
+      "status": "transcrição de tabela HTML acadêmica"
+    },
+    {
+      "year": 1980,
+      "revenue": 1219.4,
+      "expense": 1217.4,
+      "balancePublished": 2,
+      "balanceComputed": 2,
+      "residual": 0,
+      "balanceRevenuePct": 0.1640150893882237,
+      "source": "federal1973",
+      "unit": "Cr$ bilhões correntes",
+      "scope": "orçamento federal; não caixa consolidado",
+      "status": "transcrição de tabela HTML acadêmica"
+    }
+  ],
+  "prices": [
+    {
+      "year": 1829,
+      "index": 100,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": null
+    },
+    {
+      "year": 1834,
+      "index": 104,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": null
+    },
+    {
+      "year": 1844,
+      "index": 136,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": null
+    },
+    {
+      "year": 1857,
+      "index": 153,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": null
+    },
+    {
+      "year": 1860,
+      "index": 149,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": null
+    },
+    {
+      "year": 1874,
+      "index": 177,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": null
+    },
+    {
+      "year": 1881,
+      "index": 190,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": null
+    },
+    {
+      "year": 1887,
+      "index": 231,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": null
+    },
+    {
+      "year": 1896,
+      "index": 497,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": null
+    },
+    {
+      "year": 1900,
+      "index": 460,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": null
+    },
+    {
+      "year": 1912,
+      "index": 455,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": null
+    },
+    {
+      "year": 1913,
+      "index": 464,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 1.978021978021971
+    },
+    {
+      "year": 1914,
+      "index": 441,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": -4.956896551724133
+    },
+    {
+      "year": 1915,
+      "index": 457,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 3.628117913832196
+    },
+    {
+      "year": 1916,
+      "index": 486,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 6.345733041575485
+    },
+    {
+      "year": 1917,
+      "index": 536,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 10.288065843621407
+    },
+    {
+      "year": 1918,
+      "index": 478,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": -10.820895522388064
+    },
+    {
+      "year": 1919,
+      "index": 624,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 30.543933054393314
+    },
+    {
+      "year": 1920,
+      "index": 687,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 10.096153846153854
+    },
+    {
+      "year": 1921,
+      "index": 704,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 2.4745269286754024
+    },
+    {
+      "year": 1922,
+      "index": 771,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 9.517045454545459
+    },
+    {
+      "year": 1923,
+      "index": 851,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 10.376134889753574
+    },
+    {
+      "year": 1924,
+      "index": 993,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 16.686251468860156
+    },
+    {
+      "year": 1925,
+      "index": 1060,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 6.747230614300093
+    },
+    {
+      "year": 1926,
+      "index": 1089,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 2.7358490566037785
+    },
+    {
+      "year": 1927,
+      "index": 1119,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 2.754820936639124
+    },
+    {
+      "year": 1928,
+      "index": 1102,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": -1.5192135835567444
+    },
+    {
+      "year": 1929,
+      "index": 1094,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": -0.7259528130671544
+    },
+    {
+      "year": 1930,
+      "index": 993,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": -9.232175502742235
+    },
+    {
+      "year": 1931,
+      "index": 960,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": -3.3232628398791486
+    },
+    {
+      "year": 1932,
+      "index": 960,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 0
+    },
+    {
+      "year": 1933,
+      "index": 960,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 0
+    },
+    {
+      "year": 1934,
+      "index": 1031,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 7.395833333333335
+    },
+    {
+      "year": 1935,
+      "index": 1085,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 5.237633365664407
+    },
+    {
+      "year": 1936,
+      "index": 1224,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 12.81105990783411
+    },
+    {
+      "year": 1937,
+      "index": 1341,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 9.558823529411775
+    },
+    {
+      "year": 1938,
+      "index": 1395,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 4.026845637583887
+    },
+    {
+      "year": 1939,
+      "index": 1433,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 2.7240143369175573
+    },
+    {
+      "year": 1940,
+      "index": 1504,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 4.954640614096295
+    },
+    {
+      "year": 1941,
+      "index": 1668,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 10.904255319148938
+    },
+    {
+      "year": 1942,
+      "index": 1869,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 12.050359712230208
+    },
+    {
+      "year": 1943,
+      "index": 2148,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 14.92776886035314
+    },
+    {
+      "year": 1944,
+      "index": 2736,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 27.37430167597765
+    },
+    {
+      "year": 1945,
+      "index": 3193,
+      "source": "onody",
+      "unit": "nível de índice; base impressa inconsistente",
+      "status": "provisório; sem encadeamento com IGP/IPCA",
+      "changePreviousConsecutive": 16.703216374269015
+    }
+  ],
+  "profiles": [
+    {
+      "id": "FZ-001",
+      "name": "D. Diogo de Meneses, conde da Louzã",
+      "period": "06/03/1821–1822",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-002",
+      "name": "Martim Francisco Ribeiro de Andrada",
+      "period": "07/09/1822–17/07/1823",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-003",
+      "name": "Manuel Jacinto Nogueira da Gama",
+      "period": "17/07/1823–10/11/1823",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-004",
+      "name": "Sebastião Luís Tinoco da Silva",
+      "period": "10/11/1823–13/11/1823",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-005",
+      "name": "Mariano José Pereira da Fonseca",
+      "period": "13/11/1823–21/11/1825",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-006",
+      "name": "Felisberto Caldeira Brant",
+      "period": "21/11/1825–20/01/1826",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-007",
+      "name": "Antônio Luís Pereira da Cunha",
+      "period": "20/01/1826–21/01/1826",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-008",
+      "name": "Manuel Jacinto Nogueira da Gama",
+      "period": "21/01/1826–16/01/1827",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-009",
+      "name": "João Severiano Maciel da Costa",
+      "period": "16/01/1827–20/11/1827",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-010",
+      "name": "Miguel Calmon du Pin e Almeida",
+      "period": "20/11/1827–15/06/1828",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-011",
+      "name": "José Clemente Pereira",
+      "period": "16/06/1828–18/06/1828",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-012",
+      "name": "José Bernardino Batista Pereira de Almeida",
+      "period": "18/06/1828–25/09/1828",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-013",
+      "name": "Miguel Calmon du Pin e Almeida",
+      "period": "25/09/1828–04/12/1829",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-014",
+      "name": "Felisberto Caldeira Brant",
+      "period": "04/12/1829–02/10/1830",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-015",
+      "name": "José Antônio Lisboa",
+      "period": "02/10/1830–03/11/1830",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-016",
+      "name": "Antônio F. de P. Holanda Cavalcanti de Albuquerque",
+      "period": "03/11/1830–05/04/1831",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-017",
+      "name": "Manuel Jacinto Nogueira da Gama",
+      "period": "05/04/1831–07/04/1831",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-018",
+      "name": "José Inácio Borges",
+      "period": "07/04/1831–16/07/1831",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-019",
+      "name": "Bernardo Pereira de Vasconcelos",
+      "period": "16/07/1831–10/05/1832",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-020",
+      "name": "Joaquim José Rodrigues Torres",
+      "period": "10/05/1832–03/08/1832",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-021",
+      "name": "Antônio F. de P. Holanda Cavalcanti de Albuquerque",
+      "period": "03/08/1832–13/09/1832",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-022",
+      "name": "Nicolau Pereira de Campos Vergueiro",
+      "period": "13/09/1832–14/12/1832",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-023",
+      "name": "Cândido José de Araújo Viana",
+      "period": "14/12/1832–02/06/1834",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-024",
+      "name": "Antônio Pinto Chichorro da Gama",
+      "period": "02/06/1834–07/10/1834",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-025",
+      "name": "Manuel do Nascimento Castro e Silva",
+      "period": "07/10/1834–16/05/1837",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-026",
+      "name": "Manuel Alves Branco",
+      "period": "16/05/1837–19/09/1837",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-027",
+      "name": "Miguel Calmon du Pin e Almeida",
+      "period": "19/09/1837–16/04/1839",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-028",
+      "name": "Cândido Batista de Oliveira",
+      "period": "16/04/1839–01/09/1839",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-029",
+      "name": "Manuel Alves Branco",
+      "period": "01/09/1839–18/05/1840",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-030",
+      "name": "José Antônio da Silva Maia",
+      "period": "18/05/1840–24/07/1840",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-031",
+      "name": "Martim Francisco Ribeiro de Andrada",
+      "period": "24/07/1840–23/03/1841",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-032",
+      "name": "Miguel Calmon du Pin e Almeida",
+      "period": "23/03/1841–20/01/1843",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-033",
+      "name": "Joaquim Francisco Viana",
+      "period": "20/01/1843–02/02/1844",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-034",
+      "name": "Manuel Alves Branco",
+      "period": "02/02/1844–02/05/1846",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-035",
+      "name": "Antônio F. de P. Holanda Cavalcanti",
+      "period": "02/05/1846–17/05/1847",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-036",
+      "name": "José Joaquim Fernandes Torres",
+      "period": "17/05/1847–22/05/1847",
+      "condition": "I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-037",
+      "name": "Manuel Alves Branco",
+      "period": "22/05/1847–20/10/1847",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-038",
+      "name": "Saturnino de Sousa e Oliveira Coutinho",
+      "period": "20/10/1847–18/11/1847",
+      "condition": "I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-039",
+      "name": "Manuel Alves Branco",
+      "period": "18/11/1847–08/03/1848",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-040",
+      "name": "Antônio Paulino Limpo de Abreu",
+      "period": "08/03/1848–14/05/1848",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-041",
+      "name": "Dias de Carvalho",
+      "period": "14/05/1848–31/05/1848",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-042",
+      "name": "Francisco de Paula Sousa e Melo",
+      "period": "31/05/1848–18/08/1848",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-043",
+      "name": "Bernardo de Sousa Franco",
+      "period": "18/08/1848–29/09/1848",
+      "condition": "I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-044",
+      "name": "Pedro de Araújo Lima",
+      "period": "29/09/1848–06/10/1848",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-045",
+      "name": "José Joaquim Fernandes Torres",
+      "period": "06/10/1848–06/12/1850",
+      "condition": "I",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-046",
+      "name": "Paulino José Soares de Sousa",
+      "period": "06/12/1850–13/01/1851",
+      "condition": "I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-047",
+      "name": "José Joaquim Fernandes Torres",
+      "period": "13/01/1851–12/02/1853",
+      "condition": "R",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-048",
+      "name": "Manuel Felizardo de Sousa e Melo",
+      "period": "12/02/1853–06/09/1853",
+      "condition": "I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-049",
+      "name": "Honório Hermeto Carneiro Leão",
+      "period": "06/09/1853–12/01/1855",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-050",
+      "name": "Antônio Paulino Limpo de Abreu",
+      "period": "12/01/1855–27/01/1855",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-051",
+      "name": "Honório Hermeto Carneiro Leão",
+      "period": "27/01/1855–23/08/1856",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-052",
+      "name": "João Maurício Wanderley",
+      "period": "23/08/1856–04/05/1857",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-053",
+      "name": "Bernardo de Sousa Franco",
+      "period": "04/05/1857–12/12/1858",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-054",
+      "name": "Francisco de Sales Torres Homem",
+      "period": "12/12/1858–10/08/1859",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-055",
+      "name": "Ângelo Moniz da Silva Ferraz",
+      "period": "10/08/1859–02/03/1861",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-056",
+      "name": "José Maria da Silva Paranhos",
+      "period": "02/03/1861–24/05/1862",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-057",
+      "name": "Dias de Carvalho",
+      "period": "24/05/1862–30/05/1862",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-058",
+      "name": "Antônio F. de P. Holanda Cavalcanti",
+      "period": "30/05/1862–08/04/1863",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-059",
+      "name": "Miguel Calmon du Pin e Almeida",
+      "period": "08/04/1863–15/01/1864",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-060",
+      "name": "Dias de Carvalho",
+      "period": "15/01/1864–31/08/1864",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-061",
+      "name": "Carlos Carneiro de Campos",
+      "period": "31/08/1864–12/05/1865",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-062",
+      "name": "Dias de Carvalho",
+      "period": "12/05/1865–04/03/1866",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-063",
+      "name": "Francisco de Paula da Silveira Lobo",
+      "period": "04/03/1866–07/03/1866",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-064",
+      "name": "João da Silva Carrão",
+      "period": "07/03/1866–03/08/1866",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-065",
+      "name": "Zacarias de Góis e Vasconcelos",
+      "period": "03/08/1866–16/07/1868",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-066",
+      "name": "José Joaquim Fernandes Torres",
+      "period": "16/07/1868–29/09/1870",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-067",
+      "name": "Francisco de Sales Torres Homem",
+      "period": "29/09/1870–07/03/1871",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-068",
+      "name": "José Maria da Silva Paranhos",
+      "period": "07/03/1871–25/06/1875",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-069",
+      "name": "João Maurício Wanderley",
+      "period": "25/06/1875–05/02/1878",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-070",
+      "name": "João Lins Vieira Cansanção de Sinimbu",
+      "period": "05/02/1878–13/02/1878",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-071",
+      "name": "Gaspar da Silveira Martins",
+      "period": "13/02/1878–08/02/1879",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-072",
+      "name": "Afonso Celso de Assis Figueiredo",
+      "period": "08/02/1879–28/03/1880",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-073",
+      "name": "José Antônio Saraiva",
+      "period": "28/03/1880–21/01/1882",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-074",
+      "name": "Martinho Álvares da Silva Campos",
+      "period": "21/01/1882–03/07/1882",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-075",
+      "name": "João Lustosa da Cunha Paranaguá",
+      "period": "03/07/1882–24/05/1883",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-076",
+      "name": "Lafayette Rodrigues Pereira",
+      "period": "24/05/1883–06/06/1884",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-077",
+      "name": "Manuel Pinto de Sousa Dantas",
+      "period": "06/06/1884–06/05/1885",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-078",
+      "name": "José Antônio Saraiva",
+      "period": "06/05/1885–20/08/1885",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-079",
+      "name": "Francisco Belisário Soares de Sousa",
+      "period": "20/08/1885–10/03/1888",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-080",
+      "name": "João Alfredo Correia de Oliveira",
+      "period": "10/03/1888–07/06/1889",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-081",
+      "name": "Afonso Celso de Assis Figueiredo",
+      "period": "07/06/1889–20/07/1889",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-082",
+      "name": "Cândido Luís Maria de Oliveira",
+      "period": "20/07/1889–28/07/1889",
+      "condition": "I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-083",
+      "name": "Afonso Celso de Assis Figueiredo",
+      "period": "28/07/1889–15/11/1889",
+      "condition": "R",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-084",
+      "name": "Rui Barbosa",
+      "period": "15/11/1889–21/01/1891",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-085",
+      "name": "Tristão de Alencar Araripe",
+      "period": "22/01/1891–04/07/1891",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-086",
+      "name": "Henrique Pereira de Lucena",
+      "period": "04/07/1891–23/11/1891",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-087",
+      "name": "Antão Gonçalves de Faria",
+      "period": "23/11/1891–26/11/1891",
+      "condition": "I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-088",
+      "name": "Rodrigues Alves",
+      "period": "26/11/1891–31/08/1892",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-089",
+      "name": "Antão Gonçalves de Faria",
+      "period": "31/12/1891–10/01/1892",
+      "condition": "I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-090",
+      "name": "Serzedelo Correia",
+      "period": "31/08/1892–30/04/1893",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-091",
+      "name": "Felisbelo Firmo de Oliveira Freire",
+      "period": "30/04/1893–18/08/1894",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-092",
+      "name": "Alexandre Cassiano do Nascimento",
+      "period": "18/08/1894–15/11/1894",
+      "condition": "I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-093",
+      "name": "Rodrigues Alves",
+      "period": "15/11/1894–20/11/1896",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-094",
+      "name": "Bernardino de Campos",
+      "period": "20/11/1896–15/11/1898",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-095",
+      "name": "Joaquim Murtinho",
+      "period": "15/11/1898–02/09/1902",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-096",
+      "name": "Sabino Barroso",
+      "period": "02/09/1902–15/11/1902",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-097",
+      "name": "Leopoldo de Bulhões",
+      "period": "15/11/1902–15/11/1906",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-098",
+      "name": "David Morethson Campista",
+      "period": "15/11/1906–14/06/1909",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-099",
+      "name": "Leopoldo de Bulhões",
+      "period": "14/06/1909–15/11/1910",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-100",
+      "name": "Francisco Antônio de Sales",
+      "period": "15/11/1910–09/05/1913",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-101",
+      "name": "Rivadávia Correia",
+      "period": "09/05/1913–15/11/1914",
+      "condition": "I/T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-102",
+      "name": "Sabino Barroso",
+      "period": "15/11/1914–31/05/1915",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-103",
+      "name": "Pandiá Calógeras",
+      "period": "1915–06/09/1917",
+      "condition": "I/T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-104",
+      "name": "Augusto Tavares de Lira",
+      "period": "29/05/1916–30/06/1916",
+      "condition": "I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-105",
+      "name": "Antônio Carlos Ribeiro de Andrada",
+      "period": "06/09/1917–01/11/1918",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-106",
+      "name": "Augusto Tavares de Lira",
+      "period": "01/11/1918–15/11/1918",
+      "condition": "I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-107",
+      "name": "Amaro Cavalcanti",
+      "period": "15/11/1918–17/01/1919",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-108",
+      "name": "João Ribeiro de Oliveira e Sousa",
+      "period": "17/01/1919–27/07/1919",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-109",
+      "name": "Homero Batista",
+      "period": "27/07/1919–15/11/1922",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [
+        1920,
+        1921
+      ],
+      "candidate": true
+    },
+    {
+      "id": "FZ-110",
+      "name": "Rafael de Abreu Sampaio Vidal",
+      "period": "15/11/1922–02/01/1925",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [
+        1923,
+        1924
+      ],
+      "candidate": true
+    },
+    {
+      "id": "FZ-111",
+      "name": "Aníbal Freire da Fonseca",
+      "period": "02/01/1925–15/11/1926",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-112",
+      "name": "Getúlio Vargas",
+      "period": "15/11/1926–17/12/1927",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-113",
+      "name": "Francisco Chaves de Oliveira Botelho",
+      "period": "17/12/1927–24/10/1930",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [
+        1928,
+        1929
+      ],
+      "candidate": true
+    },
+    {
+      "id": "FZ-114",
+      "name": "Agenor Lafayette de Roure",
+      "period": "25/10/1930–04/11/1930",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-115",
+      "name": "José Maria Whitaker",
+      "period": "04/11/1930–16/11/1931",
+      "condition": "T",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-116",
+      "name": "Osvaldo Aranha",
+      "period": "16/11/1931–24/07/1934",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [
+        {
+          "year": 1932,
+          "source": "federal1930",
+          "balanceRevenuePct": -63.3357990415044
+        },
+        {
+          "year": 1933,
+          "source": "federal1930",
+          "balanceRevenuePct": -15.075333677506396
+        }
+      ],
+      "prices": [
+        1932,
+        1933
+      ],
+      "candidate": true
+    },
+    {
+      "id": "FZ-117",
+      "name": "Artur de Sousa Costa",
+      "period": "24/07/1934–29/10/1945",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [
+        {
+          "year": 1935,
+          "source": "federal1930",
+          "balanceRevenuePct": -5.483844154866514
+        },
+        {
+          "year": 1936,
+          "source": "federal1930",
+          "balanceRevenuePct": -3.153370810684792
+        },
+        {
+          "year": 1937,
+          "source": "federal1930",
+          "balanceRevenuePct": -33.40044426006774
+        },
+        {
+          "year": 1938,
+          "source": "federal1930",
+          "balanceRevenuePct": -22.054576633635158
+        },
+        {
+          "year": 1939,
+          "source": "federal1930",
+          "balanceRevenuePct": -14.218765892479487
+        },
+        {
+          "year": 1940,
+          "source": "federal1930",
+          "balanceRevenuePct": -14.69545722851103
+        },
+        {
+          "year": 1941,
+          "source": "federal1930",
+          "balanceRevenuePct": -19.62848721998246
+        },
+        {
+          "year": 1942,
+          "source": "federal1930",
+          "balanceRevenuePct": -31.335724849645256
+        },
+        {
+          "year": 1943,
+          "source": "federal1930",
+          "balanceRevenuePct": -9.211740194197732
+        },
+        {
+          "year": 1944,
+          "source": "federal1930",
+          "balanceRevenuePct": -1.1466157709399916
+        }
+      ],
+      "prices": [
+        1935,
+        1936,
+        1937,
+        1938,
+        1939,
+        1940,
+        1941,
+        1942,
+        1943,
+        1944
+      ],
+      "candidate": true
+    },
+    {
+      "id": "FZ-118",
+      "name": "Orlando Bandeira Vilela",
+      "period": "14/06/1937–09/08/1937",
+      "condition": "I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-119",
+      "name": "Romero Estelita Cavalcanti Pessoa",
+      "period": "25/01/1939–18/03/1941",
+      "condition": "I",
+      "covered": true,
+      "monthly": [],
+      "annual": [
+        {
+          "year": 1940,
+          "source": "federal1930",
+          "balanceRevenuePct": -14.69545722851103
+        }
+      ],
+      "prices": [
+        1940
+      ],
+      "candidate": true
+    },
+    {
+      "id": "FZ-120",
+      "name": "Paulo de Lira Tavares",
+      "period": "23/06/1944–11/08/1944",
+      "condition": "I",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-121",
+      "name": "José Pires do Rio",
+      "period": "29/10/1945–01/02/1946",
+      "condition": "T",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-122",
+      "name": "Gastão Vidigal",
+      "period": "01/02/1946–15/10/1946",
+      "condition": "—",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-123",
+      "name": "Onaldo Brancante Machado",
+      "period": "15/10/1946–21/10/1946",
+      "condition": "I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-124",
+      "name": "Pedro Luís Correia e Castro",
+      "period": "21/10/1946–10/06/1949",
+      "condition": "—",
+      "covered": true,
+      "monthly": [],
+      "annual": [
+        {
+          "year": 1947,
+          "source": "federal1930",
+          "balanceRevenuePct": 3.3221964327638527
+        },
+        {
+          "year": 1948,
+          "source": "federal1930",
+          "balanceRevenuePct": 0.02154150632895252
+        }
+      ],
+      "prices": [],
+      "candidate": true
+    },
+    {
+      "id": "FZ-125",
+      "name": "Oscar Santa Maria Pereira",
+      "period": "17/01/1947–24/01/1947",
+      "condition": "I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-126",
+      "name": "José Vieira Machado",
+      "period": "15/09/1947–21/11/1947",
+      "condition": "I",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-127",
+      "name": "Ovídio de Abreu",
+      "period": "27/09/1948–05/11/1948",
+      "condition": "I",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-128",
+      "name": "Manuel Guilherme da Silveira Filho",
+      "period": "10/06/1949–31/01/1951",
+      "condition": "—",
+      "covered": true,
+      "monthly": [],
+      "annual": [
+        {
+          "year": 1950,
+          "source": "federal1930",
+          "balanceRevenuePct": -22.18093384313792
+        }
+      ],
+      "prices": [],
+      "candidate": true
+    },
+    {
+      "id": "FZ-129",
+      "name": "Horácio Lafer",
+      "period": "01/02/1951–15/06/1953",
+      "condition": "—",
+      "covered": true,
+      "monthly": [],
+      "annual": [
+        {
+          "year": 1952,
+          "source": "federal1930",
+          "balanceRevenuePct": 7.413472711699293
+        }
+      ],
+      "prices": [],
+      "candidate": true
+    },
+    {
+      "id": "FZ-130",
+      "name": "Alberto Andrade de Queirós",
+      "period": "27/08/1952–01/10/1952",
+      "condition": "I",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-131",
+      "name": "Osvaldo Aranha",
+      "period": "16/06/1953–24/08/1954",
+      "condition": "—",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-132",
+      "name": "Eugênio Gudin",
+      "period": "25/08/1954–12/04/1955",
+      "condition": "—",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-133",
+      "name": "Otávio Gouveia de Bulhões",
+      "period": "20/09/1954–08/11/1954",
+      "condition": "I",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-134",
+      "name": "José Maria Whitaker",
+      "period": "13/04/1955–10/10/1955",
+      "condition": "—",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-135",
+      "name": "Mário Leopoldo Pereira da Câmara",
+      "period": "11/10/1955–31/01/1956",
+      "condition": "—",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-136",
+      "name": "José Maria Alkmin",
+      "period": "01/02/1956–24/06/1958",
+      "condition": "—",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-137",
+      "name": "Sebastião Paes de Almeida",
+      "period": "19/09/1956–26/10/1956",
+      "condition": "I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-138",
+      "name": "João de Oliveira Castro Viana Jr.",
+      "period": "15/08/1957–09/10/1957",
+      "condition": "I",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-139",
+      "name": "Lucas Lopes",
+      "period": "25/06/1958–03/06/1959",
+      "condition": "—",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-140",
+      "name": "Sebastião Paes de Almeida",
+      "period": "1958–31/01/1961",
+      "condition": "—",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-141",
+      "name": "Maurício Chagas Bicalho",
+      "period": "19/09/1959–15/06/1960",
+      "condition": "I",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-142",
+      "name": "Antônio Carlos Barcellos",
+      "period": "19/09/1960–29/11/1960",
+      "condition": "I",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-143",
+      "name": "Clemente Mariani",
+      "period": "01/02/1961–07/09/1961",
+      "condition": "—",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-144",
+      "name": "Hamilton Prisco Paraíso",
+      "period": "08/05/1961–18/08/1961",
+      "condition": "I",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-145",
+      "name": "Walther Moreira Salles",
+      "period": "08/09/1961–1962",
+      "condition": "—",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-146",
+      "name": "Tancredo Neves",
+      "period": "23/03/1962–09/05/1962",
+      "condition": "I",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-147",
+      "name": "Henrique D. Ribeiro Barbosa",
+      "period": "22/06/1962–03/08/1962",
+      "condition": "I",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-148",
+      "name": "Francisco Brochado da Rocha",
+      "period": "13/07/1962–29/07/1962",
+      "condition": "—",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-149",
+      "name": "Miguel Calmon du Pin e Almeida Sobrinho",
+      "period": "1962–22/01/1963",
+      "condition": "—",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-150",
+      "name": "San Tiago Dantas",
+      "period": "23/01/1963–20/06/1963",
+      "condition": "—",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-151",
+      "name": "Antônio Balbino",
+      "period": "11/03/1963–26/03/1963",
+      "condition": "I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-152",
+      "name": "Carvalho Pinto",
+      "period": "21/06/1963–19/12/1963",
+      "condition": "—",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-153",
+      "name": "Hélio Bicudo",
+      "period": "19/09/1963–04/10/1963",
+      "condition": "I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-154",
+      "name": "Ney Neves Galvão",
+      "period": "20/12/1963–03/04/1964",
+      "condition": "—",
+      "covered": true,
+      "monthly": [
+        {
+          "period": "1964-01",
+          "source": "fgv65",
+          "overlapping": []
+        },
+        {
+          "period": "1964-02",
+          "source": "fgv65",
+          "overlapping": []
+        },
+        {
+          "period": "1964-03",
+          "source": "fgv65",
+          "overlapping": [
+            "FZ-155"
+          ]
+        }
+      ],
+      "annual": [],
+      "prices": [],
+      "candidate": true
+    },
+    {
+      "id": "FZ-155",
+      "name": "Waldyr Ramos Borges",
+      "period": "16/03/1964–20/03/1964",
+      "condition": "I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-156",
+      "name": "Otávio Gouveia de Bulhões",
+      "period": "04/04/1964–16/03/1967",
+      "condition": "—",
+      "covered": true,
+      "monthly": [
+        {
+          "period": "1964-05",
+          "source": "fgv65",
+          "overlapping": []
+        },
+        {
+          "period": "1964-06",
+          "source": "fgv65",
+          "overlapping": []
+        },
+        {
+          "period": "1964-07",
+          "source": "fgv65",
+          "overlapping": []
+        },
+        {
+          "period": "1964-08",
+          "source": "fgv65",
+          "overlapping": []
+        },
+        {
+          "period": "1964-09",
+          "source": "fgv65",
+          "overlapping": [
+            "FZ-157"
+          ]
+        },
+        {
+          "period": "1964-10",
+          "source": "fgv65",
+          "overlapping": []
+        },
+        {
+          "period": "1964-11",
+          "source": "fgv65",
+          "overlapping": []
+        },
+        {
+          "period": "1964-12",
+          "source": "fgv65",
+          "overlapping": []
+        },
+        {
+          "period": "1965-01",
+          "source": "fgv65",
+          "overlapping": []
+        },
+        {
+          "period": "1965-02",
+          "source": "fgv65",
+          "overlapping": []
+        },
+        {
+          "period": "1965-03",
+          "source": "fgv65",
+          "overlapping": []
+        },
+        {
+          "period": "1965-04",
+          "source": "fgv65",
+          "overlapping": []
+        },
+        {
+          "period": "1966-01",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-158"
+          ]
+        },
+        {
+          "period": "1966-02",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-158"
+          ]
+        },
+        {
+          "period": "1966-03",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-158"
+          ]
+        },
+        {
+          "period": "1966-04",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-158"
+          ]
+        },
+        {
+          "period": "1966-05",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-158"
+          ]
+        },
+        {
+          "period": "1966-06",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-158"
+          ]
+        },
+        {
+          "period": "1966-07",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-158"
+          ]
+        },
+        {
+          "period": "1966-08",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-158"
+          ]
+        },
+        {
+          "period": "1966-09",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-158"
+          ]
+        },
+        {
+          "period": "1966-10",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-158"
+          ]
+        },
+        {
+          "period": "1966-11",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-158"
+          ]
+        },
+        {
+          "period": "1966-12",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-158"
+          ]
+        },
+        {
+          "period": "1967-01",
+          "source": "fgv67",
+          "overlapping": []
+        },
+        {
+          "period": "1967-02",
+          "source": "fgv67",
+          "overlapping": []
+        }
+      ],
+      "annual": [
+        {
+          "year": 1966,
+          "source": "federal1966",
+          "balanceRevenuePct": -2.19743632428833
+        }
+      ],
+      "prices": [],
+      "candidate": true
+    },
+    {
+      "id": "FZ-157",
+      "name": "Roberto Campos",
+      "period": "04/09/1964–15/09/1964",
+      "condition": "I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-158",
+      "name": "Eduardo Lopes Rodrigues",
+      "period": "23/09/1965–04/12/1966",
+      "condition": "I",
+      "covered": true,
+      "monthly": [
+        {
+          "period": "1966-01",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-156"
+          ]
+        },
+        {
+          "period": "1966-02",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-156"
+          ]
+        },
+        {
+          "period": "1966-03",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-156"
+          ]
+        },
+        {
+          "period": "1966-04",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-156"
+          ]
+        },
+        {
+          "period": "1966-05",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-156"
+          ]
+        },
+        {
+          "period": "1966-06",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-156"
+          ]
+        },
+        {
+          "period": "1966-07",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-156"
+          ]
+        },
+        {
+          "period": "1966-08",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-156"
+          ]
+        },
+        {
+          "period": "1966-09",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-156"
+          ]
+        },
+        {
+          "period": "1966-10",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-156"
+          ]
+        },
+        {
+          "period": "1966-11",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-156"
+          ]
+        }
+      ],
+      "annual": [],
+      "prices": [],
+      "candidate": true
+    },
+    {
+      "id": "FZ-159",
+      "name": "Delfim Netto",
+      "period": "17/03/1967–15/03/1974",
+      "condition": "—",
+      "covered": true,
+      "monthly": [
+        {
+          "period": "1967-04",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-160"
+          ]
+        },
+        {
+          "period": "1967-05",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-160"
+          ]
+        },
+        {
+          "period": "1967-06",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-160"
+          ]
+        }
+      ],
+      "annual": [
+        {
+          "year": 1968,
+          "source": "federal1966",
+          "balanceRevenuePct": 2.0617681995587986
+        },
+        {
+          "year": 1969,
+          "source": "federal1966",
+          "balanceRevenuePct": 5.2428368217841905
+        },
+        {
+          "year": 1970,
+          "source": "federal1966",
+          "balanceRevenuePct": 5.714285714285714
+        },
+        {
+          "year": 1971,
+          "source": "federal1966",
+          "balanceRevenuePct": 3.3601951796539997
+        },
+        {
+          "year": 1972,
+          "source": "federal1966",
+          "balanceRevenuePct": 3.099949264332826
+        },
+        {
+          "year": 1973,
+          "source": "federal1966",
+          "balanceRevenuePct": 3.7154345104881843
+        },
+        {
+          "year": 1973,
+          "source": "federal1973",
+          "balanceRevenuePct": 0.5671077504725844
+        }
+      ],
+      "prices": [],
+      "candidate": true
+    },
+    {
+      "id": "FZ-160",
+      "name": "Fernando Ribeiro do Val",
+      "period": "24/04/1967–06/04/1969",
+      "condition": "I",
+      "covered": true,
+      "monthly": [
+        {
+          "period": "1967-05",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-159"
+          ]
+        },
+        {
+          "period": "1967-06",
+          "source": "fgv67",
+          "overlapping": [
+            "FZ-159"
+          ]
+        }
+      ],
+      "annual": [
+        {
+          "year": 1968,
+          "source": "federal1966",
+          "balanceRevenuePct": 2.0617681995587986
+        }
+      ],
+      "prices": [],
+      "candidate": true
+    },
+    {
+      "id": "FZ-161",
+      "name": "José Flávio Pécora",
+      "period": "períodos em 1969–1974",
+      "condition": "I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-162",
+      "name": "Mário Henrique Simonsen",
+      "period": "16/03/1974–15/03/1979",
+      "condition": "—",
+      "covered": true,
+      "monthly": [],
+      "annual": [
+        {
+          "year": 1975,
+          "source": "federal1966",
+          "balanceRevenuePct": -3.2289170999393586
+        },
+        {
+          "year": 1976,
+          "source": "federal1966",
+          "balanceRevenuePct": 2.4313693639338174
+        },
+        {
+          "year": 1977,
+          "source": "federal1966",
+          "balanceRevenuePct": 2.0340056610122526
+        },
+        {
+          "year": 1975,
+          "source": "federal1973",
+          "balanceRevenuePct": 0
+        },
+        {
+          "year": 1976,
+          "source": "federal1973",
+          "balanceRevenuePct": 0.2406738868832595
+        },
+        {
+          "year": 1977,
+          "source": "federal1973",
+          "balanceRevenuePct": 0.45286125977768393
+        },
+        {
+          "year": 1978,
+          "source": "federal1973",
+          "balanceRevenuePct": 1.403207331042376
+        }
+      ],
+      "prices": [],
+      "candidate": true
+    },
+    {
+      "id": "FZ-163",
+      "name": "Karlos Rischbieter",
+      "period": "16/03/1979–17/01/1980",
+      "condition": "—",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-164",
+      "name": "Márcio Fortes",
+      "period": "1979–1980",
+      "condition": "I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-165",
+      "name": "Ernane Galvêas",
+      "period": "18/01/1980–14/03/1985",
+      "condition": "—",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-166",
+      "name": "Eduardo Pereira de Carvalho",
+      "period": "1980–1981",
+      "condition": "I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-167",
+      "name": "Carlos Viacava",
+      "period": "1981–1983",
+      "condition": "I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-168",
+      "name": "Francisco Dornelles",
+      "period": "15/03/1985–26/08/1985",
+      "condition": "—",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-169",
+      "name": "Dilson Funaro",
+      "period": "26/08/1985–29/04/1987",
+      "condition": "—",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-170",
+      "name": "Luiz Carlos Bresser-Pereira",
+      "period": "29/04/1987–21/12/1987",
+      "condition": "—",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-171",
+      "name": "Maílson da Nóbrega",
+      "period": "1987/1988–15/03/1990",
+      "condition": "—",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-172",
+      "name": "Zélia Cardoso de Mello",
+      "period": "15/03/1990–10/05/1991",
+      "condition": "EFP",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-173",
+      "name": "Marcílio Marques Moreira",
+      "period": "10/05/1991–02/10/1992",
+      "condition": "EFP",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-174",
+      "name": "Gustavo Krause",
+      "period": "02/10/1992–1992/93",
+      "condition": "F",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-175",
+      "name": "Paulo Roberto Haddad",
+      "period": "1992/93–01/03/1993",
+      "condition": "F",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-176",
+      "name": "Eliseu Resende",
+      "period": "01/03/1993–maio/1993",
+      "condition": "F",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-177",
+      "name": "Fernando Henrique Cardoso",
+      "period": "maio/1993–março/1994",
+      "condition": "F",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-178",
+      "name": "Rubens Ricupero",
+      "period": "março/1994–setembro/1994",
+      "condition": "F",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-179",
+      "name": "Ciro Gomes",
+      "period": "setembro/1994–01/01/1995",
+      "condition": "F",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-180",
+      "name": "Pedro Sampaio Malan",
+      "period": "01/01/1995–01/01/2003",
+      "condition": "F",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-181",
+      "name": "Antonio Palocci Filho",
+      "period": "01/01/2003–27/03/2006",
+      "condition": "F",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-182",
+      "name": "Guido Mantega",
+      "period": "27/03/2006–03/01/2007",
+      "condition": "F",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-183",
+      "name": "Bernard Appy",
+      "period": "03/01/2007–14/01/2007",
+      "condition": "F/I",
+      "covered": false,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-184",
+      "name": "Guido Mantega",
+      "period": "14/01/2007–01/01/2015",
+      "condition": "F",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-185",
+      "name": "Joaquim Vieira Ferreira Levy",
+      "period": "01/01/2015–18/12/2015",
+      "condition": "F",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-186",
+      "name": "Nelson Henrique Barbosa Filho",
+      "period": "18/12/2015–12/05/2016",
+      "condition": "F",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-187",
+      "name": "Henrique de Campos Meirelles",
+      "period": "12/05/2016–10/04/2018",
+      "condition": "F",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-188",
+      "name": "Eduardo Refinetti Guardia",
+      "period": "10/04/2018–01/01/2019",
+      "condition": "F",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-189",
+      "name": "Paulo Roberto Nunes Guedes",
+      "period": "01/01/2019–01/01/2023",
+      "condition": "E",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-190",
+      "name": "Fernando Haddad",
+      "period": "01/01/2023–19/03/2026",
+      "condition": "F",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    },
+    {
+      "id": "FZ-191",
+      "name": "Dario Carnevalli Durigan",
+      "period": "20/03/2026–em exercício",
+      "condition": "F",
+      "covered": true,
+      "monthly": [],
+      "annual": [],
+      "prices": [],
+      "candidate": false
+    }
+  ],
+  "docs": [
+    {
+      "source": "bn",
+      "state": "localizado; não adquirido",
+      "next": "download por volume, SHA-256, páginas e transcrição dupla"
+    },
+    {
+      "source": "crl",
+      "state": "localizado; não adquirido",
+      "next": "identificar relatórios da Fazenda e anexos individuais"
+    },
+    {
+      "source": "ipea",
+      "state": "download falhou; sem bytes",
+      "next": "recuperar PDF e tabelas 1970–1981; licença não comercial com atribuição"
+    },
+    {
+      "source": "camara",
+      "state": "metadados; não adquirido",
+      "next": "verificar balancetes provinciais de 1825 e separar abrangência"
+    }
+  ],
+  "notes": [
+    "Não há novas gestões promovidas à cobertura principal. Candidatos provisórios não equivalem a evidência verificada visualmente.",
+    "Fluxos de caixa mensais obtidos por diferenças de acumulados do mesmo exercício; sem rateio. Não combinar com execução orçamentária nem entre edições sem revisão metodológica.",
+    "Índice Onody: base 1929 impressa como 100, mas o nível reportado é 1094; preservar números e não deflacionar moeda com esta série antes de reconciliação.",
+    "Não unir séries fiscais distintas mesmo quando sobrepostas. Divergências de saldo são registradas, não corrigidas silenciosamente.",
+    "Interinidades: sobreposições sinalizadas apenas onde datas completas existem; nenhuma data histórica nova confirmada nesta rodada."
+  ]
+}
