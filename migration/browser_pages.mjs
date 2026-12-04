@@ -47,7 +47,7 @@ try{
  await page.locator("#print-integrated").click();assert.equal(await page.evaluate(()=>window.__printed),true);
  await page.locator("#clear-report").click();await count("#report-entries .entry",0);
  console.log("PASS: orçamento por órgão, CSV, relatório integrado e acionamento de impressão");
- await page.goto(new URL("/#historico",base).href,{waitUntil:"domcontentloaded"});
+ await page.goto(new URL("/?migration-smoke=legacy#historico",base).href,{waitUntil:"domcontentloaded"});
  await page.waitForFunction(()=>location.pathname==="/legado/monitor/"&&location.hash==="#historico",null,{timeout:15000});
  await wait("#notice","Consultas encerradas");
  await page.locator("#indicator").selectOption("dbgg");await page.waitForFunction(()=>document.querySelectorAll("#table tr").length>2);
