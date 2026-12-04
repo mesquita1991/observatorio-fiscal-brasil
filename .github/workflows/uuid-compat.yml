@@ -1,4 +1,4 @@
-name: Verificar atualização segura UUID
+name: Verificar atualizacoes seguras de dependencias
 on:
   push:
     branches: ['migration/legacy-verified-20261204']
@@ -14,9 +14,9 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
-      - name: Try compatible override without publishing or modifying Git
+      - name: Try patched glob without changing Git or production
         run: |
-          npm pkg set overrides.exceljs.uuid=11.1.1
+          npm pkg set overrides.exceljs.uuid=11.1.1 overrides.glob=14.0.7
           npm install --package-lock-only --ignore-scripts
           npm ci --ignore-scripts
           npm audit --omit=dev --audit-level=moderate
@@ -34,5 +34,22 @@ jobs:
           assert.equal(restored.getWorksheet('Countries').getCell('C2').value,1234.5);
           assert.equal(restored.getWorksheet('Countries').getCell('B2').note,'Official data fixture');
           console.log('PASS: XLSX roundtrip including note');
+          JS
+          node --input-type=commonjs <<'JS'
+          const assert=require('node:assert/strict');
+          const fs=require('node:fs'), os=require('node:os'), path=require('node:path');
+          const archiver=require('archiver'), rimraf=require('rimraf');
+          const root=fs.mkdtempSync(path.join(os.tmpdir(),'fiscal-compat-'));
+          fs.writeFileSync(path.join(root,'fixture.txt'),'fixture');
+          const out=fs.createWriteStream(path.join(root,'test.zip'));
+          const zip=archiver('zip');
+          zip.on('error',e=>{throw e});
+          zip.pipe(out);
+          zip.glob('*.txt',{cwd:root});
+          zip.finalize();
+          out.on('close',()=>{
+            assert.ok(out.bytesWritten>0);
+            rimraf(root,e=>{if(e)throw e;assert.equal(fs.existsSync(root),false);console.log('PASS: archiver glob and rimraf callback compatibility');});
+          });
           JS
           git diff -- package.json package-lock.json
