@@ -1,8 +1,8 @@
 name: Validar recuperação do legado sem publicar
 on:
   push:
-    branches: ['migration/vercel-retirement-20261204']
-    paths: ['migration/**','.github/workflows/validate-legacy-recovery.yml']
+    branches: ['migration/vercel-retirement-20261204','migration/legacy-verified-20261204']
+    paths: ['migration/**','functions/**','lib/**','package*.json','.github/workflows/validate-legacy-recovery.yml']
 permissions:
   contents: read
 concurrency:
@@ -34,3 +34,9 @@ jobs:
               assert hashlib.sha1(raw).hexdigest()==uid, name
               print(name,'verified',hashlib.sha256(raw).hexdigest())
           PY
+
+      - name: Testar contrato legado e snapshots
+        if: github.ref_name == 'migration/legacy-verified-20261204'
+        run: |
+          npm ci --ignore-scripts
+          npm run test:legacy
