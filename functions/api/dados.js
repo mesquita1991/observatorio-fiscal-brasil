@@ -23,7 +23,7 @@ export async function onRequestGet({request,env}) {
    if(r.http===200 && s.indicator===query.id && s.code===code && s.unit===unit &&
       s.rows.every(x=>Number.isFinite(x.value)&&(annual?/^\d{4}$/.test(x.period)&&/^[A-Z]{3}$/.test(x.country):/^\d{4}-\d{2}-\d{2}$/.test(x.period))) &&
       s.rows.length>=body.rows.length && lastPeriod(s.rows)>=lastPeriod(body.rows)){
-    body={...s,org:s.source,period,kind:s.classification,coverage:s.scope,sourceUpdatedAt:s.collected_at,
+    body={...s,org:s.source,period,kind:s.classification,coverage:s.scope,collectedAt:s.collected_at,
      sourceMode:"snapshot",fresh:false,liveStatus:"error",upstreamError:body.upstreamError,
      historicalFallbackVersion:body.version,snapshotSha256:s.sha256,
      version:createHash("sha256").update(JSON.stringify(s.rows)).digest("hex"),
