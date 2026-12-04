@@ -27,4 +27,27 @@ try {
 await test("historical source integrity",async()=>{let m=JSON.parse(readFileSync(new URL("../migration/legacy-source/recovery-manifest.json",import.meta.url)));let verified=m.attempts.filter(x=>x.status==="verified");assert.equal(verified.length,27);for(let x of verified){let b=readFileSync(new URL("../migration/legacy-source/"+x.deployment+"/"+x.path,import.meta.url));assert.equal(createHash("sha1").update(b).digest("hex"),x.uid);assert.equal(createHash("sha256").update(b).digest("hex"),x.sha256);assert.equal(b.length,x.bytes)}});
 await test("dossier exact bytes and local monitor link",async()=>{let a=readFileSync(new URL("../public/legado/dossie-2026/index.html",import.meta.url));let b=readFileSync(new URL("../migration/legacy-source/dpl_ETJHe74sBPSr2UdpWfmrdCTBz7g2/src/index.html",import.meta.url));assert.deepEqual(a,b);let html=readFileSync(new URL("../public/legado/monitor/index.html",import.meta.url),"utf8");assert.ok(html.includes("/legado/dossie-2026/"));assert.ok(!html.includes("vercel.app"));});
 await test("local history import verifies hashes and does not replace prior versions",async()=>{let rows=[{period:"2026",value:1}];let v={status:"ok",rows,version:createHash("sha256").update(JSON.stringify(rows)).digest("hex"),retrievedAt:"2026-12-01T00:00:00Z",url:"https://example.invalid/"};let m=await mergeHistory({dbgg:[v]},{dbgg:[v]});assert.equal(m.dbgg.length,1);await assert.rejects(()=>mergeHistory({}, {dbgg:[{...v,rows:[{value:2}]}]}));await assert.rejects(()=>mergeHistory({}, {dbgg:[{...v,url:"javascript:alert(1)"}]}));});
+
+await test("versioned fallback preserves newest official observations and legacy row hash",async()=>{
+ const manifest=JSON.parse(readFileSync(new URL("../public/data/manifest.json",import.meta.url)));
+ const env={ASSETS:{async fetch(req){const path=new URL(req.url).pathname;return new Response(readFileSync(new URL("../public"+path,import.meta.url)));}}};
+ const old=globalThis.fetch;globalThis.fetch=async()=>{throw Error("synthetic outage")};
+ try{
+  for(const id of ["dbgg","juros","selic","imf","imfgdp"]){
+   const n=await call("id="+id,env), v=manifest.indicators[id], s=JSON.parse(readFileSync(new URL("../public/data/"+v.latest,import.meta.url)));
+   assert.equal(n.http,200);assert.equal(n.body.sourceMode,"snapshot");assert.equal(n.body.fresh,false);
+   assert.equal(n.body.snapshotSha256,v.sha256);assert.equal(n.body.version,createHash("sha256").update(JSON.stringify(s.rows)).digest("hex"));assert.deepEqual(n.body.rows,s.rows);
+   assert.equal(n.body.liveStatus,"error");assert.ok(n.body.historicalFallbackVersion);
+  }
+  assert.equal((await call("id=dbgg&live=1",env)).body.status,"error");
+  assert.equal((await call("id=portal",env)).body.status,"blocked");
+  assert.equal((await call("id=tesouro",env)).body.status,"error");
+  assert.equal((await call("id=bad",env)).http,400);
+  const unavailable={ASSETS:{async fetch(){return new Response("",{status:404});}}};
+  assert.equal((await call("id=dbgg",unavailable)).body.snapshotSha256,undefined);
+  const corrupt={ASSETS:{async fetch(req){const r=await env.ASSETS.fetch(req);const x=await r.json();if(x.indicator==="dbgg")x.code="wrong";return Response.json(x);}}};
+  assert.equal((await call("id=dbgg",corrupt)).body.snapshotSha256,undefined);
+ }finally{globalThis.fetch=old;}
+});
+
 console.log(cases.length+" grupos de testes aprovados (fixtures; sem rede)");
