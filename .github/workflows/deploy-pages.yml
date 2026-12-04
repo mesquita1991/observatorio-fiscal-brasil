@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['public/**','functions/**','lib/**','package*.json','wrangler.toml','migration/smoke_pages.mjs','.github/workflows/deploy-pages.yml']
+    paths: ['public/**','functions/**','lib/**','package*.json','wrangler.toml','migration/smoke_pages.mjs','migration/browser_pages.mjs','.github/workflows/deploy-pages.yml']
   workflow_run:
     workflows: ['Coleta fiscal independente']
     types: [completed]
@@ -11,28 +11,28 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: fiscal-pages-preview
+  group: fiscal-pages-production
   cancel-in-progress: false
 jobs:
   deploy:
     if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || github.event.workflow_run.head_branch == 'main')
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           ref: main
           persist-credentials: false
-      - name: Confirmar credenciais de escopo Pages
+      - name: Confirm scoped credentials
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID || secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
-            echo "::error::Configure CLOUDFLARE_API_TOKEN e CLOUDFLARE_ACCOUNT_ID. Nenhum deploy realizado."
+            echo "::error::Cloudflare Pages CI credentials missing. No deployment."
             exit 1
           fi
-      - name: Validar fontes e regressões
+      - name: Validate exact revision and dependencies
         run: |
           python3 scripts/audit.py
           python3 scripts/test_ingest.py
@@ -40,9 +40,12 @@ jobs:
           python3 scripts/test_tesouro_dpf.py
           python3 migration/test_recover_vercel.py
           npm ci --ignore-scripts
+          npm audit --omit=dev --audit-level=moderate
           npm run test:legacy
           node --check migration/smoke_pages.mjs
-      - name: Publicar revisão atual de main
+          node --check migration/browser_pages.mjs
+          node --input-type=module -e 'import {writeFileSync,readFileSync} from "node:fs";import {createHash} from "node:crypto";import {execFileSync} from "node:child_process";writeFileSync("public/release.json",JSON.stringify({commit:execFileSync("git",["rev-parse","HEAD"],{encoding:"utf8"}).trim(),manifestSha256:createHash("sha256").update(readFileSync("public/data/manifest.json")).digest("hex")})+"\n")'
+      - name: Publish staging revision
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID || secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -50,5 +53,44 @@ jobs:
           sha="$(git rev-parse HEAD)"
           test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$sha"
           npx --yes wrangler@4.171.0 pages deploy public --project-name observatorio-fiscal-brasil-2026 --branch homologacao-legado --commit-hash "$sha"
-      - name: Verificar publicação por readback
-        run: node migration/smoke_pages.mjs https://homologacao-legado.observatorio-fiscal-brasil-2026.pages.dev
+      - name: Verify staging readback and release identity
+        run: |
+          node migration/smoke_pages.mjs https://homologacao-legado.observatorio-fiscal-brasil-2026.pages.dev
+          curl --fail --silent --show-error --retry 3 -H 'Cache-Control: no-cache' https://homologacao-legado.observatorio-fiscal-brasil-2026.pages.dev/release.json | cmp - public/release.json
+      - name: Install isolated browser verification
+        run: |
+          npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
+          npx --no-install playwright install --with-deps chromium
+      - name: Verify staging in browser
+        run: node migration/browser_pages.mjs https://homologacao-legado.observatorio-fiscal-brasil-2026.pages.dev
+      - name: Restore locked runtime dependencies
+        run: npm ci --ignore-scripts
+      - name: Promote tested revision to production
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID || secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          sha="$(git rev-parse HEAD)"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$sha"
+          npx --yes wrangler@4.171.0 pages deploy public --project-name observatorio-fiscal-brasil-2026 --branch main --commit-hash "$sha"
+      - name: Verify production readback
+        run: |
+          node migration/smoke_pages.mjs https://observatorio-fiscal-brasil-2026.pages.dev
+          curl --fail --silent --show-error --retry 3 -H 'Cache-Control: no-cache' https://observatorio-fiscal-brasil-2026.pages.dev/release.json | cmp - public/release.json
+      - name: Verify production browser
+        run: |
+          npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
+          node migration/browser_pages.mjs https://observatorio-fiscal-brasil-2026.pages.dev
+      - name: Record successful publication
+        env:
+          COLLECTOR_CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+        run: |
+          {
+            echo "## Verified Pages production"
+            echo "Commit: $(git rev-parse HEAD)"
+            echo "Event: $GITHUB_EVENT_NAME"
+            echo "Collector conclusion: ${COLLECTOR_CONCLUSION:-not-a-collector-run}"
+            echo "Verified at: $(date -u +%FT%TZ)"
+            echo "Manifest SHA-256: $(sha256sum public/data/manifest.json | cut -d' ' -f1)"
+            echo "HTTP and Chromium passed; no Vercel deletion performed."
+          } >> "$GITHUB_STEP_SUMMARY"
