@@ -1,0 +1,46 @@
+
+:root{color-scheme:light;--bg:#f3f4ef;--ink:#183238;--fg:#183238;--muted:#53666b;--accent:#08756b;--line:#d5dfdb;--paper:#fff;--card:#fff;--gold:#c28b3c;--navy:#153a40}
+*{box-sizing:border-box}
+html{scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--accent);text-underline-offset:.18em}
+a:hover{color:#07564f}
+:focus-visible{outline:3px solid var(--gold)!important;outline-offset:3px}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:1000;background:#fff;color:#173238;padding:10px 14px;border-radius:8px}
+.skip-link:focus{top:10px}
+.unified-sitebar{position:sticky;top:0;z-index:100;background:var(--navy);color:#fff;min-height:58px;padding:8px max(18px,calc((100vw - 1150px)/2));display:flex;align-items:center;justify-content:space-between;gap:16px;box-shadow:0 2px 8px #0b27251a}
+.unified-brand{color:#fff;text-decoration:none;font-weight:750;letter-spacing:.01em}
+.unified-nav{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.unified-nav a{color:#e6f3ee;text-decoration:none;font-weight:650;padding:8px 12px;border-radius:999px}
+.unified-nav a:hover,.unified-nav a[aria-current=page]{background:#ffffff20;color:#fff}
+body>nav:not(.unified-nav){position:sticky;top:58px;z-index:40;flex-wrap:wrap;overflow:visible;white-space:normal;gap:8px 18px;background:#fff;padding-top:10px;padding-bottom:10px}
+body>nav:not(.unified-nav) a{white-space:normal}
+header:not(.unified-sitebar):not(.portal-hero){background:var(--navy);color:#fff}
+main{max-width:1150px;margin-inline:auto}
+.card,.portal-card{border-color:var(--line)!important;border-radius:14px!important;box-shadow:0 4px 16px #1732380a}
+button,input,select,textarea{border-radius:9px!important}
+button{transition:background-color .16s ease,border-color .16s ease,transform .16s ease}
+button:hover,.portal-action:hover{transform:translateY(-1px)}
+.portal-page{min-height:100vh;display:flex;flex-direction:column}
+.portal-hero{background:linear-gradient(122deg,#153a40 0%,#1b5553 100%);color:#fff;padding:clamp(42px,7vw,88px) 24px}
+.portal-hero-inner{max-width:1050px;margin:auto}
+.eyebrow,.portal-kicker{font-size:.78rem;letter-spacing:.11em;text-transform:uppercase;font-weight:750;color:#d6e8d9;margin:0 0 12px}
+.portal-hero h1{font-size:clamp(2.3rem,6vw,4.3rem);line-height:1.04;letter-spacing:-.045em;max-width:850px;margin:0 0 14px}
+.portal-hero p:last-child{font-size:1.12rem;color:#e2efeb;margin:0}
+.portal-main{width:min(1050px,100%);padding:34px 24px 54px;flex:1}
+.portal-main h2{font-size:1.4rem;margin:0 0 18px}
+.portal-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.portal-card{padding:26px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;min-height:250px}
+.portal-card .portal-kicker{color:var(--accent);margin-bottom:6px}
+.portal-card h3{font-size:1.5rem;margin:0 0 8px}
+.portal-card p:not(.portal-kicker){color:var(--muted);margin:0 0 24px;max-width:40ch}
+.portal-action{align-self:flex-start;margin-top:auto;display:inline-flex;gap:10px;align-items:center;background:var(--accent);color:#fff!important;text-decoration:none;font-weight:700;border-radius:9px;padding:11px 16px;transition:transform .16s ease,background .16s ease}
+.portal-action:hover{background:#075d55}
+.portal-footer{border-top:1px solid var(--line);padding:18px 24px;text-align:center;color:var(--muted);font-size:.9rem}
+@media(max-width:700px){.unified-sitebar{align-items:flex-start;flex-direction:column;gap:4px;padding:10px 16px}.unified-brand{font-size:.95rem}.unified-nav{width:100%;gap:2px}.unified-nav a{padding:7px 9px;font-size:.9rem}body>nav:not(.unified-nav){top:100px;gap:6px 12px;padding-inline:16px}.portal-hero{padding:42px 20px}.portal-main{padding:26px 18px 40px}.portal-grid{grid-template-columns:1fr}.portal-card{min-height:210px;padding:22px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+@media print{.unified-sitebar,.skip-link{display:none!important}.portal-hero{background:#fff!important;color:#000!important}}
+
+body{margin:0}
+nav.unified-nav{position:static;background:transparent;border:0;padding:0;overflow:visible;box-shadow:none;z-index:auto}
+

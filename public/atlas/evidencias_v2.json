@@ -1,0 +1,1000 @@
+{
+  "eixos": [
+    {
+      "id": "identidade",
+      "nome": "Identidade",
+      "definicao": "Grafia, nome completo, variantes documentadas e resolução conservadora."
+    },
+    {
+      "id": "formacao",
+      "nome": "Formação",
+      "definicao": "Escolaridade, profissão e títulos educacionais."
+    },
+    {
+      "id": "trajetoria",
+      "nome": "Trajetória",
+      "definicao": "Cargos e experiências profissionais documentados."
+    },
+    {
+      "id": "temporalidade",
+      "nome": "Temporalidade",
+      "definicao": "Intervalos, titularidade, substituições e reassunções."
+    },
+    {
+      "id": "autoridade",
+      "nome": "Autoridade institucional",
+      "definicao": "Competências legais da pasta; não é atribuição de resultado pessoal."
+    },
+    {
+      "id": "tributacao",
+      "nome": "Tributação",
+      "definicao": "Atos tributários com participação explicitada."
+    },
+    {
+      "id": "fiscal",
+      "nome": "Administração fiscal",
+      "definicao": "Atos de arrecadação, orçamento e despesa."
+    },
+    {
+      "id": "divida",
+      "nome": "Endividamento",
+      "definicao": "Atos e instrumentos de gestão da dívida."
+    },
+    {
+      "id": "moeda",
+      "nome": "Regime monetário",
+      "definicao": "Atos referentes à moeda, crédito e instituições monetárias."
+    },
+    {
+      "id": "externo",
+      "nome": "Setor externo",
+      "definicao": "Atos de comércio e financiamento internacionais."
+    },
+    {
+      "id": "patrimonio",
+      "nome": "Administração patrimonial",
+      "definicao": "Atos de gestão de ativos e patrimônio."
+    },
+    {
+      "id": "reformas",
+      "nome": "Reformas administrativas",
+      "definicao": "Reorganização de órgãos e competências."
+    },
+    {
+      "id": "legislacao",
+      "nome": "Legislação econômica",
+      "definicao": "Atos normativos, autoria e função explicitadas."
+    },
+    {
+      "id": "contexto_nacional",
+      "nome": "Contexto nacional",
+      "definicao": "Contexto documental, sem associação de indicadores nacionais ao ministro."
+    },
+    {
+      "id": "contexto_internacional",
+      "nome": "Contexto internacional",
+      "definicao": "Eventos externos com contexto documentado."
+    },
+    {
+      "id": "proveniencia",
+      "nome": "Proveniência",
+      "definicao": "Referência, localizador e estado de cada afirmação."
+    }
+  ],
+  "fontes": {
+    "AN9": {
+      "titulo": "Arquivo Nacional — Caderno MAPA 9",
+      "url": "https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf",
+      "estado": "texto indexado consultado; visualização direta em manutenção; nomes normalizados"
+    },
+    "PNAD25": {
+      "titulo": "IBGE — PNAD Contínua, retrospectiva 2012–2025",
+      "url": "https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Principais_destaques_PNAD_continua/2012_2025/PNAD_continua_retrospectiva_2012_2025.pdf",
+      "estado": "gráficos das pp. 4–5 conferidos visualmente na edição local"
+    },
+    "SCN": {
+      "titulo": "IBGE — Sistema de Contas Nacionais",
+      "url": "https://www.ibge.gov.br/estatisticas/economicas/industria/9052-sistema-de-contas-nacionais-brasil.html",
+      "estado": "metadados consultados"
+    },
+    "AN_TESOURO": {
+      "titulo": "Arquivo Nacional — Tribunal do Tesouro Público Nacional",
+      "url": "https://mapa.arquivonacional.gov.br/index.php/assuntos/15-dicionario/65-dicionario-da-administracao-publica-brasileira-do-periodo-imperial/350-tribunal-do-tesouro-publico-nacional",
+      "estado": "texto indexado consultado"
+    },
+    "IPCA13": {
+      "titulo": "IBGE — Indicadores INPC-IPCA, abril de 2013",
+      "url": "https://www.ibge.gov.br/biblioteca/visualizacao/periodicos/236/inpc_ipca_2013_abr.pdf",
+      "estado": "tabela textual indexada consultada; acesso à imagem indisponível"
+    },
+    "BIO191": {
+      "titulo": "Ministério da Fazenda — biografia institucional de Dario Carnevalli Durigan",
+      "url": "https://www.gov.br/fazenda/pt-br/composicao/ministro/dario-carnevalli-durigan",
+      "estado": "texto institucional consultado"
+    },
+    "BCB_FISCAL26": {
+      "titulo": "BCB — Estatísticas Fiscais, nota de 30/01/2026",
+      "url": "https://liftchallenge.bcb.gov.br/content/estatisticas/hist_estatisticasfiscais/202601_Texto_de_estatisticas_fiscais.pdf",
+      "estado": "texto e página 3 consultados; DBGG também no texto da página seguinte"
+    }
+  },
+  "arquivo_nacional": [
+    {
+      "pagina": 195,
+      "ids": [
+        "FZ-002"
+      ],
+      "nome": "Martim Francisco Ribeiro de Andrada",
+      "periodo": "04/07/1822–17/07/1823",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 195,
+      "ids": [
+        "FZ-003"
+      ],
+      "nome": "Manuel Jacinto Nogueira da Gama",
+      "periodo": "17/07/1823–10/11/1823",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 195,
+      "ids": [
+        "FZ-004"
+      ],
+      "nome": "Sebastião Luís Tinoco da Silva",
+      "periodo": "10/11/1823–13/11/1823",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 195,
+      "ids": [
+        "FZ-005"
+      ],
+      "nome": "Mariano José Pereira da Fonseca",
+      "periodo": "13/11/1823–21/11/1825",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 195,
+      "ids": [
+        "FZ-006"
+      ],
+      "nome": "Felisberto Caldeira Brant Pontes de Oliveira Horta (marquês de Barbacena)",
+      "periodo": "21/11/1825–20/01/1826",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 195,
+      "ids": [
+        "FZ-007"
+      ],
+      "nome": "Antônio Luís Pereira da Cunha",
+      "periodo": "20/01/1826–21/01/1826",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 195,
+      "ids": [
+        "FZ-008"
+      ],
+      "nome": "Manuel Jacinto Nogueira da Gama",
+      "periodo": "21/01/1826–16/01/1827",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 195,
+      "ids": [
+        "FZ-009"
+      ],
+      "nome": "João Severiano Maciel da Costa",
+      "periodo": "16/01/1827–20/11/1827",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 195,
+      "ids": [
+        "FZ-010"
+      ],
+      "nome": "Miguel Calmon du Pin de Almeida (marquês de Abrantes)",
+      "periodo": "20/11/1827–16/06/1828",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 195,
+      "ids": [
+        "FZ-011"
+      ],
+      "nome": "José Clemente Pereira",
+      "periodo": "16/06/1828–18/06/1828",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 195,
+      "ids": [
+        "FZ-012"
+      ],
+      "nome": "José Bernardino Batista Pereira de Almeida Sodré",
+      "periodo": "18/06/1828–25/09/1828",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 195,
+      "ids": [
+        "FZ-013"
+      ],
+      "nome": "Miguel Calmon du Pin de Almeida (marquês de Abrantes)",
+      "periodo": "25/09/1828–04/12/1829",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 195,
+      "ids": [
+        "FZ-014"
+      ],
+      "nome": "Felisberto Caldeira Brant Pontes de Oliveira Horta (marquês de Barbacena)",
+      "periodo": "04/12/1829–02/10/1830",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 195,
+      "ids": [
+        "FZ-015"
+      ],
+      "nome": "José Antônio Lisboa",
+      "periodo": "02/10/1830–03/11/1830",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 195,
+      "ids": [
+        "FZ-016"
+      ],
+      "nome": "Antônio Francisco de Paula Holanda Cavalcanti de Albuquerque (visconde de Albuquerque)",
+      "periodo": "03/11/1830–05/04/1831",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 195,
+      "ids": [
+        "FZ-017"
+      ],
+      "nome": "Manuel Jacinto Nogueira da Gama",
+      "periodo": "05/04/1831–07/04/1831",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 195,
+      "ids": [
+        "FZ-018"
+      ],
+      "nome": "José Inácio Borges",
+      "periodo": "07/04/1831–16/07/1831",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 195,
+      "ids": [
+        "FZ-019"
+      ],
+      "nome": "Bernardo Pereira de Vasconcelos",
+      "periodo": "16/07/1831–10/05/1832",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 195,
+      "ids": [
+        "FZ-020"
+      ],
+      "nome": "Joaquim José Rodrigues Torres (visconde de Itaboraí)",
+      "periodo": "10/05/1832–03/08/1832",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 195,
+      "ids": [
+        "FZ-021"
+      ],
+      "nome": "Antônio Francisco de Paula Holanda Cavalcanti de Albuquerque (visconde de Albuquerque)",
+      "periodo": "03/08/1832–13/09/1832",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 195,
+      "ids": [
+        "FZ-022"
+      ],
+      "nome": "Nicolau Pereira de Campos Vergueiro",
+      "periodo": "13/09/1832–14/12/1832",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-023"
+      ],
+      "nome": "Cândido José de Araújo Viana",
+      "periodo": "14/12/1832–02/07/1834",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-024"
+      ],
+      "nome": "Antônio Pinto Chichorro da Gama",
+      "periodo": "02/07/1834–07/10/1834",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-025"
+      ],
+      "nome": "Manuel do Nascimento de Castro e Silva",
+      "periodo": "07/10/1834–16/05/1837",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-026"
+      ],
+      "nome": "Manuel Alves Branco",
+      "periodo": "16/05/1837–19/09/1837",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-027"
+      ],
+      "nome": "Miguel Calmon du Pin de Almeida (marquês de Abrantes)",
+      "periodo": "19/09/1837–16/04/1839",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-028"
+      ],
+      "nome": "Cândido Batista de Oliveira",
+      "periodo": "16/04/1839–01/09/1839",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-029"
+      ],
+      "nome": "Manuel Alves Branco",
+      "periodo": "01/09/1839–18/05/1840",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-030"
+      ],
+      "nome": "José Antônio da Silva Maia",
+      "periodo": "18/05/1840–24/07/1840",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-031"
+      ],
+      "nome": "Martim Francisco Ribeiro de Andrada",
+      "periodo": "24/07/1840–23/03/1841",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-032"
+      ],
+      "nome": "Miguel Calmon du Pin de Almeida (marquês de Abrantes)",
+      "periodo": "23/03/1841–20/01/1843",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-033"
+      ],
+      "nome": "Joaquim Francisco Viana",
+      "periodo": "20/01/1843–02/02/1844",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-034"
+      ],
+      "nome": "Manuel Alves Branco",
+      "periodo": "02/02/1844–02/05/1846",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-035"
+      ],
+      "nome": "Antônio Francisco de Paula Holanda Cavalcanti de Albuquerque (visconde de Albuquerque)",
+      "periodo": "02/05/1846–17/05/1847",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-036"
+      ],
+      "nome": "José Joaquim Fernandes Torres",
+      "periodo": "17/05/1847–22/05/1847",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-037",
+        "FZ-039"
+      ],
+      "nome": "Manuel Alves Branco",
+      "periodo": "22/05/1847–08/03/1848",
+      "vinculo": "intervalo_abrangente"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-040"
+      ],
+      "nome": "Antônio Paulino Limpo de Abreu",
+      "periodo": "08/03/1848–14/05/1848",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-041"
+      ],
+      "nome": "José Pedro Dias de Carvalho",
+      "periodo": "14/05/1848–31/05/1848",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-042"
+      ],
+      "nome": "Francisco de Paula Sousa e Melo",
+      "periodo": "31/05/1848–18/08/1848",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-043"
+      ],
+      "nome": "Bernardo de Sousa Franco",
+      "periodo": "18/08/1848–29/09/1848",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-044"
+      ],
+      "nome": "Pedro de Araújo Lima",
+      "periodo": "29/09/1848–06/10/1848",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-045",
+        "FZ-047"
+      ],
+      "nome": "Joaquim José Rodrigues Torres (visconde de Itaboraí)",
+      "periodo": "06/10/1848–12/02/1853",
+      "vinculo": "conflito_identidade"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-048"
+      ],
+      "nome": "Manuel Felizardo de Sousa e Melo",
+      "periodo": "12/02/1853–06/09/1853",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-049"
+      ],
+      "nome": "Honório Hermeto Carneiro Leão",
+      "periodo": "06/09/1853–12/01/1855",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-050"
+      ],
+      "nome": "Antônio Paulino Limpo de Abreu",
+      "periodo": "12/01/1855–27/01/1855",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-051"
+      ],
+      "nome": "Honório Hermeto Carneiro Leão",
+      "periodo": "27/01/1855–23/08/1856",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-052"
+      ],
+      "nome": "João Maurício Wanderley",
+      "periodo": "23/08/1856–04/05/1857",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-053"
+      ],
+      "nome": "Bernardo de Sousa Franco",
+      "periodo": "04/05/1857–12/12/1858",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-054"
+      ],
+      "nome": "Francisco Sales Torres Homem (visconde de Inhomirim)",
+      "periodo": "12/12/1858–10/08/1859",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 196,
+      "ids": [
+        "FZ-055"
+      ],
+      "nome": "Ângelo Muniz da Silva Ferraz",
+      "periodo": "10/08/1859–02/03/1861",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-056"
+      ],
+      "nome": "José Maria da Silva Paranhos",
+      "periodo": "02/03/1861–24/05/1862",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-057"
+      ],
+      "nome": "José Pedro Dias de Carvalho",
+      "periodo": "24/05/1862–30/05/1862",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-058"
+      ],
+      "nome": "Antônio Francisco de Paula Holanda Cavalcanti de Albuquerque (visconde de Albuquerque)",
+      "periodo": "30/05/1862–08/04/1863",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-059"
+      ],
+      "nome": "Miguel Calmon du Pin de Almeida (marquês de Abrantes)",
+      "periodo": "08/04/1863–15/01/1864",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-060"
+      ],
+      "nome": "José Pedro Dias de Carvalho",
+      "periodo": "15/01/1864–31/08/1864",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-061"
+      ],
+      "nome": "Carlos Carneiro de Campos",
+      "periodo": "31/08/1864–12/05/1865",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-062"
+      ],
+      "nome": "José Pedro Dias de Carvalho",
+      "periodo": "12/05/1865–04/03/1866",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-063"
+      ],
+      "nome": "Francisco de Paula da Silveira Lobo",
+      "periodo": "04/03/1866–07/03/1866",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-064"
+      ],
+      "nome": "João da Silva Carrão",
+      "periodo": "07/03/1866–03/08/1866",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-065"
+      ],
+      "nome": "Zacarias de Góis e Vasconcelos",
+      "periodo": "03/08/1866–16/07/1868",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-066"
+      ],
+      "nome": "Joaquim José Rodrigues Torres (visconde de Itaboraí)",
+      "periodo": "16/07/1868–29/08/1870",
+      "vinculo": "conflito_identidade"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-067"
+      ],
+      "nome": "Francisco Sales Torres Homem (visconde de Inhomirim)",
+      "periodo": "29/08/1870–07/03/1871",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-068"
+      ],
+      "nome": "José Maria da Silva Paranhos",
+      "periodo": "07/03/1871–25/06/1875",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-069"
+      ],
+      "nome": "João Maurício Wanderley",
+      "periodo": "25/06/1875–05/02/1878",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-070"
+      ],
+      "nome": "João Lins Vieira Cansanção de Sinimbu",
+      "periodo": "05/02/1878–13/02/1878",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-071"
+      ],
+      "nome": "Gaspar da Silveira Martins",
+      "periodo": "13/02/1878–08/02/1879",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-072"
+      ],
+      "nome": "Afonso Celso de Assis Figueiredo",
+      "periodo": "08/02/1879–28/03/1880",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-073"
+      ],
+      "nome": "José Antônio Saraiva",
+      "periodo": "28/03/1880–20/01/1882",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-074"
+      ],
+      "nome": "Martinho Álvares da Silva Campos",
+      "periodo": "20/01/1882–03/07/1882",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-075"
+      ],
+      "nome": "João Lustosa da Cunha Paranaguá",
+      "periodo": "03/07/1882–24/05/1883",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-076"
+      ],
+      "nome": "Lafaiete Rodrigues Pereira",
+      "periodo": "24/05/1883–06/06/1884",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-077"
+      ],
+      "nome": "Manuel Pinto de Sousa Dantas",
+      "periodo": "06/06/1884–06/05/1885",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-078"
+      ],
+      "nome": "José Antônio Saraiva",
+      "periodo": "06/05/1885–20/08/1885",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-079"
+      ],
+      "nome": "Francisco Belisário Soares de Sousa",
+      "periodo": "20/08/1885–10/03/1888",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-080"
+      ],
+      "nome": "João Alfredo Correia de Oliveira",
+      "periodo": "10/03/1888–07/06/1889",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-081",
+        "FZ-083"
+      ],
+      "nome": "Afonso Celso de Assis Figueiredo",
+      "periodo": "07/06/1889–15/11/1889",
+      "vinculo": "intervalo_abrangente"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-084"
+      ],
+      "nome": "Rui Barbosa",
+      "periodo": "15/11/1889–21/01/1891",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-085"
+      ],
+      "nome": "Tristão Alencar de Araripe",
+      "periodo": "22/01/1891–04/07/1891",
+      "vinculo": "mesma_linha_documental"
+    },
+    {
+      "pagina": 197,
+      "ids": [
+        "FZ-086"
+      ],
+      "nome": "Henrique Pereira de Lucena",
+      "periodo": "04/07/1891–23/11/1891",
+      "vinculo": "mesma_linha_documental"
+    }
+  ],
+  "series_novas": [
+    {
+      "id": "pnad_desocupacao",
+      "nome": "PNAD Contínua — taxa de desocupação anual",
+      "unidade": "%",
+      "nota": "Edição retrospectiva 2012–2025. Pessoas de 14 anos ou mais; denominador: força de trabalho. Estimativas da pesquisa, não censo. Não concatena PME.",
+      "fonte": "PNAD25",
+      "local": "p. 4, gráfico nacional",
+      "inicio": 2012,
+      "valores": [
+        7.4,
+        7.3,
+        7,
+        8.9,
+        11.6,
+        12.6,
+        12.1,
+        11.8,
+        13.7,
+        14,
+        9.6,
+        7.7,
+        6.6,
+        5.6
+      ]
+    },
+    {
+      "id": "pnad_ocupacao",
+      "nome": "PNAD Contínua — nível da ocupação anual",
+      "unidade": "%",
+      "nota": "Edição retrospectiva 2012–2025. Denominador: população em idade de trabalhar. Estimativas da pesquisa.",
+      "fonte": "PNAD25",
+      "local": "p. 5, gráfico nacional",
+      "inicio": 2012,
+      "valores": [
+        58.1,
+        58.3,
+        58.1,
+        57.4,
+        55.7,
+        55.3,
+        55.6,
+        56.2,
+        50.8,
+        52,
+        55.9,
+        57.6,
+        58.6,
+        59.1
+      ]
+    },
+    {
+      "id": "ipca_historico",
+      "nome": "IPCA anual histórico — 1980–1994",
+      "unidade": "%",
+      "nota": "Acumulado de janeiro a dezembro. 1994 integral é distinto de julho–dezembro da série original; não unir automaticamente. Edição abril/2013.",
+      "fonte": "IPCA13",
+      "local": "Tabela Série histórica dos acumulados no ano, p. 18 impressa",
+      "inicio": 1980,
+      "valores": [
+        99.25,
+        95.62,
+        104.79,
+        164.01,
+        215.26,
+        242.23,
+        79.66,
+        363.41,
+        980.21,
+        1972.91,
+        1620.97,
+        472.7,
+        1119.1,
+        2477.15,
+        916.46
+      ]
+    },
+    {
+      "id": "dbgg_snapshot",
+      "nome": "Dívida bruta do governo geral — dezembro de 2025",
+      "unidade": "% do PIB",
+      "nota": "Estoque em dezembro de 2025; edição de 30/01/2026. Ponto documental isolado, não série histórica completa.",
+      "fonte": "BCB_FISCAL26",
+      "local": "Seção 2, DBGG",
+      "inicio": 2025,
+      "valores": [
+        78.7
+      ],
+      "estoque": true
+    },
+    {
+      "id": "dlsp_snapshot",
+      "nome": "Dívida líquida do setor público — dezembro de 2025",
+      "unidade": "% do PIB",
+      "nota": "Estoque em dezembro de 2025; edição de 30/01/2026. Ponto documental isolado, não série histórica completa.",
+      "fonte": "BCB_FISCAL26",
+      "local": "Seção 2, DLSP, p. 3",
+      "inicio": 2025,
+      "valores": [
+        65.3
+      ],
+      "estoque": true
+    }
+  ],
+  "agenda_aquisicao": [
+    {
+      "nome": "Dívida bruta — SGS 13762",
+      "fonte": "https://dadosabertos.bcb.gov.br/",
+      "estado": "Ponto de dezembro/2025 incorporado; API indisponível na edição local; histórico pendente"
+    },
+    {
+      "nome": "Reservas internacionais — SGS 13621",
+      "fonte": "https://dadosabertos.bcb.gov.br/dataset/13621-reservas-internacionais---conceito-caixa---total---diaria",
+      "estado": "Metadados consultados; valores pendentes"
+    },
+    {
+      "nome": "Selic e câmbio — SGS",
+      "fonte": "https://www.bcb.gov.br/estatisticas",
+      "estado": "Valores pendentes"
+    },
+    {
+      "nome": "Resultado primário e nominal",
+      "fonte": "https://www.tesourotransparente.gov.br/",
+      "estado": "Valores pendentes; separar conceitos STN/BCB"
+    },
+    {
+      "nome": "PIB histórico 1947 em diante e FBCF",
+      "fonte": "https://www.ibge.gov.br/estatisticas/economicas/industria/9052-sistema-de-contas-nacionais-brasil.html",
+      "estado": "Tabelas históricas identificadas; extração pendente"
+    },
+    {
+      "nome": "Atos de posse e exoneração",
+      "fonte": "https://www.in.gov.br/",
+      "estado": "Pesquisa individual pendente"
+    },
+    {
+      "nome": "Contas históricas e biografias",
+      "fonte": "https://bndigital.bn.gov.br/",
+      "estado": "Pesquisa individual pendente"
+    }
+  ],
+  "afirmacoes_adicionais": [
+    {
+      "ids": [
+        "FZ-191"
+      ],
+      "eixo": "formacao",
+      "valor": "Bacharelado em Direito pela USP; mestrado em Direito pela UnB.",
+      "fonte": "https://www.gov.br/fazenda/pt-br/composicao/ministro/dario-carnevalli-durigan",
+      "local": "Biografia institucional",
+      "estado": "documentado_em_fonte_oficial"
+    },
+    {
+      "ids": [
+        "FZ-191"
+      ],
+      "eixo": "trajetoria",
+      "valor": "Exerceu a Secretaria-Executiva da Fazenda e a presidência do Conselho de Administração do Banco do Brasil.",
+      "fonte": "https://www.gov.br/fazenda/pt-br/composicao/ministro/dario-carnevalli-durigan",
+      "local": "Biografia institucional",
+      "estado": "documentado_em_fonte_oficial"
+    }
+  ]
+}
