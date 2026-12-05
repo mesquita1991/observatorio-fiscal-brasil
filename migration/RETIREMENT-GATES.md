@@ -44,3 +44,16 @@ Nenhuma etapa deve marcar sucesso presumido. Se alguma fonte estiver indisponív
 - Gate 9: não iniciado. Não excluir nem pausar o projeto Vercel, seus deployments, aliases ou backups enquanto os gates abertos persistirem. A exclusão ainda requer confirmação do titular no momento da ação.
 
 Nenhuma URL antiga foi redirecionada. A indisponibilidade do controle do navegador impediu confirmar o arquivo exportado; uma futura sessão deve retomar o gate 7 no perfil que contém o localStorage legado.
+
+
+## Atualização de execução — 2026-12-05, horário local (UTC−3)
+
+Esta atualização substitui os estados anteriores dos gates 6–8 acima onde houver conflito.
+
+- **Gate 6 — dois ciclos diários aprovados:** em 04/12, o ciclo posterior ao merge completou coleta, auditoria, publicação Pages e readback. Em 05/12, a execução manual do workflow de coleta #15 (run `47524240449`) foi aprovada; o commit de dados `bb9801ceb125871a31ce33c77d8e755ac098dcc0` acionou a publicação `47524316708`, também aprovada, incluindo staging, readback de identidade, Chromium, promoção para produção e readback/browser de produção. São dois dias consecutivos; falta o ciclo completo de 06/12.
+- **Gate 8 — redirect ativo pelo titular:** a configuração Vercel consultada contém a regra `cloudflare-cutover-307-20261205`, habilitada, status 307, que encaminha `^/(.*)$` para `https://observatorio-fiscal-brasil-2026.pages.dev/$1`. A navegação confirmou a raiz e `/api/dados?id=dbgg` chegando ao Pages com caminho e query preservados. A navegação à URL de um deployment Vercel também terminou no Pages; portanto, não é possível usá-la como rollback acessível enquanto essa regra estiver ativa. A configuração confirma o status 307, embora o navegador não tenha exposto o cabeçalho HTTP para uma medição independente.
+- **Rollback:** há uma versão vazia de regras em staging (`32909657-f2a0-42f5-b056-1aa7e11ac51a`), ainda não promovida. Ela removeria o redirect e não é, por si, uma rota de rollback testada; não promovê-la. A regra 307 segue ativa e o deployment Vercel permanece preservado.
+- **Gate 7 continua aberto:** permanecem as seis versões de histórico local observadas em quatro indicadores. A exportação JSON não foi confirmada e a importação não foi testada. Não considerar backup feito nem retirar o ambiente que contém o localStorage legado.
+- **Auditoria de consumidores continua incompleta:** resultados vazios de busca não demonstram ausência de consumidores, e variáveis Vercel continuam sem leitura (403). Não declarar o Gate 8 concluído.
+- **Gate 9 bloqueado:** não excluir nem pausar o projeto, aliases, deployments, histórico local ou backups. A aposentadoria só poderá avançar após o terceiro ciclo diário, backup local validado, inventário de consumidores/chaves e teste de rollback real com retorno comprovado.
+
