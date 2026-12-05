@@ -2,7 +2,7 @@ name: Gate de homologacao e credenciais Pages
 on:
   push:
     branches: ['migration/legacy-verified-20261204']
-    paths: ['.github/workflows/retirement-gate.yml','package*.json','functions/**','lib/**','public/**','wrangler.toml','.gitattributes','migration/smoke_pages.mjs','migration/browser_pages.mjs','.github/workflows/deploy-pages.yml']
+    paths: ['.github/workflows/retirement-gate.yml','package*.json','functions/**','lib/**','public/**','wrangler.toml','.gitattributes','migration/smoke_pages.mjs','migration/browser_pages.mjs','migration/test_legacy_contract.mjs','migration/test_recover_vercel.py','.github/workflows/deploy-pages.yml']
   workflow_dispatch:
 permissions:
   contents: read
