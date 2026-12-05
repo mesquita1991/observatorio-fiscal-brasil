@@ -1,0 +1,18 @@
+name: Homologação fiscal
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: python3 scripts/test_ingest.py
+      - run: python3 scripts/test_catalog.py
+      - run: python3 scripts/test_cgu_open.py
+      - run: python3 scripts/audit.py
+      - run: python3 scripts/build_catalog.py --out /tmp/catalog.sqlite --report /tmp/audit.json
+      - run: cat /tmp/audit.json
