@@ -18,6 +18,13 @@ const count=async (sel,n)=>page.waitForFunction(([s,n])=>document.querySelectorA
 const download=async sel=>{const [d]=await Promise.all([page.waitForEvent("download"),page.locator(sel).click()]);const p=await d.path();assert.ok(p);return {name:d.suggestedFilename(),text:readFileSync(p,"utf8")};};
 try{
  await page.goto(base.href,{waitUntil:"domcontentloaded"});
+ await count(".portal-card",2);
+ await page.locator('.portal-action[href="/atlas/"]').click();
+ await page.waitForURL("**/atlas/");
+ await page.locator("#q").fill("Rui Barbosa");
+ await page.waitForFunction(()=>document.body.innerText.includes("1 registro(s) encontrado(s)"));
+ await page.locator('.unified-nav a[href="/observatorio/"]').click();
+ await page.waitForURL("**/observatorio/");
  await count("#cards article",9);
  const db=local(manifest.indicators.dbgg.latest);
  await count("#table tbody tr",db.rows.length);await count("#chart svg",1);
@@ -47,7 +54,7 @@ try{
  await page.locator("#print-integrated").click();assert.equal(await page.evaluate(()=>window.__printed),true);
  await page.locator("#clear-report").click();await count("#report-entries .entry",0);
  console.log("PASS: orçamento por órgão, CSV, relatório integrado e acionamento de impressão");
- await page.goto(new URL("/?migration-smoke=legacy#historico",base).href,{waitUntil:"domcontentloaded"});
+ await page.goto(new URL("/legado/monitor/#historico",base).href,{waitUntil:"domcontentloaded"});
  await page.waitForFunction(()=>location.pathname==="/legado/monitor/"&&location.hash==="#historico",null,{timeout:15000});
  await wait("#notice","Consultas encerradas");
  await page.locator("#indicator").selectOption("dbgg");await page.waitForFunction(()=>document.querySelectorAll("#table tr").length>2);
@@ -61,8 +68,13 @@ try{
  await page.locator("#diff").click();assert.ok((await page.locator("#difference").textContent()).length);
  console.log("PASS: fragmento legado, API, exportação, importação válida, rejeição de corrupção e comparação");
  await page.goto(new URL("/legado/dossie-2026/",base).href,{waitUntil:"domcontentloaded"});assert.ok((await page.locator("body").innerText()).length>1000);
- await page.setViewportSize({width:390,height:844});await page.goto(base.href,{waitUntil:"domcontentloaded"});await count("#cards article",9);
- assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true,"overflow horizontal mobile");
+ await page.setViewportSize({width:390,height:844});
+ await page.goto(base.href,{waitUntil:"domcontentloaded"});await count(".portal-card",2);
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true,"overflow horizontal mobile portal");
+ await page.goto(new URL("/atlas/",base).href,{waitUntil:"domcontentloaded"});
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true,"overflow horizontal mobile Atlas");
+ await page.goto(new URL("/observatorio/",base).href,{waitUntil:"domcontentloaded"});await count("#cards article",9);
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true,"overflow horizontal mobile Observatorio");
  assert.deepEqual(errors,[]);
  console.log("PASS: dossiê, viewport móvel, sem erros JavaScript não tratados");
 }finally{await browser.close();}
