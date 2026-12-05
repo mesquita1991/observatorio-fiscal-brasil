@@ -29,3 +29,18 @@ Nenhuma etapa deve marcar sucesso presumido. Se alguma fonte estiver indisponív
 - Chromium 47450379974 concluiu os cinco grupos interativos com sucesso na prévia existente, inclusive fragmento legado, importação válida, rejeição de corrupção, comparação, dossiê e viewport móvel. A etapa não certifica o bundle corrigido ainda não publicado.
 - Experimento 47450259082 aprovou glob 14.0.7 e uuid 11.1.1, mantendo ExcelJS 4.4.0: npm audit zero, regressão, XLSX, archiver e rimraf. Blobs idênticos ao diff gerado: package.json 514a6f7c62cb6ecc73589ab37091e7e981514737; package-lock.json ba738b50712f2204546027c9cc3ae33fd9b52eb6. CI 47450435475 aprovou regressão após incorporação.
 - Commit 6a5fda8 prepara pipeline main com estágio preview, verificação de manifesto e release.json, Chromium, comparação do SHA de main antes da promoção, produção e readback. O workflow permanece na branch candidata, não ativado em main. O merge continua subordinado ao gate de preview atualizado.
+
+
+## Atualização de execução — 2026-12-05 UTC
+
+- Gate 1: CI de regressão e segurança aprovado no commit candidato; PR #6 foi mesclado após os gates de preview.
+- Gates 2–3: preview Cloudflare atualizado aprovado por HTTP e Chromium. O workflow isolado validou a credencial do repositório e publicou no projeto Pages esperado; nenhum valor de segredo foi registrado.
+- Gate 4: PR #6 mesclado em `b687af474447e8bb4751095fefcce32489884dd5`.
+- Gate 5: publicação de produção do merge aprovada pelo workflow 47458129800, incluindo readback e Chromium. O projeto Pages existente foi mantido; deployments anteriores elegíveis a rollback foram vistos na Vercel.
+- Coleta manual de validação 47458548877 terminou com sucesso, auditou e versionou dados no commit `913c1a7d3d0b45ad8f976083723856fd24aa3ad3`. O gatilho `workflow_run` iniciou a publicação 47458647373, também concluída com sucesso; produção confirmou esse commit e o manifesto. Leitura pública atual: nove indicadores com status `ok`, 2.670 registros/snapshots no manifesto.
+- Gate 6: contar no máximo um ciclo diário em 04/12/2026 (UTC−3): coleta e publicação/readback posteriores ao merge foram aprovados. As demais execuções no mesmo dia não contam como dias adicionais. Faltam dois ciclos em datas consecutivas posteriores.
+- Gate 7: no domínio Vercel, foram observadas seis versões locais em quatro indicadores: IBGE população (1), Tesouro DPF (1), SIOP (2) e Portal da Transparência (2). Os outros cinco indicadores estavam sem versões locais. O botão de exportação foi acionado, mas o arquivo JSON não pôde ser confirmado nem importado; portanto este gate continua aberto e o histórico deve ser tratado como não respaldado.
+- Gate 8: buscas pública e no GitHub pelo hostname antigo não retornaram referências, mas isso não certifica ausência de consumidores. O projeto ainda lista hostnames Vercel; a leitura de variáveis de ambiente permaneceu sem autorização (403). Não foi instalado redirecionamento.
+- Gate 9: não iniciado. Não excluir nem pausar o projeto Vercel, seus deployments, aliases ou backups enquanto os gates abertos persistirem. A exclusão ainda requer confirmação do titular no momento da ação.
+
+Nenhuma URL antiga foi redirecionada. A indisponibilidade do controle do navegador impediu confirmar o arquivo exportado; uma futura sessão deve retomar o gate 7 no perfil que contém o localStorage legado.
