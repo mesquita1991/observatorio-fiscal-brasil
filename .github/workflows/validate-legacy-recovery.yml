@@ -1,0 +1,43 @@
+name: Validar recuperação do legado sem publicar
+on:
+  push:
+    branches: ['migration/vercel-retirement-20261204','migration/legacy-verified-20261204']
+    paths: ['migration/**','functions/**','lib/**','package*.json','.github/workflows/validate-legacy-recovery.yml']
+permissions:
+  contents: read
+concurrency:
+  group: legacy-recovery-validation
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Testar recuperador sem token e sem rede
+        run: python3 migration/test_recover_vercel.py
+      - name: Confirmar SHA-1 dos cinco arquivos preservados
+        run: |
+          python3 - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          p=Path('migration')
+          i=json.loads((p/'deployments-inventory.json').read_text())
+          assert len(i['deployments'])==6
+          assert sum(len(d['files']) for d in i['deployments'])==32
+          assert len({f['uid'] for d in i['deployments'] for f in d['files'] if f['path'].startswith('src/')})==12
+          expected={'package.json':'1169f57d64897adaf7ca17fc155510a88fcfd075','robots.txt':'65990256b6ebe0149d8edfcae37274b6af3e42ae','vercel.json':'29d42aa1596c04f465f1799c256ae97a056ee34f','vercel-legacy-15s.json':'fc1f04d5edf69686e6fa5bb3cf41c20cd18a7957','vercel-static-dossier.json':'365ff77bc92f5b3239e9c65927cd1db411505a36'}
+          for name,uid in expected.items():
+              raw=(p/'original-config'/name).read_bytes()
+              assert hashlib.sha1(raw).hexdigest()==uid, name
+              print(name,'verified',hashlib.sha256(raw).hexdigest())
+          PY
+
+      - name: Testar contrato legado e snapshots
+        if: github.ref_name == 'migration/legacy-verified-20261204'
+        run: |
+          npm ci --ignore-scripts
+          npm run test:legacy
+          if [ -f migration/smoke_pages.mjs ]; then node --check migration/smoke_pages.mjs; fi

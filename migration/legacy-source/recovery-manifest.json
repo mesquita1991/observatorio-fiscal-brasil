@@ -1,0 +1,325 @@
+{
+  "started_at": "2026-12-04T22:23:12.823462+00:00",
+  "project": "observatorio-fiscal-brasil-2026",
+  "attempts": [
+    {
+      "deployment": "dpl_CQnHivMLYtFBiDJhYRvJ4CKiDjx3",
+      "path": "src/api/dados.js",
+      "uid": "947ebd694ce976a84071a6a17ef28a6821c65606",
+      "attempted_at": "2026-12-04T22:23:12.823483+00:00",
+      "status": "verified",
+      "sha256": "2ceb569a136256c6a31f7ab4bfa00139f5aef6c1d9d4201dc513fe99b2c7586e",
+      "bytes": 1707,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_CQnHivMLYtFBiDJhYRvJ4CKiDjx3",
+      "path": "src/index.html",
+      "uid": "711e10ca57d0d46b863c80a568358ae3ece7f20d",
+      "attempted_at": "2026-12-04T22:23:13.471522+00:00",
+      "status": "verified",
+      "sha256": "03c04ab2453c88bbf670e3d0cd4951f3becb481e91f5288e05a387d1efe3e3ee",
+      "bytes": 14735,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_CQnHivMLYtFBiDJhYRvJ4CKiDjx3",
+      "path": "src/lib/legacy.js",
+      "uid": "e6dd815becb46bd3ca925b14c6f877fe8d7ec610",
+      "attempted_at": "2026-12-04T22:23:14.427412+00:00",
+      "status": "verified",
+      "sha256": "e9ccc63377d36df49a23777591b4ec60a7140ebecd3c36f8f22604d328efb115",
+      "bytes": 12526,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_CQnHivMLYtFBiDJhYRvJ4CKiDjx3",
+      "path": "src/lib/snapshots.json",
+      "uid": "9f95de45e98a6beda8807f3b58b7306513ddc93e",
+      "attempted_at": "2026-12-04T22:23:14.978945+00:00",
+      "status": "verified",
+      "sha256": "9297e1f1d094ccec37b3e61e92811bde4060a57fd6ec32781cf63b7df09325ef",
+      "bytes": 7894,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_CQnHivMLYtFBiDJhYRvJ4CKiDjx3",
+      "path": "src/package.json",
+      "uid": "1169f57d64897adaf7ca17fc155510a88fcfd075",
+      "attempted_at": "2026-12-04T22:23:15.579425+00:00",
+      "status": "verified",
+      "sha256": "4441596955a6619fc7b6ecda9a70facbd80e684f4647fb4b26a92bbe9ea5ea88",
+      "bytes": 105,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_CQnHivMLYtFBiDJhYRvJ4CKiDjx3",
+      "path": "src/robots.txt",
+      "uid": "65990256b6ebe0149d8edfcae37274b6af3e42ae",
+      "attempted_at": "2026-12-04T22:23:16.139678+00:00",
+      "status": "verified",
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95",
+      "bytes": 23,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_CQnHivMLYtFBiDJhYRvJ4CKiDjx3",
+      "path": "src/vercel.json",
+      "uid": "29d42aa1596c04f465f1799c256ae97a056ee34f",
+      "attempted_at": "2026-12-04T22:23:16.780902+00:00",
+      "status": "verified",
+      "sha256": "239966dc5595752e048744a8d4734410e56d4f3775585c1ec496e4e1734a7c1a",
+      "bytes": 228,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_CQnHivMLYtFBiDJhYRvJ4CKiDjx3",
+      "path": "out/api/dados",
+      "uid": "team_kSmWsvNDdb4aaJ4Eg9TidIkQ-9e5e5d01ed798c00f9f44fecff21e140f1",
+      "attempted_at": "2026-12-04T22:23:17.322518+00:00",
+      "status": "error",
+      "error": "HTTPError",
+      "http": 404
+    },
+    {
+      "deployment": "dpl_BVF3yuRHS4ETSibnJyyq4YYYUZoi",
+      "path": "src/api/dados.js",
+      "uid": "e6dd815becb46bd3ca925b14c6f877fe8d7ec610",
+      "attempted_at": "2026-12-04T22:23:17.979605+00:00",
+      "status": "verified",
+      "sha256": "e9ccc63377d36df49a23777591b4ec60a7140ebecd3c36f8f22604d328efb115",
+      "bytes": 12526,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_BVF3yuRHS4ETSibnJyyq4YYYUZoi",
+      "path": "src/index.html",
+      "uid": "711e10ca57d0d46b863c80a568358ae3ece7f20d",
+      "attempted_at": "2026-12-04T22:23:18.002699+00:00",
+      "status": "verified",
+      "sha256": "03c04ab2453c88bbf670e3d0cd4951f3becb481e91f5288e05a387d1efe3e3ee",
+      "bytes": 14735,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_BVF3yuRHS4ETSibnJyyq4YYYUZoi",
+      "path": "src/package.json",
+      "uid": "1169f57d64897adaf7ca17fc155510a88fcfd075",
+      "attempted_at": "2026-12-04T22:23:18.030336+00:00",
+      "status": "verified",
+      "sha256": "4441596955a6619fc7b6ecda9a70facbd80e684f4647fb4b26a92bbe9ea5ea88",
+      "bytes": 105,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_BVF3yuRHS4ETSibnJyyq4YYYUZoi",
+      "path": "src/robots.txt",
+      "uid": "65990256b6ebe0149d8edfcae37274b6af3e42ae",
+      "attempted_at": "2026-12-04T22:23:18.032247+00:00",
+      "status": "verified",
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95",
+      "bytes": 23,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_BVF3yuRHS4ETSibnJyyq4YYYUZoi",
+      "path": "src/vercel.json",
+      "uid": "29d42aa1596c04f465f1799c256ae97a056ee34f",
+      "attempted_at": "2026-12-04T22:23:18.034080+00:00",
+      "status": "verified",
+      "sha256": "239966dc5595752e048744a8d4734410e56d4f3775585c1ec496e4e1734a7c1a",
+      "bytes": 228,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_BVF3yuRHS4ETSibnJyyq4YYYUZoi",
+      "path": "out/api/dados",
+      "uid": "team_kSmWsvNDdb4aaJ4Eg9TidIkQ-9ba854268ec3565f27d173d34a9fc7851f",
+      "attempted_at": "2026-12-04T22:23:18.036484+00:00",
+      "status": "error",
+      "error": "HTTPError",
+      "http": 404
+    },
+    {
+      "deployment": "dpl_81UDZfTFUJoBK5zjiL5sYeiZuBmU",
+      "path": "src/api/dados.js",
+      "uid": "3d98c6768f18c579e12410c9facefc254358e479",
+      "attempted_at": "2026-12-04T22:23:18.562465+00:00",
+      "status": "verified",
+      "sha256": "7e31bd9437c4a988376d16b0ddb28e09b26a05e84b22ca20e34f52cafae3448d",
+      "bytes": 8023,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_81UDZfTFUJoBK5zjiL5sYeiZuBmU",
+      "path": "src/index.html",
+      "uid": "711e10ca57d0d46b863c80a568358ae3ece7f20d",
+      "attempted_at": "2026-12-04T22:23:19.175974+00:00",
+      "status": "verified",
+      "sha256": "03c04ab2453c88bbf670e3d0cd4951f3becb481e91f5288e05a387d1efe3e3ee",
+      "bytes": 14735,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_81UDZfTFUJoBK5zjiL5sYeiZuBmU",
+      "path": "src/robots.txt",
+      "uid": "65990256b6ebe0149d8edfcae37274b6af3e42ae",
+      "attempted_at": "2026-12-04T22:23:19.202762+00:00",
+      "status": "verified",
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95",
+      "bytes": 23,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_81UDZfTFUJoBK5zjiL5sYeiZuBmU",
+      "path": "src/vercel.json",
+      "uid": "fc1f04d5edf69686e6fa5bb3cf41c20cd18a7957",
+      "attempted_at": "2026-12-04T22:23:19.204662+00:00",
+      "status": "verified",
+      "sha256": "2182c452b47fa2502dc9a2249d3e989a4abbaa233707d073d8e009bf03166b1c",
+      "bytes": 228,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_81UDZfTFUJoBK5zjiL5sYeiZuBmU",
+      "path": "out/api/dados",
+      "uid": "team_kSmWsvNDdb4aaJ4Eg9TidIkQ-cae36a3362747fca42e414f4282d4ead43",
+      "attempted_at": "2026-12-04T22:23:19.740824+00:00",
+      "status": "error",
+      "error": "HTTPError",
+      "http": 404
+    },
+    {
+      "deployment": "dpl_DAMss9kuNNGaj9Gx3B7CgPXzUBxG",
+      "path": "src/api/dados.js",
+      "uid": "9209fb4d912317061841a5d71687666b2021d3f0",
+      "attempted_at": "2026-12-04T22:23:20.367915+00:00",
+      "status": "verified",
+      "sha256": "c0ced6dd5ffbb4b86c14fb4f9520613190e97c0c5404d59177c458c9b0ba2a4d",
+      "bytes": 6760,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_DAMss9kuNNGaj9Gx3B7CgPXzUBxG",
+      "path": "src/index.html",
+      "uid": "711e10ca57d0d46b863c80a568358ae3ece7f20d",
+      "attempted_at": "2026-12-04T22:23:20.964698+00:00",
+      "status": "verified",
+      "sha256": "03c04ab2453c88bbf670e3d0cd4951f3becb481e91f5288e05a387d1efe3e3ee",
+      "bytes": 14735,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_DAMss9kuNNGaj9Gx3B7CgPXzUBxG",
+      "path": "src/robots.txt",
+      "uid": "65990256b6ebe0149d8edfcae37274b6af3e42ae",
+      "attempted_at": "2026-12-04T22:23:20.991045+00:00",
+      "status": "verified",
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95",
+      "bytes": 23,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_DAMss9kuNNGaj9Gx3B7CgPXzUBxG",
+      "path": "src/vercel.json",
+      "uid": "fc1f04d5edf69686e6fa5bb3cf41c20cd18a7957",
+      "attempted_at": "2026-12-04T22:23:20.992908+00:00",
+      "status": "verified",
+      "sha256": "2182c452b47fa2502dc9a2249d3e989a4abbaa233707d073d8e009bf03166b1c",
+      "bytes": 228,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_DAMss9kuNNGaj9Gx3B7CgPXzUBxG",
+      "path": "out/api/dados",
+      "uid": "team_kSmWsvNDdb4aaJ4Eg9TidIkQ-71b9982159531829b9a939d1b1c0873626",
+      "attempted_at": "2026-12-04T22:23:20.994543+00:00",
+      "status": "error",
+      "error": "HTTPError",
+      "http": 404
+    },
+    {
+      "deployment": "dpl_GUwV9SbUqAhVFon7dyfbjEW4jZn1",
+      "path": "src/api/dados.js",
+      "uid": "9209fb4d912317061841a5d71687666b2021d3f0",
+      "attempted_at": "2026-12-04T22:23:21.534747+00:00",
+      "status": "verified",
+      "sha256": "c0ced6dd5ffbb4b86c14fb4f9520613190e97c0c5404d59177c458c9b0ba2a4d",
+      "bytes": 6760,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_GUwV9SbUqAhVFon7dyfbjEW4jZn1",
+      "path": "src/index.html",
+      "uid": "711e10ca57d0d46b863c80a568358ae3ece7f20d",
+      "attempted_at": "2026-12-04T22:23:21.538009+00:00",
+      "status": "verified",
+      "sha256": "03c04ab2453c88bbf670e3d0cd4951f3becb481e91f5288e05a387d1efe3e3ee",
+      "bytes": 14735,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_GUwV9SbUqAhVFon7dyfbjEW4jZn1",
+      "path": "src/robots.txt",
+      "uid": "65990256b6ebe0149d8edfcae37274b6af3e42ae",
+      "attempted_at": "2026-12-04T22:23:21.583066+00:00",
+      "status": "verified",
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95",
+      "bytes": 23,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_GUwV9SbUqAhVFon7dyfbjEW4jZn1",
+      "path": "src/vercel.json",
+      "uid": "fc1f04d5edf69686e6fa5bb3cf41c20cd18a7957",
+      "attempted_at": "2026-12-04T22:23:21.591054+00:00",
+      "status": "verified",
+      "sha256": "2182c452b47fa2502dc9a2249d3e989a4abbaa233707d073d8e009bf03166b1c",
+      "bytes": 228,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_GUwV9SbUqAhVFon7dyfbjEW4jZn1",
+      "path": "out/api/dados",
+      "uid": "team_kSmWsvNDdb4aaJ4Eg9TidIkQ-b98d7cb7fa4e6585704694570bed5b0a2f",
+      "attempted_at": "2026-12-04T22:23:21.600144+00:00",
+      "status": "error",
+      "error": "HTTPError",
+      "http": 404
+    },
+    {
+      "deployment": "dpl_ETJHe74sBPSr2UdpWfmrdCTBz7g2",
+      "path": "src/index.html",
+      "uid": "34d8e4e2b21f9ebc08e7b832bdd23d2ecf6c9597",
+      "attempted_at": "2026-12-04T22:23:22.145987+00:00",
+      "status": "verified",
+      "sha256": "c8c3734e285d516f7edea1f7c69d98d9b0e736db4332230199a58dc0da517728",
+      "bytes": 36847,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_ETJHe74sBPSr2UdpWfmrdCTBz7g2",
+      "path": "src/robots.txt",
+      "uid": "65990256b6ebe0149d8edfcae37274b6af3e42ae",
+      "attempted_at": "2026-12-04T22:23:22.738914+00:00",
+      "status": "verified",
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95",
+      "bytes": 23,
+      "kind": "source"
+    },
+    {
+      "deployment": "dpl_ETJHe74sBPSr2UdpWfmrdCTBz7g2",
+      "path": "src/vercel.json",
+      "uid": "365ff77bc92f5b3239e9c65927cd1db411505a36",
+      "attempted_at": "2026-12-04T22:23:22.740764+00:00",
+      "status": "verified",
+      "sha256": "5e8deb193c833d58e62e312ec6da38f2f674d625aecb40cc12ab39045a875bcd",
+      "bytes": 180,
+      "kind": "source"
+    }
+  ],
+  "source_complete": true,
+  "compiled_complete": false,
+  "compiled_retrieved": false,
+  "finished_at": "2026-12-04T22:23:23.962224+00:00"
+}
