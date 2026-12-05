@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['scripts/ingest.py', 'scripts/test_ingest.py', 'scripts/build_catalog.py', 'scripts/test_catalog.py', '.github/workflows/ingest.yml']
+    paths: ['scripts/ingest.py', 'scripts/test_ingest.py', 'scripts/build_catalog.py', 'scripts/test_catalog.py', 'scripts/budget.py', 'scripts/test_budget.py', 'scripts/audit.py', 'scripts/cgu_open.py', 'scripts/test_cgu_open.py', '.github/workflows/ingest.yml']
 permissions:
   contents: write
 concurrency:
@@ -21,6 +21,8 @@ jobs:
         run: |
           python3 scripts/test_ingest.py
           python3 scripts/test_catalog.py
+          python3 scripts/test_cgu_open.py
+          python3 scripts/audit.py
       - name: Coletar fontes oficiais
         id: collect
         env:
@@ -33,6 +35,8 @@ jobs:
           exit 0
       - name: Auditar e construir catálogo
         run: python3 scripts/build_catalog.py
+      - name: Auditar integridade antes de publicar
+        run: python3 scripts/audit.py
       - name: Limite conservador de armazenamento
         run: |
           bytes=$(du -sb public/data | cut -f1)

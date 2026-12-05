@@ -1,0 +1,28 @@
+name: Validar ingestao sem publicar
+on:
+  pull_request:
+    paths:
+      - 'scripts/**'
+      - '.github/workflows/validate-ingest.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Testes unitarios
+        run: python3 scripts/test_ingest.py
+      - name: Auditoria somente leitura
+        run: python3 scripts/audit.py
+      - name: Consulta SGS real sem gravar dados
+        run: |
+          PYTHONPATH=scripts python3 - <<'PY'
+          import ingest
+          for key in ('dbgg','juros'):
+              series = ingest.SOURCES[key]()
+              digest = ingest.validate(key, series)
+              print(key, len(series['rows']), series['rows'][0]['period'], series['rows'][-1]['period'], digest)
+          PY

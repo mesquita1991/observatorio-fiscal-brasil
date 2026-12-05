@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "project": "observatorio-fiscal-brasil-2026",
+  "project_id": "prj_OrA4KReKFcExNOcPNxNosAH1ykfQ",
+  "team_id": "team_kSmWsvNDdb4aaJ4Eg9TidIkQ",
+  "deployments": [
+    {
+      "id": "dpl_CQnHivMLYtFBiDJhYRvJ4CKiDjx3",
+      "files": [
+        {
+          "path": "src/api/dados.js",
+          "uid": "947ebd694ce976a84071a6a17ef28a6821c65606"
+        },
+        {
+          "path": "src/index.html",
+          "uid": "711e10ca57d0d46b863c80a568358ae3ece7f20d"
+        },
+        {
+          "path": "src/lib/legacy.js",
+          "uid": "e6dd815becb46bd3ca925b14c6f877fe8d7ec610"
+        },
+        {
+          "path": "src/lib/snapshots.json",
+          "uid": "9f95de45e98a6beda8807f3b58b7306513ddc93e"
+        },
+        {
+          "path": "src/package.json",
+          "uid": "1169f57d64897adaf7ca17fc155510a88fcfd075"
+        },
+        {
+          "path": "src/robots.txt",
+          "uid": "65990256b6ebe0149d8edfcae37274b6af3e42ae"
+        },
+        {
+          "path": "src/vercel.json",
+          "uid": "29d42aa1596c04f465f1799c256ae97a056ee34f"
+        },
+        {
+          "path": "out/api/dados",
+          "uid": "team_kSmWsvNDdb4aaJ4Eg9TidIkQ-9e5e5d01ed798c00f9f44fecff21e140f1",
+          "type": "lambda"
+        }
+      ],
+      "context": {
+        "totalFiles": 8,
+        "returnedFiles": 8,
+        "truncated": false
+      }
+    },
+    {
+      "id": "dpl_BVF3yuRHS4ETSibnJyyq4YYYUZoi",
+      "files": [
+        {
+          "path": "src/api/dados.js",
+          "uid": "e6dd815becb46bd3ca925b14c6f877fe8d7ec610"
+        },
+        {
+          "path": "src/index.html",
+          "uid": "711e10ca57d0d46b863c80a568358ae3ece7f20d"
+        },
+        {
+          "path": "src/package.json",
+          "uid": "1169f57d64897adaf7ca17fc155510a88fcfd075"
+        },
+        {
+          "path": "src/robots.txt",
+          "uid": "65990256b6ebe0149d8edfcae37274b6af3e42ae"
+        },
+        {
+          "path": "src/vercel.json",
+          "uid": "29d42aa1596c04f465f1799c256ae97a056ee34f"
+        },
+        {
+          "path": "out/api/dados",
+          "uid": "team_kSmWsvNDdb4aaJ4Eg9TidIkQ-9ba854268ec3565f27d173d34a9fc7851f",
+          "type": "lambda"
+        }
+      ],
+      "context": {
+        "totalFiles": 6,
+        "returnedFiles": 6,
+        "truncated": false
+      }
+    },
+    {
+      "id": "dpl_81UDZfTFUJoBK5zjiL5sYeiZuBmU",
+      "files": [
+        {
+          "path": "src/api/dados.js",
+          "uid": "3d98c6768f18c579e12410c9facefc254358e479"
+        },
+        {
+          "path": "src/index.html",
+          "uid": "711e10ca57d0d46b863c80a568358ae3ece7f20d"
+        },
+        {
+          "path": "src/robots.txt",
+          "uid": "65990256b6ebe0149d8edfcae37274b6af3e42ae"
+        },
+        {
+          "path": "src/vercel.json",
+          "uid": "fc1f04d5edf69686e6fa5bb3cf41c20cd18a7957"
+        },
+        {
+          "path": "out/api/dados",
+          "uid": "team_kSmWsvNDdb4aaJ4Eg9TidIkQ-cae36a3362747fca42e414f4282d4ead43",
+          "type": "lambda"
+        }
+      ],
+      "context": {
+        "totalFiles": 5,
+        "returnedFiles": 5,
+        "truncated": false
+      }
+    },
+    {
+      "id": "dpl_DAMss9kuNNGaj9Gx3B7CgPXzUBxG",
+      "files": [
+        {
+          "path": "src/api/dados.js",
+          "uid": "9209fb4d912317061841a5d71687666b2021d3f0"
+        },
+        {
+          "path": "src/index.html",
+          "uid": "711e10ca57d0d46b863c80a568358ae3ece7f20d"
+        },
+        {
+          "path": "src/robots.txt",
+          "uid": "65990256b6ebe0149d8edfcae37274b6af3e42ae"
+        },
+        {
+          "path": "src/vercel.json",
+          "uid": "fc1f04d5edf69686e6fa5bb3cf41c20cd18a7957"
+        },
+        {
+          "path": "out/api/dados",
+          "uid": "team_kSmWsvNDdb4aaJ4Eg9TidIkQ-71b9982159531829b9a939d1b1c0873626",
+          "type": "lambda"
+        }
+      ],
+      "context": {
+        "totalFiles": 5,
+        "returnedFiles": 5,
+        "truncated": false
+      }
+    },
+    {
+      "id": "dpl_GUwV9SbUqAhVFon7dyfbjEW4jZn1",
+      "files": [
+        {
+          "path": "src/api/dados.js",
+          "uid": "9209fb4d912317061841a5d71687666b2021d3f0"
+        },
+        {
+          "path": "src/index.html",
+          "uid": "711e10ca57d0d46b863c80a568358ae3ece7f20d"
+        },
+        {
+          "path": "src/robots.txt",
+          "uid": "65990256b6ebe0149d8edfcae37274b6af3e42ae"
+        },
+        {
+          "path": "src/vercel.json",
+          "uid": "fc1f04d5edf69686e6fa5bb3cf41c20cd18a7957"
+        },
+        {
+          "path": "out/api/dados",
+          "uid": "team_kSmWsvNDdb4aaJ4Eg9TidIkQ-b98d7cb7fa4e6585704694570bed5b0a2f",
+          "type": "lambda"
+        }
+      ],
+      "context": {
+        "totalFiles": 5,
+        "returnedFiles": 5,
+        "truncated": false
+      }
+    },
+    {
+      "id": "dpl_ETJHe74sBPSr2UdpWfmrdCTBz7g2",
+      "files": [
+        {
+          "path": "src/index.html",
+          "uid": "34d8e4e2b21f9ebc08e7b832bdd23d2ecf6c9597"
+        },
+        {
+          "path": "src/robots.txt",
+          "uid": "65990256b6ebe0149d8edfcae37274b6af3e42ae"
+        },
+        {
+          "path": "src/vercel.json",
+          "uid": "365ff77bc92f5b3239e9c65927cd1db411505a36"
+        }
+      ],
+      "context": {
+        "totalFiles": 3,
+        "returnedFiles": 3,
+        "truncated": false
+      }
+    }
+  ],
+  "source_complete": false,
+  "compiled_complete": false,
+  "observations": "Provider inventory complete for listed six deployments; this is not a byte-complete backup."
+}

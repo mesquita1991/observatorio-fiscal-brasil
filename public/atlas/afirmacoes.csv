@@ -1,0 +1,821 @@
+﻿id;registro;eixo;valor;fonte;local;estado
+FZ-001-identidade-01;FZ-001;identidade;D. Diogo de Meneses, conde da Louzã;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-001-temporalidade-01;FZ-001;temporalidade;06/03/1821–1822 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-001-proveniencia-01;FZ-001;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-002-identidade-01;FZ-002;identidade;Martim Francisco Ribeiro de Andrada;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-002-temporalidade-01;FZ-002;temporalidade;07/09/1822–17/07/1823 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-002-proveniencia-01;FZ-002;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-002-identidade-02;FZ-002;identidade;Martim Francisco Ribeiro de Andrada;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-002-temporalidade-02;FZ-002;temporalidade;04/07/1822–17/07/1823 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;divergente
+FZ-002-autoridade-01;FZ-002;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-003-identidade-01;FZ-003;identidade;Manuel Jacinto Nogueira da Gama;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-003-temporalidade-01;FZ-003;temporalidade;17/07/1823–10/11/1823 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-003-proveniencia-01;FZ-003;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-003-identidade-02;FZ-003;identidade;Manuel Jacinto Nogueira da Gama;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-003-temporalidade-02;FZ-003;temporalidade;17/07/1823–10/11/1823 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-003-autoridade-01;FZ-003;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-004-identidade-01;FZ-004;identidade;Sebastião Luís Tinoco da Silva;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-004-temporalidade-01;FZ-004;temporalidade;10/11/1823–13/11/1823 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-004-proveniencia-01;FZ-004;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-004-identidade-02;FZ-004;identidade;Sebastião Luís Tinoco da Silva;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-004-temporalidade-02;FZ-004;temporalidade;10/11/1823–13/11/1823 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-004-autoridade-01;FZ-004;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-005-identidade-01;FZ-005;identidade;Mariano José Pereira da Fonseca;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-005-temporalidade-01;FZ-005;temporalidade;13/11/1823–21/11/1825 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-005-proveniencia-01;FZ-005;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-005-identidade-02;FZ-005;identidade;Mariano José Pereira da Fonseca;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-005-temporalidade-02;FZ-005;temporalidade;13/11/1823–21/11/1825 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-005-autoridade-01;FZ-005;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-006-identidade-01;FZ-006;identidade;Felisberto Caldeira Brant;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-006-temporalidade-01;FZ-006;temporalidade;21/11/1825–20/01/1826 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-006-proveniencia-01;FZ-006;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-006-identidade-02;FZ-006;identidade;Felisberto Caldeira Brant Pontes de Oliveira Horta (marquês de Barbacena);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-006-temporalidade-02;FZ-006;temporalidade;21/11/1825–20/01/1826 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-006-autoridade-01;FZ-006;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-007-identidade-01;FZ-007;identidade;Antônio Luís Pereira da Cunha;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-007-temporalidade-01;FZ-007;temporalidade;20/01/1826–21/01/1826 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-007-proveniencia-01;FZ-007;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-007-identidade-02;FZ-007;identidade;Antônio Luís Pereira da Cunha;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-007-temporalidade-02;FZ-007;temporalidade;20/01/1826–21/01/1826 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-007-autoridade-01;FZ-007;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-008-identidade-01;FZ-008;identidade;Manuel Jacinto Nogueira da Gama;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-008-temporalidade-01;FZ-008;temporalidade;21/01/1826–16/01/1827 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-008-proveniencia-01;FZ-008;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-008-identidade-02;FZ-008;identidade;Manuel Jacinto Nogueira da Gama;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-008-temporalidade-02;FZ-008;temporalidade;21/01/1826–16/01/1827 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-008-autoridade-01;FZ-008;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-009-identidade-01;FZ-009;identidade;João Severiano Maciel da Costa;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-009-temporalidade-01;FZ-009;temporalidade;16/01/1827–20/11/1827 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-009-proveniencia-01;FZ-009;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-009-identidade-02;FZ-009;identidade;João Severiano Maciel da Costa;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-009-temporalidade-02;FZ-009;temporalidade;16/01/1827–20/11/1827 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-009-autoridade-01;FZ-009;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-010-identidade-01;FZ-010;identidade;Miguel Calmon du Pin e Almeida;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-010-temporalidade-01;FZ-010;temporalidade;20/11/1827–15/06/1828 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-010-proveniencia-01;FZ-010;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-010-identidade-02;FZ-010;identidade;Miguel Calmon du Pin de Almeida (marquês de Abrantes);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-010-temporalidade-02;FZ-010;temporalidade;20/11/1827–16/06/1828 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;divergente
+FZ-010-autoridade-01;FZ-010;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-011-identidade-01;FZ-011;identidade;José Clemente Pereira;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-011-temporalidade-01;FZ-011;temporalidade;16/06/1828–18/06/1828 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-011-proveniencia-01;FZ-011;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-011-identidade-02;FZ-011;identidade;José Clemente Pereira;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-011-temporalidade-02;FZ-011;temporalidade;16/06/1828–18/06/1828 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-011-autoridade-01;FZ-011;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-012-identidade-01;FZ-012;identidade;José Bernardino Batista Pereira de Almeida;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-012-temporalidade-01;FZ-012;temporalidade;18/06/1828–25/09/1828 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-012-proveniencia-01;FZ-012;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-012-identidade-02;FZ-012;identidade;José Bernardino Batista Pereira de Almeida Sodré;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-012-temporalidade-02;FZ-012;temporalidade;18/06/1828–25/09/1828 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-012-autoridade-01;FZ-012;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-013-identidade-01;FZ-013;identidade;Miguel Calmon du Pin e Almeida;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-013-temporalidade-01;FZ-013;temporalidade;25/09/1828–04/12/1829 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-013-proveniencia-01;FZ-013;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-013-identidade-02;FZ-013;identidade;Miguel Calmon du Pin de Almeida (marquês de Abrantes);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-013-temporalidade-02;FZ-013;temporalidade;25/09/1828–04/12/1829 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-013-autoridade-01;FZ-013;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-014-identidade-01;FZ-014;identidade;Felisberto Caldeira Brant;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-014-temporalidade-01;FZ-014;temporalidade;04/12/1829–02/10/1830 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-014-proveniencia-01;FZ-014;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-014-identidade-02;FZ-014;identidade;Felisberto Caldeira Brant Pontes de Oliveira Horta (marquês de Barbacena);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-014-temporalidade-02;FZ-014;temporalidade;04/12/1829–02/10/1830 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-014-autoridade-01;FZ-014;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-015-identidade-01;FZ-015;identidade;José Antônio Lisboa;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-015-temporalidade-01;FZ-015;temporalidade;02/10/1830–03/11/1830 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-015-proveniencia-01;FZ-015;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-015-identidade-02;FZ-015;identidade;José Antônio Lisboa;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-015-temporalidade-02;FZ-015;temporalidade;02/10/1830–03/11/1830 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-015-autoridade-01;FZ-015;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-016-identidade-01;FZ-016;identidade;Antônio F. de P. Holanda Cavalcanti de Albuquerque;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-016-temporalidade-01;FZ-016;temporalidade;03/11/1830–05/04/1831 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-016-proveniencia-01;FZ-016;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-016-identidade-02;FZ-016;identidade;Antônio Francisco de Paula Holanda Cavalcanti de Albuquerque (visconde de Albuquerque);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-016-temporalidade-02;FZ-016;temporalidade;03/11/1830–05/04/1831 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-016-autoridade-01;FZ-016;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-017-identidade-01;FZ-017;identidade;Manuel Jacinto Nogueira da Gama;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-017-temporalidade-01;FZ-017;temporalidade;05/04/1831–07/04/1831 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-017-proveniencia-01;FZ-017;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-017-identidade-02;FZ-017;identidade;Manuel Jacinto Nogueira da Gama;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-017-temporalidade-02;FZ-017;temporalidade;05/04/1831–07/04/1831 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-017-autoridade-01;FZ-017;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-018-identidade-01;FZ-018;identidade;José Inácio Borges;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-018-temporalidade-01;FZ-018;temporalidade;07/04/1831–16/07/1831 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-018-proveniencia-01;FZ-018;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-018-identidade-02;FZ-018;identidade;José Inácio Borges;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-018-temporalidade-02;FZ-018;temporalidade;07/04/1831–16/07/1831 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-018-autoridade-01;FZ-018;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-019-identidade-01;FZ-019;identidade;Bernardo Pereira de Vasconcelos;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-019-temporalidade-01;FZ-019;temporalidade;16/07/1831–10/05/1832 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-019-proveniencia-01;FZ-019;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-019-identidade-02;FZ-019;identidade;Bernardo Pereira de Vasconcelos;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-019-temporalidade-02;FZ-019;temporalidade;16/07/1831–10/05/1832 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-019-autoridade-01;FZ-019;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-020-identidade-01;FZ-020;identidade;Joaquim José Rodrigues Torres;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-020-temporalidade-01;FZ-020;temporalidade;10/05/1832–03/08/1832 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-020-proveniencia-01;FZ-020;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-020-identidade-02;FZ-020;identidade;Joaquim José Rodrigues Torres (visconde de Itaboraí);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-020-temporalidade-02;FZ-020;temporalidade;10/05/1832–03/08/1832 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-020-autoridade-01;FZ-020;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-021-identidade-01;FZ-021;identidade;Antônio F. de P. Holanda Cavalcanti de Albuquerque;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-021-temporalidade-01;FZ-021;temporalidade;03/08/1832–13/09/1832 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-021-proveniencia-01;FZ-021;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-021-identidade-02;FZ-021;identidade;Antônio Francisco de Paula Holanda Cavalcanti de Albuquerque (visconde de Albuquerque);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-021-temporalidade-02;FZ-021;temporalidade;03/08/1832–13/09/1832 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-021-autoridade-01;FZ-021;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-022-identidade-01;FZ-022;identidade;Nicolau Pereira de Campos Vergueiro;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-022-temporalidade-01;FZ-022;temporalidade;13/09/1832–14/12/1832 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-022-proveniencia-01;FZ-022;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-022-identidade-02;FZ-022;identidade;Nicolau Pereira de Campos Vergueiro;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-022-temporalidade-02;FZ-022;temporalidade;13/09/1832–14/12/1832 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=195;Caderno MAPA 9, p. 195;corroborado_em_compilacao
+FZ-022-autoridade-01;FZ-022;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-023-identidade-01;FZ-023;identidade;Cândido José de Araújo Viana;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-023-temporalidade-01;FZ-023;temporalidade;14/12/1832–02/06/1834 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-023-proveniencia-01;FZ-023;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-023-identidade-02;FZ-023;identidade;Cândido José de Araújo Viana;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-023-temporalidade-02;FZ-023;temporalidade;14/12/1832–02/07/1834 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;divergente
+FZ-023-autoridade-01;FZ-023;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-024-identidade-01;FZ-024;identidade;Antônio Pinto Chichorro da Gama;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-024-temporalidade-01;FZ-024;temporalidade;02/06/1834–07/10/1834 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-024-proveniencia-01;FZ-024;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-024-identidade-02;FZ-024;identidade;Antônio Pinto Chichorro da Gama;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-024-temporalidade-02;FZ-024;temporalidade;02/07/1834–07/10/1834 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;divergente
+FZ-024-autoridade-01;FZ-024;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-025-identidade-01;FZ-025;identidade;Manuel do Nascimento Castro e Silva;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-025-temporalidade-01;FZ-025;temporalidade;07/10/1834–16/05/1837 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-025-proveniencia-01;FZ-025;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-025-identidade-02;FZ-025;identidade;Manuel do Nascimento de Castro e Silva;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-025-temporalidade-02;FZ-025;temporalidade;07/10/1834–16/05/1837 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-025-autoridade-01;FZ-025;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-026-identidade-01;FZ-026;identidade;Manuel Alves Branco;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-026-temporalidade-01;FZ-026;temporalidade;16/05/1837–19/09/1837 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-026-proveniencia-01;FZ-026;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-026-identidade-02;FZ-026;identidade;Manuel Alves Branco;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-026-temporalidade-02;FZ-026;temporalidade;16/05/1837–19/09/1837 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-026-autoridade-01;FZ-026;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-027-identidade-01;FZ-027;identidade;Miguel Calmon du Pin e Almeida;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-027-temporalidade-01;FZ-027;temporalidade;19/09/1837–16/04/1839 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-027-proveniencia-01;FZ-027;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-027-identidade-02;FZ-027;identidade;Miguel Calmon du Pin de Almeida (marquês de Abrantes);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-027-temporalidade-02;FZ-027;temporalidade;19/09/1837–16/04/1839 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-027-autoridade-01;FZ-027;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-028-identidade-01;FZ-028;identidade;Cândido Batista de Oliveira;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-028-temporalidade-01;FZ-028;temporalidade;16/04/1839–01/09/1839 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-028-proveniencia-01;FZ-028;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-028-identidade-02;FZ-028;identidade;Cândido Batista de Oliveira;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-028-temporalidade-02;FZ-028;temporalidade;16/04/1839–01/09/1839 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-028-autoridade-01;FZ-028;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-029-identidade-01;FZ-029;identidade;Manuel Alves Branco;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-029-temporalidade-01;FZ-029;temporalidade;01/09/1839–18/05/1840 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-029-proveniencia-01;FZ-029;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-029-identidade-02;FZ-029;identidade;Manuel Alves Branco;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-029-temporalidade-02;FZ-029;temporalidade;01/09/1839–18/05/1840 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-029-autoridade-01;FZ-029;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-030-identidade-01;FZ-030;identidade;José Antônio da Silva Maia;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-030-temporalidade-01;FZ-030;temporalidade;18/05/1840–24/07/1840 | condição/pasta registrada: T;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-030-proveniencia-01;FZ-030;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-2;PDF-base p. 2;transcrito
+FZ-030-identidade-02;FZ-030;identidade;José Antônio da Silva Maia;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-030-temporalidade-02;FZ-030;temporalidade;18/05/1840–24/07/1840 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-030-autoridade-01;FZ-030;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-031-identidade-01;FZ-031;identidade;Martim Francisco Ribeiro de Andrada;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-031-temporalidade-01;FZ-031;temporalidade;24/07/1840–23/03/1841 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-031-proveniencia-01;FZ-031;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-031-identidade-02;FZ-031;identidade;Martim Francisco Ribeiro de Andrada;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-031-temporalidade-02;FZ-031;temporalidade;24/07/1840–23/03/1841 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-031-autoridade-01;FZ-031;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-032-identidade-01;FZ-032;identidade;Miguel Calmon du Pin e Almeida;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-032-temporalidade-01;FZ-032;temporalidade;23/03/1841–20/01/1843 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-032-proveniencia-01;FZ-032;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-032-identidade-02;FZ-032;identidade;Miguel Calmon du Pin de Almeida (marquês de Abrantes);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-032-temporalidade-02;FZ-032;temporalidade;23/03/1841–20/01/1843 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-032-autoridade-01;FZ-032;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-033-identidade-01;FZ-033;identidade;Joaquim Francisco Viana;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-033-temporalidade-01;FZ-033;temporalidade;20/01/1843–02/02/1844 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-033-proveniencia-01;FZ-033;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-033-identidade-02;FZ-033;identidade;Joaquim Francisco Viana;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-033-temporalidade-02;FZ-033;temporalidade;20/01/1843–02/02/1844 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-033-autoridade-01;FZ-033;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-034-identidade-01;FZ-034;identidade;Manuel Alves Branco;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-034-temporalidade-01;FZ-034;temporalidade;02/02/1844–02/05/1846 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-034-proveniencia-01;FZ-034;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-034-identidade-02;FZ-034;identidade;Manuel Alves Branco;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-034-temporalidade-02;FZ-034;temporalidade;02/02/1844–02/05/1846 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-034-autoridade-01;FZ-034;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-035-identidade-01;FZ-035;identidade;Antônio F. de P. Holanda Cavalcanti;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-035-temporalidade-01;FZ-035;temporalidade;02/05/1846–17/05/1847 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-035-proveniencia-01;FZ-035;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-035-identidade-02;FZ-035;identidade;Antônio Francisco de Paula Holanda Cavalcanti de Albuquerque (visconde de Albuquerque);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-035-temporalidade-02;FZ-035;temporalidade;02/05/1846–17/05/1847 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-035-autoridade-01;FZ-035;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-036-identidade-01;FZ-036;identidade;José Joaquim Fernandes Torres;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-036-temporalidade-01;FZ-036;temporalidade;17/05/1847–22/05/1847 | condição/pasta registrada: I;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-036-proveniencia-01;FZ-036;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-036-identidade-02;FZ-036;identidade;José Joaquim Fernandes Torres;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-036-temporalidade-02;FZ-036;temporalidade;17/05/1847–22/05/1847 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-036-autoridade-01;FZ-036;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-037-identidade-01;FZ-037;identidade;Manuel Alves Branco;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-037-temporalidade-01;FZ-037;temporalidade;22/05/1847–20/10/1847 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-037-proveniencia-01;FZ-037;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-037-identidade-02;FZ-037;identidade;Manuel Alves Branco;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-037-temporalidade-02;FZ-037;temporalidade;22/05/1847–08/03/1848 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;divergente
+FZ-037-autoridade-01;FZ-037;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-038-identidade-01;FZ-038;identidade;Saturnino de Sousa e Oliveira Coutinho;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-038-temporalidade-01;FZ-038;temporalidade;20/10/1847–18/11/1847 | condição/pasta registrada: I;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-038-proveniencia-01;FZ-038;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-039-identidade-01;FZ-039;identidade;Manuel Alves Branco;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-039-temporalidade-01;FZ-039;temporalidade;18/11/1847–08/03/1848 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-039-proveniencia-01;FZ-039;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-039-identidade-02;FZ-039;identidade;Manuel Alves Branco;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-039-temporalidade-02;FZ-039;temporalidade;22/05/1847–08/03/1848 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;divergente
+FZ-039-autoridade-01;FZ-039;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-040-identidade-01;FZ-040;identidade;Antônio Paulino Limpo de Abreu;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-040-temporalidade-01;FZ-040;temporalidade;08/03/1848–14/05/1848 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-040-proveniencia-01;FZ-040;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-040-identidade-02;FZ-040;identidade;Antônio Paulino Limpo de Abreu;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-040-temporalidade-02;FZ-040;temporalidade;08/03/1848–14/05/1848 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-040-autoridade-01;FZ-040;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-041-identidade-01;FZ-041;identidade;Dias de Carvalho;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-041-temporalidade-01;FZ-041;temporalidade;14/05/1848–31/05/1848 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-041-proveniencia-01;FZ-041;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-041-identidade-02;FZ-041;identidade;José Pedro Dias de Carvalho;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-041-temporalidade-02;FZ-041;temporalidade;14/05/1848–31/05/1848 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-041-autoridade-01;FZ-041;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-042-identidade-01;FZ-042;identidade;Francisco de Paula Sousa e Melo;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-042-temporalidade-01;FZ-042;temporalidade;31/05/1848–18/08/1848 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-042-proveniencia-01;FZ-042;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-042-identidade-02;FZ-042;identidade;Francisco de Paula Sousa e Melo;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-042-temporalidade-02;FZ-042;temporalidade;31/05/1848–18/08/1848 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-042-autoridade-01;FZ-042;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-043-identidade-01;FZ-043;identidade;Bernardo de Sousa Franco;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-043-temporalidade-01;FZ-043;temporalidade;18/08/1848–29/09/1848 | condição/pasta registrada: I;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-043-proveniencia-01;FZ-043;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-043-identidade-02;FZ-043;identidade;Bernardo de Sousa Franco;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-043-temporalidade-02;FZ-043;temporalidade;18/08/1848–29/09/1848 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-043-autoridade-01;FZ-043;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-044-identidade-01;FZ-044;identidade;Pedro de Araújo Lima;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-044-temporalidade-01;FZ-044;temporalidade;29/09/1848–06/10/1848 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-044-proveniencia-01;FZ-044;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-044-identidade-02;FZ-044;identidade;Pedro de Araújo Lima;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-044-temporalidade-02;FZ-044;temporalidade;29/09/1848–06/10/1848 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-044-autoridade-01;FZ-044;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-045-identidade-01;FZ-045;identidade;José Joaquim Fernandes Torres;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-045-temporalidade-01;FZ-045;temporalidade;06/10/1848–06/12/1850 | condição/pasta registrada: I;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-045-proveniencia-01;FZ-045;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-045-identidade-02;FZ-045;identidade;Joaquim José Rodrigues Torres (visconde de Itaboraí);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;divergente
+FZ-045-temporalidade-02;FZ-045;temporalidade;06/10/1848–12/02/1853 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;divergente
+FZ-045-autoridade-01;FZ-045;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-046-identidade-01;FZ-046;identidade;Paulino José Soares de Sousa;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-046-temporalidade-01;FZ-046;temporalidade;06/12/1850–13/01/1851 | condição/pasta registrada: I;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-046-proveniencia-01;FZ-046;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-047-identidade-01;FZ-047;identidade;José Joaquim Fernandes Torres;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-047-temporalidade-01;FZ-047;temporalidade;13/01/1851–12/02/1853 | condição/pasta registrada: R;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-047-proveniencia-01;FZ-047;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-047-identidade-02;FZ-047;identidade;Joaquim José Rodrigues Torres (visconde de Itaboraí);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;divergente
+FZ-047-temporalidade-02;FZ-047;temporalidade;06/10/1848–12/02/1853 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;divergente
+FZ-047-autoridade-01;FZ-047;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-048-identidade-01;FZ-048;identidade;Manuel Felizardo de Sousa e Melo;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-048-temporalidade-01;FZ-048;temporalidade;12/02/1853–06/09/1853 | condição/pasta registrada: I;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-048-proveniencia-01;FZ-048;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-048-identidade-02;FZ-048;identidade;Manuel Felizardo de Sousa e Melo;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-048-temporalidade-02;FZ-048;temporalidade;12/02/1853–06/09/1853 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-048-autoridade-01;FZ-048;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-049-identidade-01;FZ-049;identidade;Honório Hermeto Carneiro Leão;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-049-temporalidade-01;FZ-049;temporalidade;06/09/1853–12/01/1855 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-049-proveniencia-01;FZ-049;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-049-identidade-02;FZ-049;identidade;Honório Hermeto Carneiro Leão;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-049-temporalidade-02;FZ-049;temporalidade;06/09/1853–12/01/1855 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-049-autoridade-01;FZ-049;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-050-identidade-01;FZ-050;identidade;Antônio Paulino Limpo de Abreu;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-050-temporalidade-01;FZ-050;temporalidade;12/01/1855–27/01/1855 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-050-proveniencia-01;FZ-050;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-050-identidade-02;FZ-050;identidade;Antônio Paulino Limpo de Abreu;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-050-temporalidade-02;FZ-050;temporalidade;12/01/1855–27/01/1855 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-050-autoridade-01;FZ-050;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-051-identidade-01;FZ-051;identidade;Honório Hermeto Carneiro Leão;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-051-temporalidade-01;FZ-051;temporalidade;27/01/1855–23/08/1856 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-051-proveniencia-01;FZ-051;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-051-identidade-02;FZ-051;identidade;Honório Hermeto Carneiro Leão;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-051-temporalidade-02;FZ-051;temporalidade;27/01/1855–23/08/1856 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-051-autoridade-01;FZ-051;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-052-identidade-01;FZ-052;identidade;João Maurício Wanderley;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-052-temporalidade-01;FZ-052;temporalidade;23/08/1856–04/05/1857 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-052-proveniencia-01;FZ-052;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-052-identidade-02;FZ-052;identidade;João Maurício Wanderley;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-052-temporalidade-02;FZ-052;temporalidade;23/08/1856–04/05/1857 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-052-autoridade-01;FZ-052;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-053-identidade-01;FZ-053;identidade;Bernardo de Sousa Franco;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-053-temporalidade-01;FZ-053;temporalidade;04/05/1857–12/12/1858 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-053-proveniencia-01;FZ-053;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-053-identidade-02;FZ-053;identidade;Bernardo de Sousa Franco;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-053-temporalidade-02;FZ-053;temporalidade;04/05/1857–12/12/1858 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-053-autoridade-01;FZ-053;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-054-identidade-01;FZ-054;identidade;Francisco de Sales Torres Homem;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-054-temporalidade-01;FZ-054;temporalidade;12/12/1858–10/08/1859 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-054-proveniencia-01;FZ-054;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-054-identidade-02;FZ-054;identidade;Francisco Sales Torres Homem (visconde de Inhomirim);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-054-temporalidade-02;FZ-054;temporalidade;12/12/1858–10/08/1859 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-054-autoridade-01;FZ-054;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-055-identidade-01;FZ-055;identidade;Ângelo Moniz da Silva Ferraz;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-055-temporalidade-01;FZ-055;temporalidade;10/08/1859–02/03/1861 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-055-proveniencia-01;FZ-055;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-055-identidade-02;FZ-055;identidade;Ângelo Muniz da Silva Ferraz;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-055-temporalidade-02;FZ-055;temporalidade;10/08/1859–02/03/1861 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=196;Caderno MAPA 9, p. 196;corroborado_em_compilacao
+FZ-055-autoridade-01;FZ-055;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-056-identidade-01;FZ-056;identidade;José Maria da Silva Paranhos;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-056-temporalidade-01;FZ-056;temporalidade;02/03/1861–24/05/1862 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-056-proveniencia-01;FZ-056;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-056-identidade-02;FZ-056;identidade;José Maria da Silva Paranhos;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-056-temporalidade-02;FZ-056;temporalidade;02/03/1861–24/05/1862 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-056-autoridade-01;FZ-056;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-057-identidade-01;FZ-057;identidade;Dias de Carvalho;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-057-temporalidade-01;FZ-057;temporalidade;24/05/1862–30/05/1862 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-057-proveniencia-01;FZ-057;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-057-identidade-02;FZ-057;identidade;José Pedro Dias de Carvalho;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-057-temporalidade-02;FZ-057;temporalidade;24/05/1862–30/05/1862 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-057-autoridade-01;FZ-057;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-058-identidade-01;FZ-058;identidade;Antônio F. de P. Holanda Cavalcanti;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-058-temporalidade-01;FZ-058;temporalidade;30/05/1862–08/04/1863 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-058-proveniencia-01;FZ-058;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-058-identidade-02;FZ-058;identidade;Antônio Francisco de Paula Holanda Cavalcanti de Albuquerque (visconde de Albuquerque);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-058-temporalidade-02;FZ-058;temporalidade;30/05/1862–08/04/1863 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-058-autoridade-01;FZ-058;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-059-identidade-01;FZ-059;identidade;Miguel Calmon du Pin e Almeida;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-059-temporalidade-01;FZ-059;temporalidade;08/04/1863–15/01/1864 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-059-proveniencia-01;FZ-059;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-059-identidade-02;FZ-059;identidade;Miguel Calmon du Pin de Almeida (marquês de Abrantes);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-059-temporalidade-02;FZ-059;temporalidade;08/04/1863–15/01/1864 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-059-autoridade-01;FZ-059;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-060-identidade-01;FZ-060;identidade;Dias de Carvalho;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-060-temporalidade-01;FZ-060;temporalidade;15/01/1864–31/08/1864 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-060-proveniencia-01;FZ-060;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-060-identidade-02;FZ-060;identidade;José Pedro Dias de Carvalho;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-060-temporalidade-02;FZ-060;temporalidade;15/01/1864–31/08/1864 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-060-autoridade-01;FZ-060;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-061-identidade-01;FZ-061;identidade;Carlos Carneiro de Campos;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-061-temporalidade-01;FZ-061;temporalidade;31/08/1864–12/05/1865 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-061-proveniencia-01;FZ-061;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-061-identidade-02;FZ-061;identidade;Carlos Carneiro de Campos;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-061-temporalidade-02;FZ-061;temporalidade;31/08/1864–12/05/1865 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-061-autoridade-01;FZ-061;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-062-identidade-01;FZ-062;identidade;Dias de Carvalho;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-062-temporalidade-01;FZ-062;temporalidade;12/05/1865–04/03/1866 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-062-proveniencia-01;FZ-062;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-062-identidade-02;FZ-062;identidade;José Pedro Dias de Carvalho;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-062-temporalidade-02;FZ-062;temporalidade;12/05/1865–04/03/1866 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-062-autoridade-01;FZ-062;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-063-identidade-01;FZ-063;identidade;Francisco de Paula da Silveira Lobo;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-063-temporalidade-01;FZ-063;temporalidade;04/03/1866–07/03/1866 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-063-proveniencia-01;FZ-063;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-063-identidade-02;FZ-063;identidade;Francisco de Paula da Silveira Lobo;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-063-temporalidade-02;FZ-063;temporalidade;04/03/1866–07/03/1866 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-063-autoridade-01;FZ-063;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-064-identidade-01;FZ-064;identidade;João da Silva Carrão;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-064-temporalidade-01;FZ-064;temporalidade;07/03/1866–03/08/1866 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-064-proveniencia-01;FZ-064;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-064-identidade-02;FZ-064;identidade;João da Silva Carrão;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-064-temporalidade-02;FZ-064;temporalidade;07/03/1866–03/08/1866 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-064-autoridade-01;FZ-064;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-065-identidade-01;FZ-065;identidade;Zacarias de Góis e Vasconcelos;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-065-temporalidade-01;FZ-065;temporalidade;03/08/1866–16/07/1868 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-065-proveniencia-01;FZ-065;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-065-identidade-02;FZ-065;identidade;Zacarias de Góis e Vasconcelos;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-065-temporalidade-02;FZ-065;temporalidade;03/08/1866–16/07/1868 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-065-autoridade-01;FZ-065;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-066-identidade-01;FZ-066;identidade;José Joaquim Fernandes Torres;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-066-temporalidade-01;FZ-066;temporalidade;16/07/1868–29/09/1870 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-066-proveniencia-01;FZ-066;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-066-identidade-02;FZ-066;identidade;Joaquim José Rodrigues Torres (visconde de Itaboraí);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;divergente
+FZ-066-temporalidade-02;FZ-066;temporalidade;16/07/1868–29/08/1870 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;divergente
+FZ-066-autoridade-01;FZ-066;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-067-identidade-01;FZ-067;identidade;Francisco de Sales Torres Homem;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-067-temporalidade-01;FZ-067;temporalidade;29/09/1870–07/03/1871 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-067-proveniencia-01;FZ-067;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-067-identidade-02;FZ-067;identidade;Francisco Sales Torres Homem (visconde de Inhomirim);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-067-temporalidade-02;FZ-067;temporalidade;29/08/1870–07/03/1871 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;divergente
+FZ-067-autoridade-01;FZ-067;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-068-identidade-01;FZ-068;identidade;José Maria da Silva Paranhos;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-068-temporalidade-01;FZ-068;temporalidade;07/03/1871–25/06/1875 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-068-proveniencia-01;FZ-068;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-068-identidade-02;FZ-068;identidade;José Maria da Silva Paranhos;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-068-temporalidade-02;FZ-068;temporalidade;07/03/1871–25/06/1875 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-068-autoridade-01;FZ-068;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-069-identidade-01;FZ-069;identidade;João Maurício Wanderley;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-069-temporalidade-01;FZ-069;temporalidade;25/06/1875–05/02/1878 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-069-proveniencia-01;FZ-069;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-069-identidade-02;FZ-069;identidade;João Maurício Wanderley;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-069-temporalidade-02;FZ-069;temporalidade;25/06/1875–05/02/1878 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-069-autoridade-01;FZ-069;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-070-identidade-01;FZ-070;identidade;João Lins Vieira Cansanção de Sinimbu;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-070-temporalidade-01;FZ-070;temporalidade;05/02/1878–13/02/1878 | condição/pasta registrada: T;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-070-proveniencia-01;FZ-070;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-3;PDF-base p. 3;transcrito
+FZ-070-identidade-02;FZ-070;identidade;João Lins Vieira Cansanção de Sinimbu;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-070-temporalidade-02;FZ-070;temporalidade;05/02/1878–13/02/1878 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-070-autoridade-01;FZ-070;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-071-identidade-01;FZ-071;identidade;Gaspar da Silveira Martins;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-071-temporalidade-01;FZ-071;temporalidade;13/02/1878–08/02/1879 | condição/pasta registrada: T;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-071-proveniencia-01;FZ-071;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-071-identidade-02;FZ-071;identidade;Gaspar da Silveira Martins;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-071-temporalidade-02;FZ-071;temporalidade;13/02/1878–08/02/1879 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-071-autoridade-01;FZ-071;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-072-identidade-01;FZ-072;identidade;Afonso Celso de Assis Figueiredo;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-072-temporalidade-01;FZ-072;temporalidade;08/02/1879–28/03/1880 | condição/pasta registrada: T;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-072-proveniencia-01;FZ-072;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-072-identidade-02;FZ-072;identidade;Afonso Celso de Assis Figueiredo;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-072-temporalidade-02;FZ-072;temporalidade;08/02/1879–28/03/1880 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-072-autoridade-01;FZ-072;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-073-identidade-01;FZ-073;identidade;José Antônio Saraiva;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-073-temporalidade-01;FZ-073;temporalidade;28/03/1880–21/01/1882 | condição/pasta registrada: T;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-073-proveniencia-01;FZ-073;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-073-identidade-02;FZ-073;identidade;José Antônio Saraiva;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-073-temporalidade-02;FZ-073;temporalidade;28/03/1880–20/01/1882 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;divergente
+FZ-073-autoridade-01;FZ-073;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-074-identidade-01;FZ-074;identidade;Martinho Álvares da Silva Campos;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-074-temporalidade-01;FZ-074;temporalidade;21/01/1882–03/07/1882 | condição/pasta registrada: T;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-074-proveniencia-01;FZ-074;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-074-identidade-02;FZ-074;identidade;Martinho Álvares da Silva Campos;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-074-temporalidade-02;FZ-074;temporalidade;20/01/1882–03/07/1882 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;divergente
+FZ-074-autoridade-01;FZ-074;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-075-identidade-01;FZ-075;identidade;João Lustosa da Cunha Paranaguá;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-075-temporalidade-01;FZ-075;temporalidade;03/07/1882–24/05/1883 | condição/pasta registrada: T;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-075-proveniencia-01;FZ-075;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-075-identidade-02;FZ-075;identidade;João Lustosa da Cunha Paranaguá;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-075-temporalidade-02;FZ-075;temporalidade;03/07/1882–24/05/1883 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-075-autoridade-01;FZ-075;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-076-identidade-01;FZ-076;identidade;Lafayette Rodrigues Pereira;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-076-temporalidade-01;FZ-076;temporalidade;24/05/1883–06/06/1884 | condição/pasta registrada: T;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-076-proveniencia-01;FZ-076;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-076-identidade-02;FZ-076;identidade;Lafaiete Rodrigues Pereira;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-076-temporalidade-02;FZ-076;temporalidade;24/05/1883–06/06/1884 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-076-autoridade-01;FZ-076;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-077-identidade-01;FZ-077;identidade;Manuel Pinto de Sousa Dantas;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-077-temporalidade-01;FZ-077;temporalidade;06/06/1884–06/05/1885 | condição/pasta registrada: T;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-077-proveniencia-01;FZ-077;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-077-identidade-02;FZ-077;identidade;Manuel Pinto de Sousa Dantas;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-077-temporalidade-02;FZ-077;temporalidade;06/06/1884–06/05/1885 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-077-autoridade-01;FZ-077;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-078-identidade-01;FZ-078;identidade;José Antônio Saraiva;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-078-temporalidade-01;FZ-078;temporalidade;06/05/1885–20/08/1885 | condição/pasta registrada: T;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-078-proveniencia-01;FZ-078;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-078-identidade-02;FZ-078;identidade;José Antônio Saraiva;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-078-temporalidade-02;FZ-078;temporalidade;06/05/1885–20/08/1885 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-078-autoridade-01;FZ-078;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-079-identidade-01;FZ-079;identidade;Francisco Belisário Soares de Sousa;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-079-temporalidade-01;FZ-079;temporalidade;20/08/1885–10/03/1888 | condição/pasta registrada: T;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-079-proveniencia-01;FZ-079;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-079-identidade-02;FZ-079;identidade;Francisco Belisário Soares de Sousa;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-079-temporalidade-02;FZ-079;temporalidade;20/08/1885–10/03/1888 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-079-autoridade-01;FZ-079;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-080-identidade-01;FZ-080;identidade;João Alfredo Correia de Oliveira;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-080-temporalidade-01;FZ-080;temporalidade;10/03/1888–07/06/1889 | condição/pasta registrada: T;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-080-proveniencia-01;FZ-080;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-080-identidade-02;FZ-080;identidade;João Alfredo Correia de Oliveira;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-080-temporalidade-02;FZ-080;temporalidade;10/03/1888–07/06/1889 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-080-autoridade-01;FZ-080;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-081-identidade-01;FZ-081;identidade;Afonso Celso de Assis Figueiredo;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-081-temporalidade-01;FZ-081;temporalidade;07/06/1889–20/07/1889 | condição/pasta registrada: T;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-081-proveniencia-01;FZ-081;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-081-identidade-02;FZ-081;identidade;Afonso Celso de Assis Figueiredo;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-081-temporalidade-02;FZ-081;temporalidade;07/06/1889–15/11/1889 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;divergente
+FZ-081-autoridade-01;FZ-081;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-082-identidade-01;FZ-082;identidade;Cândido Luís Maria de Oliveira;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-082-temporalidade-01;FZ-082;temporalidade;20/07/1889–28/07/1889 | condição/pasta registrada: I;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-082-proveniencia-01;FZ-082;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-083-identidade-01;FZ-083;identidade;Afonso Celso de Assis Figueiredo;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-083-temporalidade-01;FZ-083;temporalidade;28/07/1889–15/11/1889 | condição/pasta registrada: R;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-083-proveniencia-01;FZ-083;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-4;PDF-base p. 4;transcrito
+FZ-083-identidade-02;FZ-083;identidade;Afonso Celso de Assis Figueiredo;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-083-temporalidade-02;FZ-083;temporalidade;07/06/1889–15/11/1889 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;divergente
+FZ-083-autoridade-01;FZ-083;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-084-identidade-01;FZ-084;identidade;Rui Barbosa;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-084-temporalidade-01;FZ-084;temporalidade;15/11/1889–21/01/1891 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-084-proveniencia-01;FZ-084;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-084-identidade-02;FZ-084;identidade;Rui Barbosa;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-084-temporalidade-02;FZ-084;temporalidade;15/11/1889–21/01/1891 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-084-autoridade-01;FZ-084;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-085-identidade-01;FZ-085;identidade;Tristão de Alencar Araripe;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-085-temporalidade-01;FZ-085;temporalidade;22/01/1891–04/07/1891 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-085-proveniencia-01;FZ-085;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-085-identidade-02;FZ-085;identidade;Tristão Alencar de Araripe;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-085-temporalidade-02;FZ-085;temporalidade;22/01/1891–04/07/1891 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-085-autoridade-01;FZ-085;autoridade;"Competência institucional documentada: administração, distribuição e arrecadação fazendária; não comprova ação individual.";https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=84;Caderno MAPA 9, p. 84;contexto_institucional
+FZ-086-identidade-01;FZ-086;identidade;Henrique Pereira de Lucena;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-086-temporalidade-01;FZ-086;temporalidade;04/07/1891–23/11/1891 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-086-proveniencia-01;FZ-086;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-086-identidade-02;FZ-086;identidade;Henrique Pereira de Lucena;https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-086-temporalidade-02;FZ-086;temporalidade;04/07/1891–23/11/1891 (intervalo da compilação arquivística, não confirmação de interinidade);https://mapa.arquivonacional.gov.br/images/publicacoes/CadernoMAPA9/files/assets/common/downloads/publication.pdf#page=197;Caderno MAPA 9, p. 197;corroborado_em_compilacao
+FZ-087-identidade-01;FZ-087;identidade;Antão Gonçalves de Faria;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-087-temporalidade-01;FZ-087;temporalidade;23/11/1891–26/11/1891 | condição/pasta registrada: I;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-087-proveniencia-01;FZ-087;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-088-identidade-01;FZ-088;identidade;Rodrigues Alves;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-088-temporalidade-01;FZ-088;temporalidade;26/11/1891–31/08/1892 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-088-proveniencia-01;FZ-088;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-089-identidade-01;FZ-089;identidade;Antão Gonçalves de Faria;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-089-temporalidade-01;FZ-089;temporalidade;31/12/1891–10/01/1892 | condição/pasta registrada: I;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-089-proveniencia-01;FZ-089;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-090-identidade-01;FZ-090;identidade;Serzedelo Correia;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-090-temporalidade-01;FZ-090;temporalidade;31/08/1892–30/04/1893 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-090-proveniencia-01;FZ-090;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-091-identidade-01;FZ-091;identidade;Felisbelo Firmo de Oliveira Freire;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-091-temporalidade-01;FZ-091;temporalidade;30/04/1893–18/08/1894 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-091-proveniencia-01;FZ-091;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-092-identidade-01;FZ-092;identidade;Alexandre Cassiano do Nascimento;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-092-temporalidade-01;FZ-092;temporalidade;18/08/1894–15/11/1894 | condição/pasta registrada: I;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-092-proveniencia-01;FZ-092;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-093-identidade-01;FZ-093;identidade;Rodrigues Alves;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-093-temporalidade-01;FZ-093;temporalidade;15/11/1894–20/11/1896 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-093-proveniencia-01;FZ-093;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-094-identidade-01;FZ-094;identidade;Bernardino de Campos;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-094-temporalidade-01;FZ-094;temporalidade;20/11/1896–15/11/1898 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-094-proveniencia-01;FZ-094;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-095-identidade-01;FZ-095;identidade;Joaquim Murtinho;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-095-temporalidade-01;FZ-095;temporalidade;15/11/1898–02/09/1902 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-095-proveniencia-01;FZ-095;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-096-identidade-01;FZ-096;identidade;Sabino Barroso;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-096-temporalidade-01;FZ-096;temporalidade;02/09/1902–15/11/1902 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-096-proveniencia-01;FZ-096;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-097-identidade-01;FZ-097;identidade;Leopoldo de Bulhões;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-097-temporalidade-01;FZ-097;temporalidade;15/11/1902–15/11/1906 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-097-proveniencia-01;FZ-097;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-098-identidade-01;FZ-098;identidade;David Morethson Campista;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-098-temporalidade-01;FZ-098;temporalidade;15/11/1906–14/06/1909 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-098-proveniencia-01;FZ-098;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-099-identidade-01;FZ-099;identidade;Leopoldo de Bulhões;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-099-temporalidade-01;FZ-099;temporalidade;14/06/1909–15/11/1910 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-099-proveniencia-01;FZ-099;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-100-identidade-01;FZ-100;identidade;Francisco Antônio de Sales;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-100-temporalidade-01;FZ-100;temporalidade;15/11/1910–09/05/1913 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-100-proveniencia-01;FZ-100;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-101-identidade-01;FZ-101;identidade;Rivadávia Correia;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-101-temporalidade-01;FZ-101;temporalidade;09/05/1913–15/11/1914 | condição/pasta registrada: I/T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-101-proveniencia-01;FZ-101;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-102-identidade-01;FZ-102;identidade;Sabino Barroso;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-102-temporalidade-01;FZ-102;temporalidade;15/11/1914–31/05/1915 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-102-proveniencia-01;FZ-102;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-103-identidade-01;FZ-103;identidade;Pandiá Calógeras;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-103-temporalidade-01;FZ-103;temporalidade;1915–06/09/1917 | condição/pasta registrada: I/T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-103-proveniencia-01;FZ-103;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-104-identidade-01;FZ-104;identidade;Augusto Tavares de Lira;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-104-temporalidade-01;FZ-104;temporalidade;29/05/1916–30/06/1916 | condição/pasta registrada: I;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-104-proveniencia-01;FZ-104;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-105-identidade-01;FZ-105;identidade;Antônio Carlos Ribeiro de Andrada;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-105-temporalidade-01;FZ-105;temporalidade;06/09/1917–01/11/1918 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-105-proveniencia-01;FZ-105;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-106-identidade-01;FZ-106;identidade;Augusto Tavares de Lira;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-106-temporalidade-01;FZ-106;temporalidade;01/11/1918–15/11/1918 | condição/pasta registrada: I;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-106-proveniencia-01;FZ-106;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-107-identidade-01;FZ-107;identidade;Amaro Cavalcanti;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-107-temporalidade-01;FZ-107;temporalidade;15/11/1918–17/01/1919 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-107-proveniencia-01;FZ-107;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-108-identidade-01;FZ-108;identidade;João Ribeiro de Oliveira e Sousa;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-108-temporalidade-01;FZ-108;temporalidade;17/01/1919–27/07/1919 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-108-proveniencia-01;FZ-108;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-109-identidade-01;FZ-109;identidade;Homero Batista;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-109-temporalidade-01;FZ-109;temporalidade;27/07/1919–15/11/1922 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-109-proveniencia-01;FZ-109;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-110-identidade-01;FZ-110;identidade;Rafael de Abreu Sampaio Vidal;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-110-temporalidade-01;FZ-110;temporalidade;15/11/1922–02/01/1925 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-110-proveniencia-01;FZ-110;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-111-identidade-01;FZ-111;identidade;Aníbal Freire da Fonseca;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-111-temporalidade-01;FZ-111;temporalidade;02/01/1925–15/11/1926 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-111-proveniencia-01;FZ-111;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-112-identidade-01;FZ-112;identidade;Getúlio Vargas;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-112-temporalidade-01;FZ-112;temporalidade;15/11/1926–17/12/1927 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-112-proveniencia-01;FZ-112;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-113-identidade-01;FZ-113;identidade;Francisco Chaves de Oliveira Botelho;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-113-temporalidade-01;FZ-113;temporalidade;17/12/1927–24/10/1930 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-113-proveniencia-01;FZ-113;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-114-identidade-01;FZ-114;identidade;Agenor Lafayette de Roure;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-114-temporalidade-01;FZ-114;temporalidade;25/10/1930–04/11/1930 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-114-proveniencia-01;FZ-114;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-115-identidade-01;FZ-115;identidade;José Maria Whitaker;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-115-temporalidade-01;FZ-115;temporalidade;04/11/1930–16/11/1931 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-115-proveniencia-01;FZ-115;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-116-identidade-01;FZ-116;identidade;Osvaldo Aranha;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-116-temporalidade-01;FZ-116;temporalidade;16/11/1931–24/07/1934 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-116-proveniencia-01;FZ-116;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-117-identidade-01;FZ-117;identidade;Artur de Sousa Costa;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-117-temporalidade-01;FZ-117;temporalidade;24/07/1934–29/10/1945 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-117-proveniencia-01;FZ-117;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-118-identidade-01;FZ-118;identidade;Orlando Bandeira Vilela;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-118-temporalidade-01;FZ-118;temporalidade;14/06/1937–09/08/1937 | condição/pasta registrada: I;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-118-proveniencia-01;FZ-118;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-119-identidade-01;FZ-119;identidade;Romero Estelita Cavalcanti Pessoa;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-119-temporalidade-01;FZ-119;temporalidade;25/01/1939–18/03/1941 | condição/pasta registrada: I;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-119-proveniencia-01;FZ-119;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-120-identidade-01;FZ-120;identidade;Paulo de Lira Tavares;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-120-temporalidade-01;FZ-120;temporalidade;23/06/1944–11/08/1944 | condição/pasta registrada: I;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-120-proveniencia-01;FZ-120;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-121-identidade-01;FZ-121;identidade;José Pires do Rio;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-121-temporalidade-01;FZ-121;temporalidade;29/10/1945–01/02/1946 | condição/pasta registrada: T;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-121-proveniencia-01;FZ-121;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-5;PDF-base p. 5;transcrito
+FZ-122-identidade-01;FZ-122;identidade;Gastão Vidigal;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-122-temporalidade-01;FZ-122;temporalidade;01/02/1946–15/10/1946 | condição/pasta registrada: —;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-122-proveniencia-01;FZ-122;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-123-identidade-01;FZ-123;identidade;Onaldo Brancante Machado;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-123-temporalidade-01;FZ-123;temporalidade;15/10/1946–21/10/1946 | condição/pasta registrada: I;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-123-proveniencia-01;FZ-123;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-124-identidade-01;FZ-124;identidade;Pedro Luís Correia e Castro;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-124-temporalidade-01;FZ-124;temporalidade;21/10/1946–10/06/1949 | condição/pasta registrada: —;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-124-proveniencia-01;FZ-124;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-125-identidade-01;FZ-125;identidade;Oscar Santa Maria Pereira;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-125-temporalidade-01;FZ-125;temporalidade;17/01/1947–24/01/1947 | condição/pasta registrada: I;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-125-proveniencia-01;FZ-125;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-126-identidade-01;FZ-126;identidade;José Vieira Machado;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-126-temporalidade-01;FZ-126;temporalidade;15/09/1947–21/11/1947 | condição/pasta registrada: I;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-126-proveniencia-01;FZ-126;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-127-identidade-01;FZ-127;identidade;Ovídio de Abreu;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-127-temporalidade-01;FZ-127;temporalidade;27/09/1948–05/11/1948 | condição/pasta registrada: I;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-127-proveniencia-01;FZ-127;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-128-identidade-01;FZ-128;identidade;Manuel Guilherme da Silveira Filho;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-128-temporalidade-01;FZ-128;temporalidade;10/06/1949–31/01/1951 | condição/pasta registrada: —;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-128-proveniencia-01;FZ-128;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-129-identidade-01;FZ-129;identidade;Horácio Lafer;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-129-temporalidade-01;FZ-129;temporalidade;01/02/1951–15/06/1953 | condição/pasta registrada: —;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-129-proveniencia-01;FZ-129;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-130-identidade-01;FZ-130;identidade;Alberto Andrade de Queirós;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-130-temporalidade-01;FZ-130;temporalidade;27/08/1952–01/10/1952 | condição/pasta registrada: I;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-130-proveniencia-01;FZ-130;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-131-identidade-01;FZ-131;identidade;Osvaldo Aranha;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-131-temporalidade-01;FZ-131;temporalidade;16/06/1953–24/08/1954 | condição/pasta registrada: —;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-131-proveniencia-01;FZ-131;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-132-identidade-01;FZ-132;identidade;Eugênio Gudin;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-132-temporalidade-01;FZ-132;temporalidade;25/08/1954–12/04/1955 | condição/pasta registrada: —;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-132-proveniencia-01;FZ-132;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-133-identidade-01;FZ-133;identidade;Otávio Gouveia de Bulhões;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-133-temporalidade-01;FZ-133;temporalidade;20/09/1954–08/11/1954 | condição/pasta registrada: I;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-133-proveniencia-01;FZ-133;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-134-identidade-01;FZ-134;identidade;José Maria Whitaker;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-134-temporalidade-01;FZ-134;temporalidade;13/04/1955–10/10/1955 | condição/pasta registrada: —;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-134-proveniencia-01;FZ-134;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-135-identidade-01;FZ-135;identidade;Mário Leopoldo Pereira da Câmara;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-135-temporalidade-01;FZ-135;temporalidade;11/10/1955–31/01/1956 | condição/pasta registrada: —;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-135-proveniencia-01;FZ-135;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-136-identidade-01;FZ-136;identidade;José Maria Alkmin;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-136-temporalidade-01;FZ-136;temporalidade;01/02/1956–24/06/1958 | condição/pasta registrada: —;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-136-proveniencia-01;FZ-136;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-137-identidade-01;FZ-137;identidade;Sebastião Paes de Almeida;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-137-temporalidade-01;FZ-137;temporalidade;19/09/1956–26/10/1956 | condição/pasta registrada: I;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-137-proveniencia-01;FZ-137;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-138-identidade-01;FZ-138;identidade;João de Oliveira Castro Viana Jr.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-138-temporalidade-01;FZ-138;temporalidade;15/08/1957–09/10/1957 | condição/pasta registrada: I;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-138-proveniencia-01;FZ-138;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-139-identidade-01;FZ-139;identidade;Lucas Lopes;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-139-temporalidade-01;FZ-139;temporalidade;25/06/1958–03/06/1959 | condição/pasta registrada: —;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-139-proveniencia-01;FZ-139;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-140-identidade-01;FZ-140;identidade;Sebastião Paes de Almeida;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-140-temporalidade-01;FZ-140;temporalidade;1958–31/01/1961 | condição/pasta registrada: —;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-140-proveniencia-01;FZ-140;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-141-identidade-01;FZ-141;identidade;Maurício Chagas Bicalho;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-141-temporalidade-01;FZ-141;temporalidade;19/09/1959–15/06/1960 | condição/pasta registrada: I;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-141-proveniencia-01;FZ-141;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-142-identidade-01;FZ-142;identidade;Antônio Carlos Barcellos;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-142-temporalidade-01;FZ-142;temporalidade;19/09/1960–29/11/1960 | condição/pasta registrada: I;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-142-proveniencia-01;FZ-142;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-143-identidade-01;FZ-143;identidade;Clemente Mariani;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-143-temporalidade-01;FZ-143;temporalidade;01/02/1961–07/09/1961 | condição/pasta registrada: —;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-143-proveniencia-01;FZ-143;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-144-identidade-01;FZ-144;identidade;Hamilton Prisco Paraíso;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-144-temporalidade-01;FZ-144;temporalidade;08/05/1961–18/08/1961 | condição/pasta registrada: I;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-144-proveniencia-01;FZ-144;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-145-identidade-01;FZ-145;identidade;Walther Moreira Salles;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-145-temporalidade-01;FZ-145;temporalidade;08/09/1961–1962 | condição/pasta registrada: —;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-145-proveniencia-01;FZ-145;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-146-identidade-01;FZ-146;identidade;Tancredo Neves;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-146-temporalidade-01;FZ-146;temporalidade;23/03/1962–09/05/1962 | condição/pasta registrada: I;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-146-proveniencia-01;FZ-146;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-147-identidade-01;FZ-147;identidade;Henrique D. Ribeiro Barbosa;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-147-temporalidade-01;FZ-147;temporalidade;22/06/1962–03/08/1962 | condição/pasta registrada: I;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-147-proveniencia-01;FZ-147;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-148-identidade-01;FZ-148;identidade;Francisco Brochado da Rocha;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-148-temporalidade-01;FZ-148;temporalidade;13/07/1962–29/07/1962 | condição/pasta registrada: —;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-148-proveniencia-01;FZ-148;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-149-identidade-01;FZ-149;identidade;Miguel Calmon du Pin e Almeida Sobrinho;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-149-temporalidade-01;FZ-149;temporalidade;1962–22/01/1963 | condição/pasta registrada: —;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-149-proveniencia-01;FZ-149;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-150-identidade-01;FZ-150;identidade;San Tiago Dantas;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-150-temporalidade-01;FZ-150;temporalidade;23/01/1963–20/06/1963 | condição/pasta registrada: —;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-150-proveniencia-01;FZ-150;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-151-identidade-01;FZ-151;identidade;Antônio Balbino;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-151-temporalidade-01;FZ-151;temporalidade;11/03/1963–26/03/1963 | condição/pasta registrada: I;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-151-proveniencia-01;FZ-151;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-152-identidade-01;FZ-152;identidade;Carvalho Pinto;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-152-temporalidade-01;FZ-152;temporalidade;21/06/1963–19/12/1963 | condição/pasta registrada: —;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-152-proveniencia-01;FZ-152;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-153-identidade-01;FZ-153;identidade;Hélio Bicudo;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-153-temporalidade-01;FZ-153;temporalidade;19/09/1963–04/10/1963 | condição/pasta registrada: I;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-153-proveniencia-01;FZ-153;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-154-identidade-01;FZ-154;identidade;Ney Neves Galvão;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-154-temporalidade-01;FZ-154;temporalidade;20/12/1963–03/04/1964 | condição/pasta registrada: —;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-154-proveniencia-01;FZ-154;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-155-identidade-01;FZ-155;identidade;Waldyr Ramos Borges;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-155-temporalidade-01;FZ-155;temporalidade;16/03/1964–20/03/1964 | condição/pasta registrada: I;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-155-proveniencia-01;FZ-155;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-156-identidade-01;FZ-156;identidade;Otávio Gouveia de Bulhões;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-156-temporalidade-01;FZ-156;temporalidade;04/04/1964–16/03/1967 | condição/pasta registrada: —;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-156-proveniencia-01;FZ-156;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-157-identidade-01;FZ-157;identidade;Roberto Campos;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-157-temporalidade-01;FZ-157;temporalidade;04/09/1964–15/09/1964 | condição/pasta registrada: I;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-157-proveniencia-01;FZ-157;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-158-identidade-01;FZ-158;identidade;Eduardo Lopes Rodrigues;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-158-temporalidade-01;FZ-158;temporalidade;23/09/1965–04/12/1966 | condição/pasta registrada: I;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-158-proveniencia-01;FZ-158;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-159-identidade-01;FZ-159;identidade;Delfim Netto;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-159-temporalidade-01;FZ-159;temporalidade;17/03/1967–15/03/1974 | condição/pasta registrada: —;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-159-proveniencia-01;FZ-159;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-160-identidade-01;FZ-160;identidade;Fernando Ribeiro do Val;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-160-temporalidade-01;FZ-160;temporalidade;24/04/1967–06/04/1969 | condição/pasta registrada: I;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-160-proveniencia-01;FZ-160;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-161-identidade-01;FZ-161;identidade;José Flávio Pécora;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-161-temporalidade-01;FZ-161;temporalidade;períodos em 1969–1974 | condição/pasta registrada: I;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-161-proveniencia-01;FZ-161;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-6;PDF-base p. 6;transcrito
+FZ-162-identidade-01;FZ-162;identidade;Mário Henrique Simonsen;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-162-temporalidade-01;FZ-162;temporalidade;16/03/1974–15/03/1979 | condição/pasta registrada: —;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-162-proveniencia-01;FZ-162;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-163-identidade-01;FZ-163;identidade;Karlos Rischbieter;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-163-temporalidade-01;FZ-163;temporalidade;16/03/1979–17/01/1980 | condição/pasta registrada: —;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-163-proveniencia-01;FZ-163;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-164-identidade-01;FZ-164;identidade;Márcio Fortes;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-164-temporalidade-01;FZ-164;temporalidade;1979–1980 | condição/pasta registrada: I;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-164-proveniencia-01;FZ-164;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-165-identidade-01;FZ-165;identidade;Ernane Galvêas;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-165-temporalidade-01;FZ-165;temporalidade;18/01/1980–14/03/1985 | condição/pasta registrada: —;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-165-proveniencia-01;FZ-165;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-166-identidade-01;FZ-166;identidade;Eduardo Pereira de Carvalho;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-166-temporalidade-01;FZ-166;temporalidade;1980–1981 | condição/pasta registrada: I;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-166-proveniencia-01;FZ-166;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-167-identidade-01;FZ-167;identidade;Carlos Viacava;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-167-temporalidade-01;FZ-167;temporalidade;1981–1983 | condição/pasta registrada: I;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-167-proveniencia-01;FZ-167;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-168-identidade-01;FZ-168;identidade;Francisco Dornelles;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-168-temporalidade-01;FZ-168;temporalidade;15/03/1985–26/08/1985 | condição/pasta registrada: —;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-168-proveniencia-01;FZ-168;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-169-identidade-01;FZ-169;identidade;Dilson Funaro;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-169-temporalidade-01;FZ-169;temporalidade;26/08/1985–29/04/1987 | condição/pasta registrada: —;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-169-proveniencia-01;FZ-169;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-170-identidade-01;FZ-170;identidade;Luiz Carlos Bresser-Pereira;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-170-temporalidade-01;FZ-170;temporalidade;29/04/1987–21/12/1987 | condição/pasta registrada: —;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-170-proveniencia-01;FZ-170;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-171-identidade-01;FZ-171;identidade;Maílson da Nóbrega;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-171-temporalidade-01;FZ-171;temporalidade;1987/1988–15/03/1990 | condição/pasta registrada: —;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-171-proveniencia-01;FZ-171;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-172-identidade-01;FZ-172;identidade;Zélia Cardoso de Mello;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-172-temporalidade-01;FZ-172;temporalidade;15/03/1990–10/05/1991 | condição/pasta registrada: EFP;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-172-proveniencia-01;FZ-172;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-173-identidade-01;FZ-173;identidade;Marcílio Marques Moreira;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-173-temporalidade-01;FZ-173;temporalidade;10/05/1991–02/10/1992 | condição/pasta registrada: EFP;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-173-proveniencia-01;FZ-173;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-174-identidade-01;FZ-174;identidade;Gustavo Krause;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-174-temporalidade-01;FZ-174;temporalidade;02/10/1992–1992/93 | condição/pasta registrada: F;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-174-proveniencia-01;FZ-174;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-175-identidade-01;FZ-175;identidade;Paulo Roberto Haddad;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-175-temporalidade-01;FZ-175;temporalidade;1992/93–01/03/1993 | condição/pasta registrada: F;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-175-proveniencia-01;FZ-175;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-176-identidade-01;FZ-176;identidade;Eliseu Resende;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-176-temporalidade-01;FZ-176;temporalidade;01/03/1993–maio/1993 | condição/pasta registrada: F;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-176-proveniencia-01;FZ-176;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-177-identidade-01;FZ-177;identidade;Fernando Henrique Cardoso;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-177-temporalidade-01;FZ-177;temporalidade;maio/1993–março/1994 | condição/pasta registrada: F;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-177-proveniencia-01;FZ-177;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-178-identidade-01;FZ-178;identidade;Rubens Ricupero;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-178-temporalidade-01;FZ-178;temporalidade;março/1994–setembro/1994 | condição/pasta registrada: F;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-178-proveniencia-01;FZ-178;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-179-identidade-01;FZ-179;identidade;Ciro Gomes;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-179-temporalidade-01;FZ-179;temporalidade;setembro/1994–01/01/1995 | condição/pasta registrada: F;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-179-proveniencia-01;FZ-179;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-180-identidade-01;FZ-180;identidade;Pedro Sampaio Malan;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-180-temporalidade-01;FZ-180;temporalidade;01/01/1995–01/01/2003 | condição/pasta registrada: F;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-180-proveniencia-01;FZ-180;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-181-identidade-01;FZ-181;identidade;Antonio Palocci Filho;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-181-temporalidade-01;FZ-181;temporalidade;01/01/2003–27/03/2006 | condição/pasta registrada: F;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-181-proveniencia-01;FZ-181;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-182-identidade-01;FZ-182;identidade;Guido Mantega;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-182-temporalidade-01;FZ-182;temporalidade;27/03/2006–03/01/2007 | condição/pasta registrada: F;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-182-proveniencia-01;FZ-182;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-183-identidade-01;FZ-183;identidade;Bernard Appy;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-183-temporalidade-01;FZ-183;temporalidade;03/01/2007–14/01/2007 | condição/pasta registrada: F/I;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-183-proveniencia-01;FZ-183;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-184-identidade-01;FZ-184;identidade;Guido Mantega;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-184-temporalidade-01;FZ-184;temporalidade;14/01/2007–01/01/2015 | condição/pasta registrada: F;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-184-proveniencia-01;FZ-184;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-185-identidade-01;FZ-185;identidade;Joaquim Vieira Ferreira Levy;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-185-temporalidade-01;FZ-185;temporalidade;01/01/2015–18/12/2015 | condição/pasta registrada: F;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-185-proveniencia-01;FZ-185;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-186-identidade-01;FZ-186;identidade;Nelson Henrique Barbosa Filho;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-186-temporalidade-01;FZ-186;temporalidade;18/12/2015–12/05/2016 | condição/pasta registrada: F;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-186-proveniencia-01;FZ-186;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-187-identidade-01;FZ-187;identidade;Henrique de Campos Meirelles;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-187-temporalidade-01;FZ-187;temporalidade;12/05/2016–10/04/2018 | condição/pasta registrada: F;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-187-proveniencia-01;FZ-187;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-188-identidade-01;FZ-188;identidade;Eduardo Refinetti Guardia;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-188-temporalidade-01;FZ-188;temporalidade;10/04/2018–01/01/2019 | condição/pasta registrada: F;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-188-proveniencia-01;FZ-188;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-189-identidade-01;FZ-189;identidade;Paulo Roberto Nunes Guedes;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-189-temporalidade-01;FZ-189;temporalidade;01/01/2019–01/01/2023 | condição/pasta registrada: E;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-189-proveniencia-01;FZ-189;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-190-identidade-01;FZ-190;identidade;Fernando Haddad;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-190-temporalidade-01;FZ-190;temporalidade;01/01/2023–19/03/2026 | condição/pasta registrada: F;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-190-proveniencia-01;FZ-190;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-191-identidade-01;FZ-191;identidade;Dario Carnevalli Durigan;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-191-temporalidade-01;FZ-191;temporalidade;20/03/2026–em exercício | condição/pasta registrada: F;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-191-proveniencia-01;FZ-191;proveniencia;Registro original preservado, sem certificação ato a ato.;relatorio.html#pagina-7;PDF-base p. 7;transcrito
+FZ-191-formacao-01;FZ-191;formacao;"Bacharelado em Direito pela USP; mestrado em Direito pela UnB.";https://www.gov.br/fazenda/pt-br/composicao/ministro/dario-carnevalli-durigan;Biografia institucional;documentado_em_fonte_oficial
+FZ-191-trajetoria-01;FZ-191;trajetoria;Exerceu a Secretaria-Executiva da Fazenda e a presidência do Conselho de Administração do Banco do Brasil.;https://www.gov.br/fazenda/pt-br/composicao/ministro/dario-carnevalli-durigan;Biografia institucional;documentado_em_fonte_oficial

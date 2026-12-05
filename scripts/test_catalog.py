@@ -21,8 +21,11 @@ class CatalogTests(unittest.TestCase):
         out=self.root/'catalog.sqlite'
         report=build(self.data,out)
         self.assertEqual(report['rows'],1)
-        with sqlite3.connect(out) as db:
+        db=sqlite3.connect(out)
+        try:
             self.assertEqual(db.execute('SELECT status,value_text FROM latest_available').fetchone(),('error','1.5'))
+        finally:
+            db.close()
     def test_corruption_rejected(self):
         s=json.loads(self.p.read_text());s['rows'][0]['value']=99
         self.p.write_bytes(canonical(s))

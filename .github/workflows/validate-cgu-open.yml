@@ -1,0 +1,17 @@
+name: Validar CGU aberta sem publicar
+on:
+  pull_request:
+    paths: ['scripts/cgu_open.py','scripts/test_cgu_open.py','.github/workflows/validate-cgu-open.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Testes de esquema e centavos
+        run: python3 scripts/test_cgu_open.py
+      - name: Coletar ZIP oficial sem credenciais
+        run: python3 scripts/cgu_open.py

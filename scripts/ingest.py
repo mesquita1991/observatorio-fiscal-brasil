@@ -38,11 +38,15 @@ def read_json(url,headers=None,body=None):
         except HTTPError as e:
             if e.code not in (429,500,502,503,504) or attempt==2: raise RuntimeError('HTTP '+str(e.code)) from None
         except (TimeoutError,OSError) as e:
-            if attempt==2: raise RuntimeError(type(e).__name__+': '+type(getattr(e,'reason',e)).__name__) from None
+            if attempt==2: raise RuntimeError(type(e).__name__) from None
         time.sleep(2**attempt)
 
 def series(code,days,name,unit):
     start=TODAY-dt.timedelta(days=days)
+    # Monthly SGS series label each competence by the first day of its month.
+    # Query the entire boundary month; keep daily Selic validation strict.
+    monthly=code in (13762,5760)
+    if monthly: start=start.replace(day=1)
     url=SGS+str(code)+'/dados?'+urlencode({'formato':'json','dataInicial':start.strftime('%d/%m/%Y'),'dataFinal':TODAY.strftime('%d/%m/%Y')})
     raw=read_json(url)
     if not isinstance(raw,list): raise ValueError('SGS: esquema inválido')
@@ -50,8 +54,9 @@ def series(code,days,name,unit):
     for r in raw:
         d=dt.datetime.strptime(r['data'],'%d/%m/%Y').date()
         if d>TODAY or d<start: raise ValueError('SGS: data fora da janela')
+        if monthly and d.day!=1: raise ValueError('SGS: competência mensal inválida')
         rows.append({'period':d.isoformat(),'value':number(r['valor'])})
-    return {'source':'Banco Central do Brasil','code':'SGS '+str(code),'url':url,'name':name,'unit':unit,'classification':'observado','scope':'janela móvel de '+str(days)+' dias','rows':rows}
+    return {'source':'Banco Central do Brasil','code':'SGS '+str(code),'url':url,'name':name,'unit':unit,'classification':'observado','scope':('janela móvel de '+str(days)+' dias, início alinhado ao mês civil' if monthly else 'janela móvel de '+str(days)+' dias'),'rows':rows}
 
 def imf(code,name,unit):
     url=IMF+code+'/'+'/'.join(COUNTRIES)
@@ -72,8 +77,23 @@ def pop():
     if any(not r['period'].isdigit() or int(r['period'])>YEAR or r['value']<=0 for r in rows): raise ValueError('IBGE: período ou população inválida')
     return {'source':'IBGE / SIDRA','code':'6579','url':IBGE,'name':'População residente estimada','unit':'pessoas','classification':'estimativa oficial','scope':'Brasil; anos retornados pela fonte','rows':rows}
 
+def tesouro_numeric():
+    import tesouro_dpf
+    return tesouro_dpf.homologate(tesouro_dpf.collect())
+
 def tesouro():
-    raw=read_json(CKAN)
+    try:
+        raw=read_json(CKAN)
+    except Exception as primary:
+        # Direct official CKAN resource, no invented catalog records.
+        resource_url='https://www.tesourotransparente.gov.br/ckan/api/3/action/resource_show?id=b6280ed3-ef7e-4569-954a-bded97c2c8a1'
+        try:
+            obj=read_json(resource_url)
+            if obj.get('success') is not True or obj['result']['id']!='b6280ed3-ef7e-4569-954a-bded97c2c8a1': raise ValueError('recurso inesperado')
+            z=obj['result']
+            return {'source':'Tesouro Nacional / CKAN','code':z['id'],'url':resource_url,'name':'Recurso oficial da DPF','unit':'recursos','classification':'metadados; não representa extração numérica da DPF','scope':'apenas recurso CSV oficial; catálogo integral indisponível','rows':[{'id':z['id'],'name':z.get('name'),'format':z.get('format'),'url':z['url'],'modified':z.get('last_modified')}]}
+        except Exception as secondary:
+            raise RuntimeError('Catálogo: '+str(primary)[:70]+'; recurso: '+str(secondary)[:70]) from None
     if raw.get('success') is not True: raise ValueError('CKAN: falha')
     obj=raw['result']
     rows=[{'id':r['id'],'name':r.get('name'),'format':r.get('format'),'url':r.get('url'),'modified':r.get('last_modified') or r.get('metadata_modified')} for r in obj['resources']]
@@ -102,13 +122,19 @@ def portal():
     else: raise ValueError('CGU: limite de 100 páginas; não publicar resultado parcial')
     return {'source':'CGU / Portal da Transparência','code':'despesas/por-orgao','url':PORTAL,'params':{'ano':YEAR,'orgaoSuperior':'36000'},'name':'Despesas por órgão — Ministério da Saúde','unit':'dados de execução','classification':'execução anual; atualizada pela fonte','scope':'órgão superior 36000; paginação concluída','rows':rows}
 
+def portal_open():
+    import cgu_open
+    # Use the official open annual archive, never require an API key.
+    # Distinct scope and code prevent comparison with the authenticated API.
+    return cgu_open.collect(YEAR)
+
 SOURCES={
  'dbgg':lambda:series(13762,3650,'Dívida bruta do governo geral','% PIB'),
  'juros':lambda:series(5760,3650,'Juros nominais acumulados em 12 meses','% PIB'),
  'selic':lambda:series(432,365,'Meta Selic','% a.a.'),
  'pop':pop,'imf':lambda:imf('GGXWDG_NGDP','Dívida bruta do governo geral','% PIB'),
  'imfgdp':lambda:imf('NGDPD','PIB nominal','US$ bilhões'),
- 'tesouro':tesouro,'siop':siop,'portal':portal}
+ 'tesouro':tesouro_numeric,'siop':siop,'portal':portal_open}
 
 def atomic(path,obj):
     path.parent.mkdir(parents=True,exist_ok=True)
@@ -137,10 +163,10 @@ def ingest():
         try:
             s=fetch(); h=validate(id,s); rel='snapshots/'+id+'/'+h+'.json'
             path=DATA/rel
-            if not path.exists(): atomic(path,{'schema':1,'indicator':id,'sha256':h,'collected_at':NOW,**s})
-            else:
-                existing=json.loads(path.read_text(encoding='utf-8'))
-                if existing.get('sha256')!=h or validate(id,existing)!=h: raise ValueError('snapshot existente corrompido')
+            if path.exists():
+                stored=json.loads(path.read_text())
+                if stored.get('sha256')!=h or validate(id,stored)!=h: raise ValueError('versão anterior corrompida; não sobrescrever')
+            else: atomic(path,{'schema':1,'indicator':id,'sha256':h,'collected_at':NOW,**s})
             history=list(dict.fromkeys([rel]+last.get('history',[])))
             manifest['indicators'][id]={'status':'ok','latest':rel,'sha256':h,'last_success':NOW,'history':history,'count':len(s['rows']),'name':s['name'],'source':s['source']}
         except Exception as e:
@@ -153,4 +179,8 @@ def ingest():
     return 0 if all(x['status']=='ok' for x in manifest['indicators'].values()) else 2
 
 if __name__=='__main__':
-    raise SystemExit(ingest())
+    rc=ingest()
+    # Separate annual archive; failure cannot erase core snapshots.
+    import budget
+    budget_ok=budget.run()
+    raise SystemExit(0 if rc==0 and budget_ok else 2)
